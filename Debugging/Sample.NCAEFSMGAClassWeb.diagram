@@ -1,0 +1,775 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<nCAEFSMGAClassWebDiagram dslVersion="1.0.0.0" Id="128e7b95-2b48-49da-874c-ac6aba0c03e1" absoluteBounds="0, 0, 27.125, 16.75" name="Sample">
+  <classWebMoniker Id="99b47b70-354c-4a54-8894-74c72d6accab" />
+  <nestedChildShapes>
+    <metaforaClaseEnriquecida Id="d533435a-138c-4e32-9b2c-4a9d5a7f1902" absoluteBounds="9.75, 8.75, 2.25, 2.5">
+      <claseEnriquecidaMoniker Id="4ece7f98-dc5a-4064-9860-52d1e3dd5a36" />
+    </metaforaClaseEnriquecida>
+    <metaforaConexionDirectaAClase Id="9e9fcf1b-cd36-4e93-a804-5fd18528b8b1" edgePoints="[(9.75 : 8.875); (9.625 : 8.875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseHasAtributoClaveMoniker Id="da66397e-32b4-4fa9-a3a3-2267ddc7b1f4" />
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="d533435a-138c-4e32-9b2c-4a9d5a7f1902" />
+        <metaforaAtributoClaveMoniker Id="f51a32d4-1289-402b-a879-ee41b0122a29" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="ce777968-852f-4bc4-a73a-d49843c26290" absoluteBounds="7.875, 9.125, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="c6ec5154-ba53-4f82-847c-81d58997bc50" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="25b11c93-05dd-4d7c-8892-d1d9d61bf432" edgePoints="[(9.75 : 9.25); (9.625 : 9.25)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="2287c5b0-c130-4a4e-8f6d-79f098ce8af8" />
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="d533435a-138c-4e32-9b2c-4a9d5a7f1902" />
+        <metaforaAtributoSecundarioMoniker Id="ce777968-852f-4bc4-a73a-d49843c26290" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="30dbaa66-7a8a-46cd-88df-a809ddba144d" absoluteBounds="7.875, 9.5, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="1ce13ea6-cf76-4299-ab99-778ca6a142e6" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="f808fed4-43bf-4e07-b062-259550e7c551" edgePoints="[(9.75 : 9.625); (9.625 : 9.625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="f1b877e3-229e-4bf0-bd3a-58072c8bf432" />
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="d533435a-138c-4e32-9b2c-4a9d5a7f1902" />
+        <metaforaAtributoSecundarioMoniker Id="30dbaa66-7a8a-46cd-88df-a809ddba144d" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaEstiloClase Id="61ab3981-6d4b-4a1d-9589-3d2fd79c2416" absoluteBounds="7.25, 10.5, 2, 1.5">
+      <estiloClaseMoniker Id="cde7ed23-6043-46b9-85fa-e557beb53908" />
+      <relativeChildShapes />
+    </metaforaEstiloClase>
+    <metaforaConexionDirectaAClase Id="01f8063b-6e10-4f7c-b8a4-4779c8efc885" edgePoints="[(9.75 : 10.875); (9.25 : 10.875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseEnriquecidaReferencesEstiloClaseMoniker Id="264330bd-4cac-423e-bf93-c656506b5622" />
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="d533435a-138c-4e32-9b2c-4a9d5a7f1902" />
+        <metaforaEstiloClaseMoniker Id="61ab3981-6d4b-4a1d-9589-3d2fd79c2416" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="ce763801-2726-4f69-999f-3457c8d9b9e8" absoluteBounds="7.875, 9.875, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="539d93a8-d250-4c24-a953-d658cae95f2c" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="9659661f-284a-42cc-8eed-85ed466db133" edgePoints="[(9.75 : 10); (9.625 : 10)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="aff0fb74-176e-4685-9b49-20578049ac83" />
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="d533435a-138c-4e32-9b2c-4a9d5a7f1902" />
+        <metaforaAtributoSecundarioMoniker Id="ce763801-2726-4f69-999f-3457c8d9b9e8" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaEnumeration Id="0ecb4c91-095e-4195-8bbc-035adbf3ac96" absoluteBounds="2.25, 2.375, 2.125, 1.625">
+      <claseEnumerationMoniker Id="ad9ab777-f289-483f-b809-b38ff1ebd314" />
+    </metaforaEnumeration>
+    <metaforaLiteral Id="dcd39e5c-32b6-48e4-bc29-d08edcbab615" absoluteBounds="4.5, 2.375, 1.75, 0.25">
+      <literalMoniker Id="8cc47c94-e87e-4899-82d9-384b26b00cbe" />
+    </metaforaLiteral>
+    <metaforaConexionDirectaAClase Id="e6eaa1a8-e608-4db5-8614-911e6f4b72a8" edgePoints="[(4.375 : 2.5); (4.5 : 2.5)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseEnumerationHasLiteralMoniker Id="35dc0180-cab6-4871-88ee-a916d22e6d24" />
+      <nodes>
+        <metaforaEnumerationMoniker Id="0ecb4c91-095e-4195-8bbc-035adbf3ac96" />
+        <metaforaLiteralMoniker Id="dcd39e5c-32b6-48e4-bc29-d08edcbab615" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaLiteral Id="7580934c-797f-4a35-9d11-decdbc27a9bd" absoluteBounds="4.5, 2.75, 1.75, 0.25">
+      <literalMoniker Id="ab0d9b28-5e22-4b9e-8c1d-cf4613d710e7" />
+    </metaforaLiteral>
+    <metaforaConexionDirectaAClase Id="a1d2e799-191e-4fd9-95ec-5e643122c241" edgePoints="[(4.375 : 2.875); (4.5 : 2.875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseEnumerationHasLiteralMoniker Id="4ebad905-7793-465f-a435-51cb515f2425" />
+      <nodes>
+        <metaforaEnumerationMoniker Id="0ecb4c91-095e-4195-8bbc-035adbf3ac96" />
+        <metaforaLiteralMoniker Id="7580934c-797f-4a35-9d11-decdbc27a9bd" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaLiteral Id="17fab702-dbf2-4a64-8b43-3d1e70913c0d" absoluteBounds="4.5, 3.125, 1.75, 0.25">
+      <literalMoniker Id="3ffb2faa-9e59-47d2-a1fc-686da502e3ee" />
+    </metaforaLiteral>
+    <metaforaConexionDirectaAClase Id="0416b3d4-5de8-4694-9a91-3df5cd470e13" edgePoints="[(4.375 : 3.25); (4.5 : 3.25)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseEnumerationHasLiteralMoniker Id="2c920001-7bdf-480c-a3bc-822166f10a0d" />
+      <nodes>
+        <metaforaEnumerationMoniker Id="0ecb4c91-095e-4195-8bbc-035adbf3ac96" />
+        <metaforaLiteralMoniker Id="17fab702-dbf2-4a64-8b43-3d1e70913c0d" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaClaseNormal Id="54d82937-312a-4770-8db7-c65ab5e85e6e" absoluteBounds="18.375, 1, 2.125, 1.875">
+      <claseNormalMoniker Id="1c080349-a3b9-4577-bb63-d11584e28657" />
+    </metaforaClaseNormal>
+    <metaforaClaseNormal Id="17e755db-b4c8-47bf-8391-e2c01bcc42ef" absoluteBounds="16.125, 3.5, 1.625, 1.5">
+      <claseNormalMoniker Id="3a771c26-afd6-4428-b2ab-0e770822b963" />
+    </metaforaClaseNormal>
+    <metaforaClaseNormal Id="4374a8dd-b720-46fe-bac6-a9dcffe6c56c" absoluteBounds="14, 5.875, 1.75, 1.25">
+      <claseNormalMoniker Id="352eac2a-d075-4571-8319-dd33019f2718" />
+    </metaforaClaseNormal>
+    <metaforaClaseNormal Id="a9356ddd-990a-4001-8ead-26480a9afc85" absoluteBounds="18.25, 5.875, 1.625, 1.25">
+      <claseNormalMoniker Id="6b648910-78e5-465f-8984-325b12de7a98" />
+    </metaforaClaseNormal>
+    <metaforaClaseNormal Id="665a9ef0-24c1-41cf-836f-077aefbd8204" absoluteBounds="9.875, 5.75, 2, 1.875">
+      <claseNormalMoniker Id="53e561d5-786a-4574-98b6-6190863ee4ed" />
+    </metaforaClaseNormal>
+    <metaforaClaseNormal Id="0dded42b-688a-4a8f-b005-d078bd4f69a3" absoluteBounds="9.75, 3.125, 2.5, 1.625">
+      <claseNormalMoniker Id="005ebb2e-2f21-4696-9a29-a180ee8e3057" />
+    </metaforaClaseNormal>
+    <metaforaComposicion Id="0c12b9b4-f5ea-426a-b806-288a5e1030e0" edgePoints="[(10.875 : 5.75); (10.875 : 4.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseComponeClaseMoniker Id="d7584850-2634-4142-aca8-719b837aece3" />
+      <relativeChildShapes />
+      <moveableDecoratorHostShapes>
+        <moveableDecoratorHostShape manuallyPlaced="true" absoluteBounds="11, 5.125, 0.68979895114898682, 0.181884765625" shapeFieldName="nombreRelacionDec" />
+      </moveableDecoratorHostShapes>
+      <nodes>
+        <metaforaClaseNormalMoniker Id="665a9ef0-24c1-41cf-836f-077aefbd8204" />
+        <metaforaClaseNormalMoniker Id="0dded42b-688a-4a8f-b005-d078bd4f69a3" />
+      </nodes>
+    </metaforaComposicion>
+    <metaforaClaseEnriquecida Id="a69e97fb-3de2-41e3-9bd1-cc0300cd6558" absoluteBounds="13.125, 15, 2.375, 1.25">
+      <claseEnriquecidaMoniker Id="14bcdf4c-1b3d-4b93-b11e-23a530305055" />
+    </metaforaClaseEnriquecida>
+    <metaforaOperacion Id="081a05ef-d8c6-46a9-bf75-e8d5b9af8be1" absoluteBounds="12.125, 8.875, 2.25, 0.25">
+      <operacionMoniker Id="b6ccb2ec-1844-4ebc-a0bc-f8fda820e211" />
+    </metaforaOperacion>
+    <metaforaConexionDirectaAClase Id="bbf700f6-1630-43f7-af79-e6bc3ea61809" edgePoints="[(12 : 9); (12.125 : 9)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasOperacionMoniker Id="f2b8c2aa-61d7-434d-91e6-df927590b591" />
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="d533435a-138c-4e32-9b2c-4a9d5a7f1902" />
+        <metaforaOperacionMoniker Id="081a05ef-d8c6-46a9-bf75-e8d5b9af8be1" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaParametro Id="1c343125-8f26-4ebd-9a54-a7a1e68c2bfa" absoluteBounds="13, 9.25, 1.375, 0.25">
+      <parametroMoniker Id="eded4486-c2a0-452b-ac27-0cf6b353a9ff" />
+    </metaforaParametro>
+    <metaforaConexionIndirectaAClase Id="467388a0-cbf9-4ae4-9025-4517385a92e5" edgePoints="[(13.6875 : 9.125); (13.6875 : 9.25)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <operacionHasParametroMoniker Id="1df35553-b9de-4115-aff1-f940cfe459db" />
+      <nodes>
+        <metaforaOperacionMoniker Id="081a05ef-d8c6-46a9-bf75-e8d5b9af8be1" />
+        <metaforaParametroMoniker Id="1c343125-8f26-4ebd-9a54-a7a1e68c2bfa" />
+      </nodes>
+    </metaforaConexionIndirectaAClase>
+    <metaforaClaseNormal Id="24792158-d04a-4177-b2b3-db88e24aa957" absoluteBounds="22.375, 3.5, 1.75, 1.5">
+      <claseNormalMoniker Id="983655dc-ef7c-498f-aa2a-e7f347d4822c" />
+    </metaforaClaseNormal>
+    <metaforaEstiloClase Id="042ea65b-fd71-4d44-ac28-d363a4aaa6c4" absoluteBounds="9.75, 14.75, 2, 1.75">
+      <estiloClaseMoniker Id="727c5cb6-97b6-496e-9ef0-d839627b2200" />
+      <relativeChildShapes />
+    </metaforaEstiloClase>
+    <metaforaEstiloAtributo Id="df97e36f-e185-4ee4-8f6c-13a7d6a8a035" absoluteBounds="8.5, 15.75, 0.75, 0.75">
+      <estiloAtributoMoniker Id="ba9a54d7-f2bf-4d1c-b620-3cac0830e285" />
+      <relativeChildShapes />
+    </metaforaEstiloAtributo>
+    <metaforaConexionIndirectaAClase Id="eb80afc1-5e3f-41d4-b601-1990f72d1f29" edgePoints="[(9.75 : 16.125); (9.25 : 16.125)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <estiloClaseHasEstiloAtributoMoniker Id="839651b2-102b-45a6-a081-d84cfd53de64" />
+      <nodes>
+        <metaforaEstiloClaseMoniker Id="042ea65b-fd71-4d44-ac28-d363a4aaa6c4" />
+        <metaforaEstiloAtributoMoniker Id="df97e36f-e185-4ee4-8f6c-13a7d6a8a035" />
+      </nodes>
+    </metaforaConexionIndirectaAClase>
+    <metaforaEstiloOperacion Id="5dc930cf-fea6-4078-9869-d953ba4d6dd1" absoluteBounds="8.5, 14.75, 0.75, 0.75">
+      <estiloOperacionMoniker Id="5c097d65-24b6-47fd-9446-18c4bd400b8c" />
+      <relativeChildShapes />
+    </metaforaEstiloOperacion>
+    <metaforaConexionIndirectaAClase Id="55af0468-7759-4546-9cd6-67124530676a" edgePoints="[(9.75 : 15.125); (9.25 : 15.125)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <estiloClaseHasEstiloOperacionMoniker Id="d9a5cf79-76cf-4add-b993-018819acc2bb" />
+      <nodes>
+        <metaforaEstiloClaseMoniker Id="042ea65b-fd71-4d44-ac28-d363a4aaa6c4" />
+        <metaforaEstiloOperacionMoniker Id="5dc930cf-fea6-4078-9869-d953ba4d6dd1" />
+      </nodes>
+    </metaforaConexionIndirectaAClase>
+    <metaforaConexionDirectaAClase Id="96ddfb8e-2f74-44a1-b591-c60d6d6a60bc" edgePoints="[(13.125 : 15.7196032890872); (11.75 : 15.7196032890872)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseEnriquecidaReferencesEstiloClaseMoniker Id="9790ca6f-e98e-427d-8a0e-1b3c96baeb22" />
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="a69e97fb-3de2-41e3-9bd1-cc0300cd6558" />
+        <metaforaEstiloClaseMoniker Id="042ea65b-fd71-4d44-ac28-d363a4aaa6c4" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaConexionDirectaAClase Id="32e6124f-c84f-46f7-a2e6-502997155105" edgePoints="[(15.5 : 15.25); (15.625 : 15.25)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseHasAtributoClaveMoniker Id="b09f75fa-179d-4ecd-b463-48c0b37a3ae4" />
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="a69e97fb-3de2-41e3-9bd1-cc0300cd6558" />
+        <metaforaAtributoClaveMoniker Id="84adea27-8915-4463-a979-597e85e807ea" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaConexionDirectaAClase Id="a7a19e73-b209-4bd3-8fe8-08e73e6edfb5" edgePoints="[(20.5 : 1.125); (20.625 : 1.125)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseHasAtributoClaveMoniker Id="47a80730-181c-4b00-b1d7-5dd744d3c475" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="54d82937-312a-4770-8db7-c65ab5e85e6e" />
+        <metaforaAtributoClaveMoniker Id="09862e0b-8012-4d59-8f27-0fcf512edf52" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaClaseEnriquecida Id="98672e9a-06d4-4f6d-96d3-faf00c7db76a" absoluteBounds="9.75, 12.625, 2.25, 1.375">
+      <claseEnriquecidaMoniker Id="60090c73-ab79-4abe-ace4-8ab7ba7ce64b" />
+    </metaforaClaseEnriquecida>
+    <metaforaComposicion Id="9f0260ad-92bf-4c70-9ca8-271e4ec849e2" edgePoints="[(13.949216875 : 15); (13.949216875 : 13.18359375); (12 : 13.18359375)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseComponeClaseMoniker Id="292991e9-1a29-4e09-9b28-08de6c338603" />
+      <relativeChildShapes />
+      <moveableDecoratorHostShapes>
+        <moveableDecoratorHostShape manuallyPlaced="true" absoluteBounds="13.0625, 12.875, 0.63126623630523682, 0.181884765625" shapeFieldName="nombreRelacionDec" />
+      </moveableDecoratorHostShapes>
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="a69e97fb-3de2-41e3-9bd1-cc0300cd6558" />
+        <metaforaClaseEnriquecidaMoniker Id="98672e9a-06d4-4f6d-96d3-faf00c7db76a" />
+      </nodes>
+    </metaforaComposicion>
+    <metaforaConexionDirectaAClase Id="400e99e8-41ac-4fbd-af92-812bcbcedf88" edgePoints="[(9.75 : 12.75); (9.5 : 12.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseHasAtributoClaveMoniker Id="201f14c0-b8d5-469d-9b43-fe9d3447213d" />
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="98672e9a-06d4-4f6d-96d3-faf00c7db76a" />
+        <metaforaAtributoClaveMoniker Id="006fbc7e-ecf2-4295-bdcc-55398003f4a9" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaConexionDirectaAClase Id="67cbe9a4-1ae2-4779-84fe-fe47a73a189f" edgePoints="[(9.875 : 6); (9.75 : 6)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseHasAtributoClaveMoniker Id="9b6c2557-f3d0-483b-a5eb-7b54a168247c" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="665a9ef0-24c1-41cf-836f-077aefbd8204" />
+        <metaforaAtributoClaveMoniker Id="fc50285b-56ea-469a-aa45-5772416031b1" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="8e13c00c-524a-4cda-9c0e-a97edf911b64" absoluteBounds="8, 6.25, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="ab04216f-b590-4424-828b-9ab915162203" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="51979349-0778-4b2a-b5b1-f29d2afe1877" edgePoints="[(9.875 : 6.375); (9.75 : 6.375)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="b2203826-5efd-4deb-9ac3-c16519c1c779" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="665a9ef0-24c1-41cf-836f-077aefbd8204" />
+        <metaforaAtributoSecundarioMoniker Id="8e13c00c-524a-4cda-9c0e-a97edf911b64" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaOperacion Id="48085850-c59c-4708-abc3-ad00bd047bd9" absoluteBounds="12, 5.875, 1.75, 0.25">
+      <operacionMoniker Id="481dd6b5-e509-4445-accf-e4e5e1dbe5c9" />
+    </metaforaOperacion>
+    <metaforaConexionDirectaAClase Id="8e8249f3-3459-4f38-b01d-a5f7c108a701" edgePoints="[(11.875 : 6); (12 : 6)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasOperacionMoniker Id="839d3a1e-3b47-4a63-ba2b-fe28179dec2b" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="665a9ef0-24c1-41cf-836f-077aefbd8204" />
+        <metaforaOperacionMoniker Id="48085850-c59c-4708-abc3-ad00bd047bd9" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaParametro Id="49d6bf28-8d51-4c1c-bc1a-31f84ba19107" absoluteBounds="12.375, 6.25, 1.375, 0.25">
+      <parametroMoniker Id="81a1d1ba-c227-43a3-9576-addccfba3f3b" />
+    </metaforaParametro>
+    <metaforaConexionIndirectaAClase Id="adad62d9-530a-4474-8fce-f8671f75a65f" edgePoints="[(13.0625 : 6.125); (13.0625 : 6.25)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <operacionHasParametroMoniker Id="e79d5ded-300a-47e3-bf28-660bbfbbdf24" />
+      <nodes>
+        <metaforaOperacionMoniker Id="48085850-c59c-4708-abc3-ad00bd047bd9" />
+        <metaforaParametroMoniker Id="49d6bf28-8d51-4c1c-bc1a-31f84ba19107" />
+      </nodes>
+    </metaforaConexionIndirectaAClase>
+    <metaforaConexionDirectaAClase Id="f67974d7-2fb2-4ae2-8de2-60acf7396940" edgePoints="[(9.75 : 3.25); (9.5 : 3.25)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseHasAtributoClaveMoniker Id="41e61eb0-5972-4531-8ee2-1fde23d659d4" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="0dded42b-688a-4a8f-b005-d078bd4f69a3" />
+        <metaforaAtributoClaveMoniker Id="e0be7b7c-9669-4da3-b625-065a5d72f572" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="ad90d62a-fdbc-42dc-8370-ffee6647b36b" absoluteBounds="7.75, 3.5, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="6cd4288a-679f-46ca-97f7-260126871bc0" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="6b9a2d50-4ffa-430c-8043-601d828515c0" edgePoints="[(9.75 : 3.625); (9.5 : 3.625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="53732d04-786b-48bb-b2d3-085fb8c7f174" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="0dded42b-688a-4a8f-b005-d078bd4f69a3" />
+        <metaforaAtributoSecundarioMoniker Id="ad90d62a-fdbc-42dc-8370-ffee6647b36b" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="5fe08c4f-26b9-4b17-85d1-37f8d15a62ce" absoluteBounds="7.75, 3.875, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="c3e16304-9c98-4fcd-989d-a4af29834cb7" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="6cb50fe5-4ef6-450b-9812-1b1b29b857f3" edgePoints="[(9.75 : 4); (9.5 : 4)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="286406d5-ec74-4a5f-9e4f-8e441064ed87" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="0dded42b-688a-4a8f-b005-d078bd4f69a3" />
+        <metaforaAtributoSecundarioMoniker Id="5fe08c4f-26b9-4b17-85d1-37f8d15a62ce" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaOperacion Id="a959afa2-1692-4cb3-88f6-964d20280a96" absoluteBounds="12.375, 3.25, 2.75, 0.25">
+      <operacionMoniker Id="1126a265-1f38-489f-85f0-aa447d2dd6f1" />
+    </metaforaOperacion>
+    <metaforaConexionDirectaAClase Id="a3a5d41a-48b9-44a4-a3ff-2814af4521a1" edgePoints="[(12.25 : 3.375); (12.375 : 3.375)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasOperacionMoniker Id="05080825-5962-4922-be83-36e0a9cd0a41" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="0dded42b-688a-4a8f-b005-d078bd4f69a3" />
+        <metaforaOperacionMoniker Id="a959afa2-1692-4cb3-88f6-964d20280a96" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaOperacion Id="c5c093eb-1098-401e-add7-f5f2bec38f2e" absoluteBounds="2.25, 4.125, 2, 0.25">
+      <operacionMoniker Id="185b190a-095c-4ed7-923c-7c75a66bff1f" />
+    </metaforaOperacion>
+    <metaforaConexionDirectaAClase Id="72b62976-79cf-4d26-b357-093bc994f9eb" edgePoints="[(3.25 : 4); (3.25 : 4.125)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasOperacionMoniker Id="7c809bfa-ae1c-4047-82a4-faf3d7bc0092" />
+      <nodes>
+        <metaforaEnumerationMoniker Id="0ecb4c91-095e-4195-8bbc-035adbf3ac96" />
+        <metaforaOperacionMoniker Id="c5c093eb-1098-401e-add7-f5f2bec38f2e" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAsociacion Id="2767170c-f40b-47c2-9004-edcc8f0cf59c" edgePoints="[(14.1453197968193 : 5.875); (14.1453197968193 : 5.39056731652471); (14.9764933642927 : 5.39056731652471); (14.9764933642927 : 5.875)]" manuallyRouted="true" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseAsociaClaseMoniker Id="ea958b17-4a55-4ce8-b599-0daba08b3276" />
+      <relativeChildShapes />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="4374a8dd-b720-46fe-bac6-a9dcffe6c56c" />
+        <metaforaClaseNormalMoniker Id="4374a8dd-b720-46fe-bac6-a9dcffe6c56c" />
+      </nodes>
+    </metaforaAsociacion>
+    <metaforaClaseNormal Id="9714666e-de05-4978-aba3-d620b627cfa1" absoluteBounds="15.5, 12.625, 2, 1.375">
+      <claseNormalMoniker Id="a0858bfe-ffb4-475d-97af-57f487bfb041" />
+    </metaforaClaseNormal>
+    <metaforaConexionDirectaAClase Id="f18e6a00-8d50-4318-a089-61ce4d8d71b2" edgePoints="[(17.5 : 12.75); (17.75 : 12.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseHasAtributoClaveMoniker Id="000efef8-9a2f-4898-b319-932b6c5551c7" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="9714666e-de05-4978-aba3-d620b627cfa1" />
+        <metaforaAtributoClaveMoniker Id="80da469f-6036-4b3c-a56e-def785331629" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="80482bb4-1039-43be-b02d-6c9e8598b932" absoluteBounds="4.5, 3.5, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="ec2c3644-ca2b-4060-b951-f5129c5f4136" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="9d34ebb8-8595-429c-9105-2464453ededf" edgePoints="[(4.375 : 3.625); (4.5 : 3.625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="cbd94f09-ccc6-49d6-87dd-8534a2049b84" />
+      <nodes>
+        <metaforaEnumerationMoniker Id="0ecb4c91-095e-4195-8bbc-035adbf3ac96" />
+        <metaforaAtributoSecundarioMoniker Id="80482bb4-1039-43be-b02d-6c9e8598b932" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAsociacion Id="a40b4d52-1245-4a39-aa42-5b545fc025fb" edgePoints="[(10.875 : 11.25); (10.875 : 12.625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseAsociaClaseMoniker Id="286d8152-f44f-42c2-a7b9-7ec04628b846" />
+      <relativeChildShapes />
+      <moveableDecoratorHostShapes>
+        <moveableDecoratorHostShape manuallySized="true" manuallyPlaced="true" absoluteBounds="10.9375, 11.9375, 0.76470373198390007, 0.181884765625" shapeFieldName="nombreRelacionDec" />
+      </moveableDecoratorHostShapes>
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="d533435a-138c-4e32-9b2c-4a9d5a7f1902" />
+        <metaforaClaseEnriquecidaMoniker Id="98672e9a-06d4-4f6d-96d3-faf00c7db76a" />
+      </nodes>
+    </metaforaAsociacion>
+    <metaforaAtributoClave Id="f51a32d4-1289-402b-a879-ee41b0122a29" absoluteBounds="7.875, 8.75, 1.75, 0.25">
+      <atributoClaveMoniker Id="20e8486b-aa62-4c2f-a003-3c068754a926" />
+    </metaforaAtributoClave>
+    <metaforaAtributoClave Id="09862e0b-8012-4d59-8f27-0fcf512edf52" absoluteBounds="20.625, 1, 1.75, 0.25">
+      <atributoClaveMoniker Id="c7cc3078-9bc1-4f83-953f-8bf8504f3a6c" />
+    </metaforaAtributoClave>
+    <metaforaAtributoClave Id="fc50285b-56ea-469a-aa45-5772416031b1" absoluteBounds="8, 5.875, 1.75, 0.25">
+      <atributoClaveMoniker Id="0a02aad2-83c3-4158-815e-ead1e9178046" />
+    </metaforaAtributoClave>
+    <metaforaAtributoClave Id="e0be7b7c-9669-4da3-b625-065a5d72f572" absoluteBounds="7.75, 3.125, 1.75, 0.25">
+      <atributoClaveMoniker Id="bbe743c8-daa8-4bff-9d01-efc285e3550e" />
+    </metaforaAtributoClave>
+    <metaforaAtributoClave Id="84adea27-8915-4463-a979-597e85e807ea" absoluteBounds="15.625, 15.125, 1.75, 0.25">
+      <atributoClaveMoniker Id="6f8272ab-5280-434e-8948-0a33b923ef1e" />
+    </metaforaAtributoClave>
+    <metaforaAtributoClave Id="006fbc7e-ecf2-4295-bdcc-55398003f4a9" absoluteBounds="7.75, 12.625, 1.75, 0.25">
+      <atributoClaveMoniker Id="8c06fe27-3c28-4d7a-8651-2c7f196c7c13" />
+    </metaforaAtributoClave>
+    <metaforaAtributoClave Id="80da469f-6036-4b3c-a56e-def785331629" absoluteBounds="17.75, 12.625, 1.75, 0.25">
+      <atributoClaveMoniker Id="cb9a37e7-8682-4b19-b0ff-f96fe3667f67" />
+    </metaforaAtributoClave>
+    <metaforaAtributoSecundario Id="423d7f8f-361d-4b53-9e46-b62c8e17c18b" absoluteBounds="20.625, 1.375, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="dcce7bf1-0b0d-4750-b12d-f3f0827f3cef" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="e79f9ef8-5279-4966-9b97-51da8893e3c6" edgePoints="[(20.5 : 1.5); (20.625 : 1.5)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="654fb07f-d64a-4391-a918-5cf73fdc46e4" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="54d82937-312a-4770-8db7-c65ab5e85e6e" />
+        <metaforaAtributoSecundarioMoniker Id="423d7f8f-361d-4b53-9e46-b62c8e17c18b" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="9dcd3714-9ab5-44d9-b07b-2ed1f31a84d0" absoluteBounds="20.625, 1.75, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="07c049c0-b7ea-4d92-8d95-497772a4f25e" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="ef929961-f6b5-4f64-93b7-83ea92cf6544" edgePoints="[(20.5 : 1.875); (20.625 : 1.875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="12d373b4-d73c-48aa-a416-828e4844a6bc" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="54d82937-312a-4770-8db7-c65ab5e85e6e" />
+        <metaforaAtributoSecundarioMoniker Id="9dcd3714-9ab5-44d9-b07b-2ed1f31a84d0" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="2b811fa6-6477-490d-929b-33fb98126226" absoluteBounds="20.625, 2.125, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="34133a8e-180b-46b4-801c-6245ef12fe5b" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="0d69e292-a99f-4334-97b8-042f0d5bb66d" edgePoints="[(20.5 : 2.25); (20.625 : 2.25)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="34d29035-15c2-4f1e-a1b0-063557bc34f2" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="54d82937-312a-4770-8db7-c65ab5e85e6e" />
+        <metaforaAtributoSecundarioMoniker Id="2b811fa6-6477-490d-929b-33fb98126226" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaHerencia Id="0a12ad26-8cc4-4622-97a3-42e360385e3f" edgePoints="[(17.75 : 3.62450109201647); (18.4913335792938 : 3.62450109201647); (18.4913335792938 : 2.875)]" manuallyRouted="true" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <cNHeredaCNMoniker Id="3a2ab8f3-d6e4-4597-9091-4eeb3b1a2909" />
+      <relativeChildShapes />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="17e755db-b4c8-47bf-8391-e2c01bcc42ef" />
+        <metaforaClaseNormalMoniker Id="54d82937-312a-4770-8db7-c65ab5e85e6e" />
+      </nodes>
+    </metaforaHerencia>
+    <metaforaOperacion Id="d6b1f952-f945-441b-954d-ed4e9e6c0e6c" absoluteBounds="20.625, 2.5, 2.125, 0.25">
+      <operacionMoniker Id="d0ecd4c7-53c1-4aaa-b794-5c85b1061236" />
+    </metaforaOperacion>
+    <metaforaConexionDirectaAClase Id="ab8b6ad8-37bc-4038-9085-f2679f03e776" edgePoints="[(20.5 : 2.625); (20.625 : 2.625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasOperacionMoniker Id="b324f08b-6208-41e9-bfc3-955a838ae145" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="54d82937-312a-4770-8db7-c65ab5e85e6e" />
+        <metaforaOperacionMoniker Id="d6b1f952-f945-441b-954d-ed4e9e6c0e6c" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="a71cadb2-870f-4d5b-ac87-eb307c0fe3fd" absoluteBounds="17.875, 3.75, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="397d6637-be22-46fd-b41f-40d5f32fefd8" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="bf553c61-e5aa-4bd7-b538-4b2737ac1cf2" edgePoints="[(17.75 : 3.875); (17.875 : 3.875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="d7543e70-0f81-4656-be73-fb4e249b22b2" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="17e755db-b4c8-47bf-8391-e2c01bcc42ef" />
+        <metaforaAtributoSecundarioMoniker Id="a71cadb2-870f-4d5b-ac87-eb307c0fe3fd" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="d48c1d37-9690-45be-a956-a1361cf7e2e5" absoluteBounds="17.875, 4.125, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="fbb77bb2-e32d-4e02-a8ea-d80a4b204888" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="d4509ec4-df95-48b3-be5f-17c78eeb608e" edgePoints="[(17.75 : 4.25); (17.875 : 4.25)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="64d845ad-06fe-495a-a1d6-de5ab2d03e9b" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="17e755db-b4c8-47bf-8391-e2c01bcc42ef" />
+        <metaforaAtributoSecundarioMoniker Id="d48c1d37-9690-45be-a956-a1361cf7e2e5" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaHerencia Id="cae59bfd-f0b4-4919-885a-f8abcd61f05c" edgePoints="[(22.674263473786 : 3.5); (22.674263473786 : 3.25); (19.8699896988888 : 3.25); (19.8699896988888 : 2.875)]" manuallyRouted="true" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <cNHeredaCNMoniker Id="9af0ad22-585c-45e2-b810-8a4b8abda0ce" />
+      <relativeChildShapes />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="24792158-d04a-4177-b2b3-db88e24aa957" />
+        <metaforaClaseNormalMoniker Id="54d82937-312a-4770-8db7-c65ab5e85e6e" />
+      </nodes>
+    </metaforaHerencia>
+    <metaforaOperacion Id="38774268-7b19-41dd-be75-d80313949e51" absoluteBounds="17.875, 4.625, 2, 0.25">
+      <operacionMoniker Id="a605d97e-4957-4da9-9ef6-2ba31925d26c" />
+    </metaforaOperacion>
+    <metaforaConexionDirectaAClase Id="6ca49fcd-138a-46ed-9fc6-f1f7aef5b6db" edgePoints="[(17.75 : 4.75); (17.875 : 4.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasOperacionMoniker Id="bc8e7bb3-2b5d-4340-a7e6-0d995a29d014" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="17e755db-b4c8-47bf-8391-e2c01bcc42ef" />
+        <metaforaOperacionMoniker Id="38774268-7b19-41dd-be75-d80313949e51" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaHerencia Id="29802f09-8d2e-4b9e-aa28-e842466fb02a" edgePoints="[(15.5351947125548 : 5.875); (15.5351947125548 : 5.375); (16.5077350522714 : 5.375); (16.5077350522714 : 5)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <cNHeredaCNMoniker Id="eed667ec-6914-4061-9df3-ec547d02799b" />
+      <relativeChildShapes />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="4374a8dd-b720-46fe-bac6-a9dcffe6c56c" />
+        <metaforaClaseNormalMoniker Id="17e755db-b4c8-47bf-8391-e2c01bcc42ef" />
+      </nodes>
+    </metaforaHerencia>
+    <metaforaHerencia Id="fb3f695a-8dd7-4f0d-8b6b-a7548b8267f6" edgePoints="[(18.4277344583755 : 5.875); (18.4277344583755 : 5.40895259476659); (17.2180954488686 : 5.40895259476659); (17.2180954488686 : 5)]" manuallyRouted="true" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <cNHeredaCNMoniker Id="207054fd-e4a0-493c-b746-b8036ac66d39" />
+      <relativeChildShapes />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="a9356ddd-990a-4001-8ead-26480a9afc85" />
+        <metaforaClaseNormalMoniker Id="17e755db-b4c8-47bf-8391-e2c01bcc42ef" />
+      </nodes>
+    </metaforaHerencia>
+    <metaforaAtributoSecundario Id="06c7d033-9608-4f6f-95a5-4e6aa654b509" absoluteBounds="20, 5.875, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="92e9923f-1728-49ee-a9c9-5bda82ab221a" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="0a82c16e-e54d-49ef-9965-6fb14e267a56" edgePoints="[(19.875 : 6); (20 : 6)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="eaccc9d1-82ea-43fa-a71a-f45de7960563" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="a9356ddd-990a-4001-8ead-26480a9afc85" />
+        <metaforaAtributoSecundarioMoniker Id="06c7d033-9608-4f6f-95a5-4e6aa654b509" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="4fbf76ed-667b-432d-a349-d07a91de31f3" absoluteBounds="20, 6.25, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="3228f854-7216-4fb4-a78c-e0c1a8954440" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="beaaf7dd-0915-4948-ac75-6782656fa804" edgePoints="[(19.875 : 6.375); (20 : 6.375)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="5ddb4680-b4e0-48db-b4dd-8eaf65d818b0" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="a9356ddd-990a-4001-8ead-26480a9afc85" />
+        <metaforaAtributoSecundarioMoniker Id="4fbf76ed-667b-432d-a349-d07a91de31f3" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaOperacion Id="b4236be2-7719-4869-9916-df4317691127" absoluteBounds="20, 6.75, 2, 0.25">
+      <operacionMoniker Id="4edb56f1-9d55-4e8f-8db5-9e853dab5f7a" />
+    </metaforaOperacion>
+    <metaforaConexionDirectaAClase Id="6d43d31c-b17d-436b-ada5-f47733066289" edgePoints="[(19.875 : 6.875); (20 : 6.875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasOperacionMoniker Id="ecadcda4-f8e0-4478-9891-95a3762ccef1" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="a9356ddd-990a-4001-8ead-26480a9afc85" />
+        <metaforaOperacionMoniker Id="b4236be2-7719-4869-9916-df4317691127" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaParametro Id="5200b797-7d1b-498e-954a-9b44694a288b" absoluteBounds="20.625, 7.125, 1.375, 0.25">
+      <parametroMoniker Id="ba91f52a-116b-48d4-bc7e-9b108a2c53d1" />
+    </metaforaParametro>
+    <metaforaConexionIndirectaAClase Id="6ad22401-4c73-4037-b147-e49a329d4ce7" edgePoints="[(21.3125 : 7); (21.3125 : 7.125)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <operacionHasParametroMoniker Id="cfd2c5f6-998f-4118-bbe7-60dd56310780" />
+      <nodes>
+        <metaforaOperacionMoniker Id="b4236be2-7719-4869-9916-df4317691127" />
+        <metaforaParametroMoniker Id="5200b797-7d1b-498e-954a-9b44694a288b" />
+      </nodes>
+    </metaforaConexionIndirectaAClase>
+    <metaforaParametro Id="a76e657f-4d60-4e5d-8e8d-8b012e67108b" absoluteBounds="20.625, 7.5, 1.375, 0.25">
+      <parametroMoniker Id="5a528f51-a596-42fe-a35d-9068187e8697" />
+    </metaforaParametro>
+    <metaforaConexionIndirectaAClase Id="4aa0d913-72d2-41ed-b762-ab6faa15fff6" edgePoints="[(20.3124995 : 7); (20.3124995 : 7.625); (20.625 : 7.625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <operacionHasParametroMoniker Id="026ac1ed-1fd1-44f3-a29a-1e32eb58d8e7" />
+      <nodes>
+        <metaforaOperacionMoniker Id="b4236be2-7719-4869-9916-df4317691127" />
+        <metaforaParametroMoniker Id="a76e657f-4d60-4e5d-8e8d-8b012e67108b" />
+      </nodes>
+    </metaforaConexionIndirectaAClase>
+    <metaforaAtributoSecundario Id="f7d06340-bd70-4316-bc04-109982a516cd" absoluteBounds="15.875, 5.875, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="fb7682fe-05b4-418d-81b9-2dbc1f4d8ad4" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="b8dee6e7-9b5c-4ad8-ac3e-8bfb33a50765" edgePoints="[(15.75 : 6); (15.875 : 6)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="451be845-05b4-4cea-ba2f-cc4c19e40890" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="4374a8dd-b720-46fe-bac6-a9dcffe6c56c" />
+        <metaforaAtributoSecundarioMoniker Id="f7d06340-bd70-4316-bc04-109982a516cd" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="af74449a-b9e2-44f4-8de5-0952f16fee1a" absoluteBounds="15.875, 6.25, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="faf56b58-3472-442d-af00-5591f0b655f2" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="16f62cdf-d04c-42db-a764-c824bb369934" edgePoints="[(15.75 : 6.375); (15.875 : 6.375)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="1c2494f9-c884-483d-b501-deb9b7cb1801" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="4374a8dd-b720-46fe-bac6-a9dcffe6c56c" />
+        <metaforaAtributoSecundarioMoniker Id="af74449a-b9e2-44f4-8de5-0952f16fee1a" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaOperacion Id="ab3161d1-81d6-4698-800f-5f7de7ea65d0" absoluteBounds="15.875, 6.75, 2, 0.25">
+      <operacionMoniker Id="e2038acc-70f3-452f-8908-c99650de3b02" />
+    </metaforaOperacion>
+    <metaforaConexionDirectaAClase Id="7a85e967-fc09-4900-a8c2-d83103847968" edgePoints="[(15.75 : 6.875); (15.875 : 6.875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasOperacionMoniker Id="aafc661d-950c-4ffb-81fb-f2eefb6f4c3f" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="4374a8dd-b720-46fe-bac6-a9dcffe6c56c" />
+        <metaforaOperacionMoniker Id="ab3161d1-81d6-4698-800f-5f7de7ea65d0" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaParametro Id="14969ef0-a5d3-46d5-a2df-b8dbf38e72d8" absoluteBounds="16.5, 7.125, 1.375, 0.25">
+      <parametroMoniker Id="1cd2c31e-334b-4e1c-838e-d954f9cd0acb" />
+    </metaforaParametro>
+    <metaforaConexionIndirectaAClase Id="9a7c0298-da8b-4270-99a5-15a1a7f85ed1" edgePoints="[(17.1875 : 7); (17.1875 : 7.125)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <operacionHasParametroMoniker Id="dc3185fc-0abf-4ccf-a847-94fd3e7f464c" />
+      <nodes>
+        <metaforaOperacionMoniker Id="ab3161d1-81d6-4698-800f-5f7de7ea65d0" />
+        <metaforaParametroMoniker Id="14969ef0-a5d3-46d5-a2df-b8dbf38e72d8" />
+      </nodes>
+    </metaforaConexionIndirectaAClase>
+    <metaforaParametro Id="b8981ac5-be46-4633-a90f-db7030de901d" absoluteBounds="16.5, 7.5, 1.375, 0.25">
+      <parametroMoniker Id="b6885d25-12f5-4c31-995c-ee06ab122ecd" />
+    </metaforaParametro>
+    <metaforaConexionIndirectaAClase Id="be04d19f-bc8e-477e-acfa-080457ebb785" edgePoints="[(16.265626875 : 7); (16.265626875 : 7.625); (16.5 : 7.625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <operacionHasParametroMoniker Id="c907dc06-a7a1-4b75-9a13-30704251b370" />
+      <nodes>
+        <metaforaOperacionMoniker Id="ab3161d1-81d6-4698-800f-5f7de7ea65d0" />
+        <metaforaParametroMoniker Id="b8981ac5-be46-4633-a90f-db7030de901d" />
+      </nodes>
+    </metaforaConexionIndirectaAClase>
+    <metaforaParametro Id="e96b31cb-32bf-4fc4-88cf-1ce3ac1bc60f" absoluteBounds="16.5, 7.875, 1.375, 0.25">
+      <parametroMoniker Id="5dea72f5-9f62-498c-b3b3-222b9b43f7b3" />
+    </metaforaParametro>
+    <metaforaConexionIndirectaAClase Id="e029d6a2-5ba0-45f1-9fae-dac25a599727" edgePoints="[(16.0390609375 : 7); (16.0390609375 : 8); (16.5 : 8)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <operacionHasParametroMoniker Id="efe43463-3d64-4df7-9a68-f6861ea1acf8" />
+      <nodes>
+        <metaforaOperacionMoniker Id="ab3161d1-81d6-4698-800f-5f7de7ea65d0" />
+        <metaforaParametroMoniker Id="e96b31cb-32bf-4fc4-88cf-1ce3ac1bc60f" />
+      </nodes>
+    </metaforaConexionIndirectaAClase>
+    <metaforaAtributoSecundario Id="880b84e0-ba3a-4e1b-8194-48dbe0d1ce95" absoluteBounds="8, 6.625, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="a926dfc9-1003-498c-a348-04b4a1854fcf" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="7a4b238d-8379-4d95-a7f7-4a3bb16fd773" edgePoints="[(9.875 : 6.75); (9.75 : 6.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="1fcfe602-eaa4-456d-b96f-d9b4b98af87b" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="665a9ef0-24c1-41cf-836f-077aefbd8204" />
+        <metaforaAtributoSecundarioMoniker Id="880b84e0-ba3a-4e1b-8194-48dbe0d1ce95" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="cf6d78e4-bbd1-42cc-b42a-509178bd808d" absoluteBounds="8, 7, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="16e29830-66ca-4d3b-ad66-dac5b32cfab3" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="5fb7b6c3-b1f2-4037-90d1-b4283f73e8ab" edgePoints="[(9.875 : 7.125); (9.75 : 7.125)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="1eabc766-3778-4253-9af6-eaf04f5ea520" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="665a9ef0-24c1-41cf-836f-077aefbd8204" />
+        <metaforaAtributoSecundarioMoniker Id="cf6d78e4-bbd1-42cc-b42a-509178bd808d" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaOperacion Id="f3f47c35-4d5b-4ac6-88a9-d5bc7352f2cb" absoluteBounds="12, 6.625, 1.75, 0.25">
+      <operacionMoniker Id="8bf325ac-2fdf-4fb9-96bf-554d0cd360d4" />
+    </metaforaOperacion>
+    <metaforaConexionDirectaAClase Id="0b60cc6f-b2fb-487c-ab0a-231072c0dc18" edgePoints="[(11.875 : 6.75); (12 : 6.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasOperacionMoniker Id="61e0ef53-0a6a-4afb-bc63-4992be2b07a7" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="665a9ef0-24c1-41cf-836f-077aefbd8204" />
+        <metaforaOperacionMoniker Id="f3f47c35-4d5b-4ac6-88a9-d5bc7352f2cb" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaConexionDirectaAClase Id="f9edce5d-ef7e-426c-97ef-e14aaeeec60e" edgePoints="[(10.75 : 14); (10.75 : 14.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseEnriquecidaReferencesEstiloClaseMoniker Id="66bd1d65-4564-472f-b475-8c042fd72a8c" />
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="98672e9a-06d4-4f6d-96d3-faf00c7db76a" />
+        <metaforaEstiloClaseMoniker Id="042ea65b-fd71-4d44-ac28-d363a4aaa6c4" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAtributoSecundario Id="98c3b2ac-8473-41b5-8331-e143aeab42cd" absoluteBounds="7.75, 13, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="40868b88-b28c-45e9-bc0e-3e98d73d5a4e" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="4147fb3b-4630-488e-a75d-bdd341dff15d" edgePoints="[(9.75 : 13.125); (9.5 : 13.125)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="1e7f8a7f-be1b-4081-8bbd-fce507f19d94" />
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="98672e9a-06d4-4f6d-96d3-faf00c7db76a" />
+        <metaforaAtributoSecundarioMoniker Id="98c3b2ac-8473-41b5-8331-e143aeab42cd" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaComposicion Id="9bc16f07-7e87-4b7d-b571-39aab634afa2" edgePoints="[(14.7246109375 : 15); (14.7246109375 : 13.591796875); (15.5 : 13.591796875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseComponeClaseMoniker Id="728cb6b0-2800-4003-9fd2-e0556f58b2aa" />
+      <relativeChildShapes />
+      <moveableDecoratorHostShapes>
+        <moveableDecoratorHostShape manuallyPlaced="true" absoluteBounds="14.875, 14.25, 1.2014565467834473, 0.181884765625" shapeFieldName="nombreRelacionDec" />
+      </moveableDecoratorHostShapes>
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="a69e97fb-3de2-41e3-9bd1-cc0300cd6558" />
+        <metaforaClaseNormalMoniker Id="9714666e-de05-4978-aba3-d620b627cfa1" />
+      </nodes>
+    </metaforaComposicion>
+    <metaforaAgregacion Id="4c78be4a-f8ea-4b03-a8ed-59b1a707857b" edgePoints="[(15.5 : 13.0771459375); (15.08105296875 : 13.0771459375); (15.08105296875 : 7.125)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseAgregaClaseMoniker Id="1886c956-85e3-4d0c-811b-e7639a4d4f0a" />
+      <relativeChildShapes />
+      <moveableDecoratorHostShapes>
+        <moveableDecoratorHostShape manuallyPlaced="true" absoluteBounds="15.125, 10.75, 1.4301552772521973, 0.181884765625" shapeFieldName="nombreRelacionDec" />
+      </moveableDecoratorHostShapes>
+      <nodes>
+        <metaforaClaseNormalMoniker Id="9714666e-de05-4978-aba3-d620b627cfa1" />
+        <metaforaClaseNormalMoniker Id="4374a8dd-b720-46fe-bac6-a9dcffe6c56c" />
+      </nodes>
+    </metaforaAgregacion>
+    <metaforaAtributoSecundario Id="c5a7dc39-ee32-4ca9-8c86-b2fe05b704d0" absoluteBounds="17.75, 13, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="4769b30d-db3b-4862-970a-9041d7a99aed" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="b8fbc652-bb30-4ac4-a905-1f2a33669de5" edgePoints="[(17.5 : 13.125); (17.75 : 13.125)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="8504b95a-35ff-4bf7-9d89-0926c8436200" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="9714666e-de05-4978-aba3-d620b627cfa1" />
+        <metaforaAtributoSecundarioMoniker Id="c5a7dc39-ee32-4ca9-8c86-b2fe05b704d0" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaOperacion Id="895fc7ee-7b30-4264-a049-b4cb8b47b416" absoluteBounds="17.75, 13.375, 2, 0.25">
+      <operacionMoniker Id="05a6467c-c9f2-43ca-b020-f120675a0f1b" />
+    </metaforaOperacion>
+    <metaforaConexionDirectaAClase Id="bb6d5e18-5a92-48a6-88ea-8382f3e303f2" edgePoints="[(17.5 : 13.5); (17.75 : 13.5)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasOperacionMoniker Id="77e66999-80d3-42f9-8b83-cde24c3a8dfc" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="9714666e-de05-4978-aba3-d620b627cfa1" />
+        <metaforaOperacionMoniker Id="895fc7ee-7b30-4264-a049-b4cb8b47b416" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaParametro Id="6260a633-1dcd-4262-84c4-f3a9900bcee3" absoluteBounds="18, 13.75, 1.75, 0.25">
+      <parametroMoniker Id="392e2816-0e68-499f-b38a-a4051c35e0b6" />
+    </metaforaParametro>
+    <metaforaConexionIndirectaAClase Id="863c2459-70a7-48a5-b9c9-87be4ff4ce3d" edgePoints="[(18.875 : 13.625); (18.875 : 13.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <operacionHasParametroMoniker Id="bf89e34a-1789-4d8d-8ac4-97f7a9ee090f" />
+      <nodes>
+        <metaforaOperacionMoniker Id="895fc7ee-7b30-4264-a049-b4cb8b47b416" />
+        <metaforaParametroMoniker Id="6260a633-1dcd-4262-84c4-f3a9900bcee3" />
+      </nodes>
+    </metaforaConexionIndirectaAClase>
+    <metaforaAsociacion Id="eedf5779-b36d-4e6b-87f7-164fc596811a" edgePoints="[(10.875 : 7.625); (10.875 : 8.75)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseAsociaClaseMoniker Id="ff322917-a2ed-4d6d-90de-5333c6f8e7e4" />
+      <relativeChildShapes />
+      <moveableDecoratorHostShapes>
+        <moveableDecoratorHostShape manuallyPlaced="true" absoluteBounds="11, 8.125, 0.33884680271148682, 0.181884765625" shapeFieldName="nombreRelacionDec" />
+      </moveableDecoratorHostShapes>
+      <nodes>
+        <metaforaClaseNormalMoniker Id="665a9ef0-24c1-41cf-836f-077aefbd8204" />
+        <metaforaClaseEnriquecidaMoniker Id="d533435a-138c-4e32-9b2c-4a9d5a7f1902" />
+      </nodes>
+    </metaforaAsociacion>
+    <metaforaAsociacion Id="e5525a70-c95b-4958-bb31-a4df0112afca" edgePoints="[(15.3759267630213 : 7.125); (15.3759267630213 : 8.87238236660077); (19.0692647635245 : 8.87238236660077); (19.0692647635245 : 7.125)]" manuallyRouted="true" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseAsociaClaseMoniker Id="249b5229-0d1e-47e7-b248-8feb033b10fc" />
+      <relativeChildShapes />
+      <moveableDecoratorHostShapes>
+        <moveableDecoratorHostShape manuallyPlaced="true" absoluteBounds="17, 8.5625, 0.38364660739898682, 0.181884765625" shapeFieldName="nombreRelacionDec" />
+      </moveableDecoratorHostShapes>
+      <nodes>
+        <metaforaClaseNormalMoniker Id="4374a8dd-b720-46fe-bac6-a9dcffe6c56c" />
+        <metaforaClaseNormalMoniker Id="a9356ddd-990a-4001-8ead-26480a9afc85" />
+      </nodes>
+    </metaforaAsociacion>
+    <metaforaAsociacion Id="e09133d1-cb46-4de1-a1f0-1806df6bba9e" edgePoints="[(11.5834257998118 : 7.625); (11.5834257998118 : 7.99336769842975); (13.5352941157472 : 7.99336769842975); (13.5352941157472 : 7.05647436377774); (14 : 7.05647436377774)]" manuallyRouted="true" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseAsociaClaseMoniker Id="2b9dfb07-899d-4b94-aaa2-61508efad413" />
+      <relativeChildShapes />
+      <moveableDecoratorHostShapes>
+        <moveableDecoratorHostShape manuallyPlaced="true" absoluteBounds="12.125, 8.0625, 1.0904335975646973, 0.181884765625" shapeFieldName="nombreRelacionDec" />
+      </moveableDecoratorHostShapes>
+      <nodes>
+        <metaforaClaseNormalMoniker Id="665a9ef0-24c1-41cf-836f-077aefbd8204" />
+        <metaforaClaseNormalMoniker Id="4374a8dd-b720-46fe-bac6-a9dcffe6c56c" />
+      </nodes>
+    </metaforaAsociacion>
+    <metaforaAtributoSecundario Id="db0536d1-2855-4be2-8e15-855f44935e09" absoluteBounds="24.25, 3.5, 1.75, 0.25">
+      <atributoSecundarioMoniker Id="161d5a37-903e-4e30-be3d-6e3dd7bc0652" />
+    </metaforaAtributoSecundario>
+    <metaforaConexionDirectaAClase Id="1bba078c-fd6f-47db-8369-a2c909a2485a" edgePoints="[(24.125 : 3.625); (24.25 : 3.625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasAtributoSecundarioMoniker Id="4177505f-2764-4c62-8612-6abd0fc80c6f" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="24792158-d04a-4177-b2b3-db88e24aa957" />
+        <metaforaAtributoSecundarioMoniker Id="db0536d1-2855-4be2-8e15-855f44935e09" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaAsociacion Id="55fc8cff-8def-457c-aaeb-12c35ea2127f" edgePoints="[(15.5 : 15.84375); (22.90625 : 15.84375); (22.90625 : 5)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseAsociaClaseMoniker Id="7a04da00-0927-4b63-9ce9-357633acd73d" />
+      <relativeChildShapes />
+      <moveableDecoratorHostShapes>
+        <moveableDecoratorHostShape manuallyPlaced="true" absoluteBounds="23, 12.5, 0.93772375583648682, 0.181884765625" shapeFieldName="nombreRelacionDec" />
+      </moveableDecoratorHostShapes>
+      <nodes>
+        <metaforaClaseEnriquecidaMoniker Id="a69e97fb-3de2-41e3-9bd1-cc0300cd6558" />
+        <metaforaClaseNormalMoniker Id="24792158-d04a-4177-b2b3-db88e24aa957" />
+      </nodes>
+    </metaforaAsociacion>
+    <metaforaOperacion Id="6c2084ed-d3d0-4f18-92a3-50e9d2cefe3a" absoluteBounds="24.25, 4, 2, 0.25">
+      <operacionMoniker Id="4934c0f1-e869-427a-bf1f-f1dd857a7321" />
+    </metaforaOperacion>
+    <metaforaConexionDirectaAClase Id="a36b513f-b226-4434-8a4f-b414dc721180" edgePoints="[(24.125 : 4.125); (24.25 : 4.125)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <clasificadorHasOperacionMoniker Id="bea2eaa3-6b12-4dd7-9899-c17cdb0ed4e1" />
+      <nodes>
+        <metaforaClaseNormalMoniker Id="24792158-d04a-4177-b2b3-db88e24aa957" />
+        <metaforaOperacionMoniker Id="6c2084ed-d3d0-4f18-92a3-50e9d2cefe3a" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaParametro Id="eda632f9-56ed-41df-8965-0337fffb03a9" absoluteBounds="24.25, 4.375, 2, 0.25">
+      <parametroMoniker Id="85ae9a95-7bf2-40fb-80d7-b3145b2d4503" />
+    </metaforaParametro>
+    <metaforaConexionIndirectaAClase Id="880fc592-fc70-4a6e-bb72-677d8315d2be" edgePoints="[(25.25 : 4.25); (25.25 : 4.375)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <operacionHasParametroMoniker Id="06321073-d51b-418a-9412-db35d4c8dac1" />
+      <nodes>
+        <metaforaOperacionMoniker Id="6c2084ed-d3d0-4f18-92a3-50e9d2cefe3a" />
+        <metaforaParametroMoniker Id="eda632f9-56ed-41df-8965-0337fffb03a9" />
+      </nodes>
+    </metaforaConexionIndirectaAClase>
+    <metaforaEnumeration Id="f1e6c4be-afa0-4f29-9fac-a0406103c9a1" absoluteBounds="2.25, 5.5, 2, 1.25">
+      <claseEnumerationMoniker Id="f87a1e0e-38de-4e31-9a26-d010c1a46640" />
+    </metaforaEnumeration>
+    <metaforaLiteral Id="e39b63b7-1654-4c2f-979e-51a6546a4f22" absoluteBounds="4.375, 5.5, 1.75, 0.25">
+      <literalMoniker Id="88cf2eb8-d991-44e4-8e6b-1056fd9dc69c" />
+    </metaforaLiteral>
+    <metaforaConexionDirectaAClase Id="751b5eb4-2439-4e98-999f-486274a5238a" edgePoints="[(4.25 : 5.625); (4.375 : 5.625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseEnumerationHasLiteralMoniker Id="4f4aa749-0884-41c9-9d27-5b7e75f2e959" />
+      <nodes>
+        <metaforaEnumerationMoniker Id="f1e6c4be-afa0-4f29-9fac-a0406103c9a1" />
+        <metaforaLiteralMoniker Id="e39b63b7-1654-4c2f-979e-51a6546a4f22" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaLiteral Id="9fe2a97f-03b3-47b8-8a6e-5bfa8e00a129" absoluteBounds="4.375, 5.875, 1.75, 0.25">
+      <literalMoniker Id="c2fa86b5-b0ff-4041-b231-1576cf992837" />
+    </metaforaLiteral>
+    <metaforaConexionDirectaAClase Id="e57aed19-dc67-4a73-a77c-93e8eb9e2ee2" edgePoints="[(4.25 : 6); (4.375 : 6)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <claseEnumerationHasLiteralMoniker Id="0defcad2-b330-4b86-8ceb-c84874679aff" />
+      <nodes>
+        <metaforaEnumerationMoniker Id="f1e6c4be-afa0-4f29-9fac-a0406103c9a1" />
+        <metaforaLiteralMoniker Id="9fe2a97f-03b3-47b8-8a6e-5bfa8e00a129" />
+      </nodes>
+    </metaforaConexionDirectaAClase>
+    <metaforaParametro Id="81e00b6a-3695-4549-8729-83884a64cc2c" absoluteBounds="24.25, 4.75, 2, 0.25">
+      <parametroMoniker Id="f36c48ac-bf68-45d1-a56b-b58a98eb69ff" />
+    </metaforaParametro>
+    <metaforaConexionIndirectaAClase Id="d9f0cccf-e692-4a3b-adb3-28bb802267be" edgePoints="[(26.25 : 4.125); (26.625 : 4.125); (26.625 : 4.875); (26.25 : 4.875)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <operacionHasParametroMoniker Id="2bceeccf-0da9-4750-8d5b-3ade3e34ffcc" />
+      <nodes>
+        <metaforaOperacionMoniker Id="6c2084ed-d3d0-4f18-92a3-50e9d2cefe3a" />
+        <metaforaParametroMoniker Id="81e00b6a-3695-4549-8729-83884a64cc2c" />
+      </nodes>
+    </metaforaConexionIndirectaAClase>
+  </nestedChildShapes>
+</nCAEFSMGAClassWebDiagram>

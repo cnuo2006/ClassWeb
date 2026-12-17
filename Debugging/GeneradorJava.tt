@@ -1,0 +1,775 @@
+﻿<#@ template inherits="Microsoft.VisualStudio.TextTemplating.VSHost.ModelingTextTransformation" language="C#" hostspecific="True"#>
+<#@ output extension=".java" #>
+<#@ NCAEFSMGAClassWeb processor="NCAEFSMGAClassWebDirectiveProcessor" requires="fileName='Sample.NCAEFSMGAClassWeb'" #>
+<#@ include file="EF.utility.CS.ttinclude" #>
+<#
+    var fileManager = EntityFrameworkTemplateFileManager.Create(this);
+
+    foreach (Clasificador clasificador in this.ClassWeb.Clasificador)
+    {
+        fileManager.StartNewFile(clasificador.nombre + ".java");
+
+        bool necesitaImportar = false;
+
+        if (NecesitaImportarDate(clasificador))
+        {
+            WriteLine("import java.util.Date;");
+            necesitaImportar = true;
+        }
+
+        if (NecesitaImportarList(clasificador))
+        {
+            WriteLine("import java.util.List;");
+            necesitaImportar = true;
+        }
+
+        if (NecesitaImportarArrayList(clasificador))
+        {
+            WriteLine("import java.util.ArrayList;");
+            necesitaImportar = true;
+        }
+
+        if (necesitaImportar)
+        {
+            WriteLine("");
+        }
+
+        GenerarClasificador(clasificador);
+    }
+
+    fileManager.Process();
+#>
+
+<#+
+// Generación de clases y enumerados -----------------------------------------------
+
+    private void GenerarClasificador(Clasificador clasificador)
+    {
+        if (clasificador is ClaseEnumeration)
+        {
+            ClaseEnumeration enumeracion = (ClaseEnumeration)clasificador;
+
+            GenerarCabeceraEnum(enumeracion);
+            GenerarLiteralesEnum(enumeracion);
+            GenerarAtributosSecundarios(enumeracion);
+            GenerarConstructorEnum(enumeracion);
+            GenerarOperacionesDeAtributosSecundarios(enumeracion);
+            GenerarOperacionesPropias(enumeracion);
+        }
+        else
+        {
+            Clase clase = (Clase)clasificador;
+
+            GenerarCabeceraClase(clase);
+            GenerarAtributoPrimario(clase);
+            GenerarAtributosSecundarios(clase);
+            GenerarAtributosDeRelacion(clase);
+            GenerarConstructorClase(clase);
+            GenerarOperacionDeAtributoPrimario(clase);
+            GenerarOperacionesDeAtributosSecundarios(clase);
+            GenerarOperacionesDeRelaciones(clase);
+            GenerarOperacionesPropias(clase);
+        }
+
+        WriteLine("}");
+    }
+
+// Cabeceras -----------------------------------------------------------------------
+    private void GenerarCabeceraEnum(ClaseEnumeration enumeracion)
+    {
+        WriteLine("public enum {0} {{", enumeracion.nombre);
+    }
+
+    private void GenerarCabeceraClase(Clase clase)
+    {
+        string modificadorAbstracto = clase.esAbstracta ? "abstract " : "";
+        string herencia = "";
+
+        if (clase.ClasePadre != null)
+        {
+            herencia = string.Format("extends {0} ", clase.ClasePadre.nombre);
+        }
+
+        WriteLine("public {0}class {1} {2}{{", modificadorAbstracto, clase.nombre, herencia);
+    }
+
+// Literales y valores por defecto -------------------------------------------------
+    private void GenerarLiteralesEnum(ClaseEnumeration enumeracion)
+    {
+        int totalLiterales = enumeracion.Literal.Count;
+        int totalAtributos = enumeracion.AtributoSecundario.Count;
+        bool tieneAtributos = totalAtributos > 0;
+        int indiceLiteral = 0;
+
+        foreach (Literal literal in enumeracion.Literal)
+        {
+            string separadorLiteral = indiceLiteral < totalLiterales - 1 ? "," : ";";
+
+            Write("\t{0}", literal.nombre);
+
+            if (tieneAtributos)
+            {
+                Write("(");
+
+                int indiceAtributo = 0;
+
+                foreach (AtributoSecundario atributo in enumeracion.AtributoSecundario)
+                {
+                    string separadorAtributo = indiceAtributo++ < totalAtributos - 1 ? ", " : "";
+
+                    Write("{0}{1}", ObtenerValorPorDefectoSegunTipo(atributo.tipo.ToString()), separadorAtributo);
+                }
+
+                Write(")");
+            }
+
+            WriteLine("{0}", separadorLiteral);
+            indiceLiteral++;
+        }
+    }
+
+    private string ObtenerValorPorDefectoSegunTipo(string tipo)
+    {
+        switch (tipo.ToLowerInvariant())
+        {
+            case "int":
+            case "integer":
+                return "0";
+
+            case "long":
+                return "0L";
+
+            case "double":
+                return "0.0";
+
+            case "float":
+                return "0.0f";
+
+            case "boolean":
+                return "true";
+
+            case "string":
+                return "\"\"";
+
+            case "char":
+            case "character":
+                return "'\\0'";
+
+            case "byte":
+            case "short":
+                return "0";
+
+            default:
+                return ObtenerValorSegunTipoPersonalizado(tipo);
+        }
+    }
+
+    private string ObtenerValorSegunTipoPersonalizado(string nombreTipo)
+    {
+        foreach (Clasificador clasificador in this.ClassWeb.Clasificador)
+        {
+            if (clasificador.nombre.Equals(nombreTipo, StringComparison.OrdinalIgnoreCase))
+            {
+                if (clasificador is ClaseEnumeration)
+                {
+                    ClaseEnumeration enumeracion = (ClaseEnumeration)clasificador;
+
+                    Literal primerLiteral = enumeracion.Literal.FirstOrDefault();
+
+                    string nombreLiteral = primerLiteral != null ? primerLiteral.nombre : "VALOR_DESCONOCIDO";
+
+                    return string.Format("{0}.{1}", enumeracion.nombre, nombreLiteral);
+                }
+
+                if (clasificador is Clase)
+                {
+                    return "null";
+                }
+            }
+        }
+
+        return "null";
+    }
+
+// Atributos -----------------------------------------------------------------------
+
+    private void GenerarAtributoPrimario(Clase clase)
+    {
+        if (clase.AtributoClave != null)
+        {
+            GenerarAtributo(clase.AtributoClave);
+        }
+    }
+
+    private void GenerarAtributosSecundarios(Clasificador clasificador)
+    {
+        foreach (AtributoSecundario atributo in clasificador.AtributoSecundario)
+        {
+            GenerarAtributo(atributo);
+        }
+    }
+
+    private void GenerarAtributo(Atributo atributo)
+    {
+        string visibilidad = atributo.visibilidad.ToString().ToLowerInvariant();
+        string modificadorEstatico = atributo.esEstatico ? "static " : "";
+        string modificadorFinal = atributo.esReadOnly ? "final " : "";
+        string tipo = ObtenerTipoJava(atributo.tipo.ToString());
+
+        WriteLine("\t{0} {1}{2}{3} {4};", visibilidad, modificadorEstatico, modificadorFinal, tipo, atributo.nombre);
+    }
+
+// Atributos de relaciones ---------------------------------------------------------
+
+    private void GenerarAtributosDeRelacion(Clase clase)
+    {
+        foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseDestino(clase))
+        {
+            string nombre = ObtenerNombreRelacionDestino(relacion);
+            string tipo = TipoConCardinalidad(relacion.cardinalidadDestino, relacion.ClaseDestino.nombre);
+
+            WriteLine("\tprivate {0} {1};", tipo, nombre);
+        }
+
+        foreach (ClaseAsociaClase asociacion in ClaseAsociaClase.GetLinksToClaseAsociada(clase))
+        {
+            string nombre = ObtenerNombreRelacionOrigen(asociacion);
+            string tipo = TipoConCardinalidad(asociacion.cardinalidadOrigen, asociacion.ClaseAsociada.nombre);
+
+            WriteLine("\tprivate {0} {1};", tipo, nombre);
+        }
+    }
+
+    private string ObtenerNombreRelacionDestino(RelacionCardinalidad relacion)
+    {
+        if (!string.IsNullOrEmpty(relacion.nombreDestino))
+        {
+            return relacion.nombreDestino;
+        }
+
+        return relacion.nombreRelacion;
+    }
+
+    private string ObtenerNombreRelacionOrigen(RelacionCardinalidad relacion)
+    {
+        if (!string.IsNullOrEmpty(relacion.nombreOrigen))
+        {
+            return relacion.nombreOrigen;
+        }
+
+        return relacion.nombreRelacion;
+    }
+
+    private string TipoConCardinalidad(TipoCardinalidad cardinalidad, string tipo)
+    {
+        string tipoJava = ObtenerTipoJava(tipo);
+
+        if (EsLista(cardinalidad))
+        {
+            return string.Format("List<{0}>", tipoJava);
+        }
+
+        return tipoJava;
+    }
+
+// Constructores -------------------------------------------------------------------
+    private void GenerarConstructorEnum(ClaseEnumeration enumeracion)
+    {
+        int totalAtributos = enumeracion.AtributoSecundario.Count;
+
+        if (totalAtributos == 0)
+        {
+            return;
+        }
+
+        WriteLine("");
+        Write("\t{0}(", enumeracion.nombre);
+
+        int indice = 0;
+
+        foreach (AtributoSecundario atributo in enumeracion.AtributoSecundario)
+        {
+            string separador = indice++ < totalAtributos - 1 ? ", " : "";
+
+            Write("{0} {1}{2}", ObtenerTipoJava(atributo.tipo.ToString()), atributo.nombre, separador);
+        }
+
+        WriteLine(") {");
+
+        foreach (AtributoSecundario atributo in enumeracion.AtributoSecundario)
+        {
+            WriteLine("\t\tthis.{0} = {0};", atributo.nombre);
+        }
+
+        WriteLine("\t}");
+    }
+
+    private void GenerarConstructorClase(Clase clase)
+    {
+        string visibilidad = clase.esAbstracta ? "protected" : "public";
+        string parametros = ObtenerParametrosConstructor(clase);
+
+        WriteLine("");
+        WriteLine("\t{0} {1}({2}) {{", visibilidad, clase.nombre, parametros);
+
+        if (clase.ClasePadre != null)
+        {
+            string argumentos = ObtenerArgumentosConstructor(clase.ClasePadre);
+
+            WriteLine("\t\tsuper({0});", argumentos);
+        }
+
+        if (clase.AtributoClave != null &&
+            !clase.AtributoClave.esEstatico)
+        {
+            WriteLine("\t\tthis.{0} = {0};", clase.AtributoClave.nombre);
+        }
+
+        foreach (AtributoSecundario atributo in clase.AtributoSecundario)
+        {
+            if (!atributo.esEstatico)
+            {
+                WriteLine("\t\tthis.{0} = {0};", atributo.nombre);
+            }
+        }
+
+        GenerarAsignacionRelacionesRecibidas(clase);
+        GenerarInicializacionComposicionesMultiples(clase);
+
+        WriteLine("\t}");
+        WriteLine("");
+    }
+
+    private string ObtenerParametrosConstructor(Clase clase)
+    {
+        string parametros = "";
+
+        if (clase.ClasePadre != null)
+        {
+            parametros = ObtenerParametrosConstructor(clase.ClasePadre);
+        }
+
+        if (clase.AtributoClave != null && !clase.AtributoClave.esEstatico)
+        {
+            parametros = AgregarParametroConstructor(parametros, ObtenerTipoJava(clase.AtributoClave.tipo.ToString()), clase.AtributoClave.nombre);
+        }
+
+        foreach (AtributoSecundario atributo in clase.AtributoSecundario)
+        {
+            if (!atributo.esEstatico)
+            {
+                parametros = AgregarParametroConstructor(parametros, ObtenerTipoJava(atributo.tipo.ToString()), atributo.nombre);
+            }
+        }
+
+        foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseDestino(clase))
+        {
+            if (!EsComposicionMultipleDestino(relacion))
+            {
+                parametros = AgregarParametroConstructor(parametros,
+                    TipoConCardinalidad(relacion.cardinalidadDestino, relacion.ClaseDestino.nombre),
+                    ObtenerNombreRelacionDestino(relacion));
+            }
+        }
+
+        foreach (ClaseAsociaClase asociacion in ClaseAsociaClase.GetLinksToClaseAsociada(clase))
+        {
+            parametros = AgregarParametroConstructor(
+                parametros,
+                TipoConCardinalidad(asociacion.cardinalidadOrigen, asociacion.ClaseAsociada.nombre),
+                ObtenerNombreRelacionOrigen(asociacion));
+        }
+
+        return parametros;
+    }
+
+    private string AgregarParametroConstructor(string parametros, string tipo, string nombre)
+    {
+        string separador = string.IsNullOrEmpty(parametros) ? "" : ", ";
+
+        return parametros + separador + tipo + " " + nombre;
+    }
+
+    private string ObtenerArgumentosConstructor(Clase clase)
+    {
+        string argumentos = "";
+
+        if (clase.ClasePadre != null)
+        {
+            argumentos = ObtenerArgumentosConstructor(clase.ClasePadre);
+        }
+
+        if (clase.AtributoClave != null &&!clase.AtributoClave.esEstatico)
+        {
+            argumentos = AgregarArgumentoConstructor(argumentos, clase.AtributoClave.nombre);
+        }
+
+        foreach (AtributoSecundario atributo in clase.AtributoSecundario)
+        {
+            if (!atributo.esEstatico)
+            {
+                argumentos = AgregarArgumentoConstructor(argumentos, atributo.nombre);
+            }
+        }
+
+        foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseDestino(clase))
+        {
+            if (!EsComposicionMultipleDestino(relacion))
+            {
+                argumentos = AgregarArgumentoConstructor(argumentos, ObtenerNombreRelacionDestino(relacion));
+            }
+        }
+
+        foreach (ClaseAsociaClase asociacion in ClaseAsociaClase.GetLinksToClaseAsociada(clase))
+        {
+            argumentos = AgregarArgumentoConstructor(argumentos, ObtenerNombreRelacionOrigen(asociacion));
+        }
+
+        return argumentos;
+    }
+
+    private string AgregarArgumentoConstructor(string argumentos, string nombre)
+    {
+        string separador = string.IsNullOrEmpty(argumentos) ? "" : ", ";
+
+        return argumentos + separador + nombre;
+    }
+
+// Asignación e inicialización de relaciones ---------------------------------------
+    private void GenerarAsignacionRelacionesRecibidas(Clase clase)
+    {
+        foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseDestino(clase))
+        {
+            if (!EsComposicionMultipleDestino(relacion))
+            {
+                string nombre = ObtenerNombreRelacionDestino(relacion);
+
+                WriteLine("\t\tthis.{0} = {0};", nombre);
+            }
+        }
+
+        foreach (ClaseAsociaClase asociacion in ClaseAsociaClase.GetLinksToClaseAsociada(clase))
+        {
+            string nombre = ObtenerNombreRelacionOrigen(asociacion);
+
+            WriteLine("\t\tthis.{0} = {0};", nombre);
+        }
+    }
+
+    private void GenerarInicializacionComposicionesMultiples(Clase clase)
+    {
+        foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseDestino(clase))
+        {
+            if (EsComposicionMultipleDestino(relacion))
+            {
+                string nombre = ObtenerNombreRelacionDestino(relacion);
+
+                WriteLine( "\t\tthis.{0} = new ArrayList<>();", nombre);
+            }
+        }
+    }
+
+    private bool EsComposicionMultipleDestino(
+        RelacionCardinalidad relacion)
+    {
+        return relacion is ClaseComponeClase &&
+            EsLista(relacion.cardinalidadDestino);
+    }
+
+// Operaciones de atributos --------------------------------------------------------
+
+    private void GenerarOperacionDeAtributoPrimario(Clase clase)
+    {
+        if (clase.AtributoClave != null)
+        {
+            GenerarOperacionesDeAtributo(clase.AtributoClave);
+            WriteLine("");
+        }
+    }
+
+    private void GenerarOperacionesDeAtributosSecundarios(
+        Clasificador clasificador)
+    {
+        foreach (AtributoSecundario atributo in clasificador.AtributoSecundario)
+        {
+            GenerarOperacionesDeAtributo(atributo);
+            WriteLine("");
+        }
+    }
+
+    private void GenerarOperacionesDeAtributo(Atributo atributo)
+    {
+        string nombreMetodo = ObtenerNombreMetodo(atributo.nombre);
+        string tipo = ObtenerTipoJava(atributo.tipo.ToString());
+        string acceso = atributo.esEstatico ? atributo.nombre : "this." + atributo.nombre;
+        string modificadorEstatico = atributo.esEstatico ? "static " : "";
+
+        WriteLine("\tpublic {0}{1} get{2}() {{", modificadorEstatico, tipo, nombreMetodo);
+        WriteLine("\t\treturn {0};", acceso);
+        WriteLine("\t}");
+
+        if (!atributo.esReadOnly)
+        {
+            WriteLine("\tpublic {0}void set{1}({2} valor) {{", modificadorEstatico, nombreMetodo, tipo);
+            WriteLine("\t\t{0} = valor;", acceso);
+            WriteLine("\t}");
+        }
+    }
+
+// Operaciones de relaciones -------------------------------------------------------
+    private void GenerarOperacionesDeRelaciones(Clase clase)
+    {
+        foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseDestino(clase))
+        {
+            GenerarAccesor(
+                TipoConCardinalidad(relacion.cardinalidadDestino,relacion.ClaseDestino.nombre),
+                ObtenerNombreRelacionDestino(relacion));
+        }
+
+        foreach (ClaseAsociaClase asociacion in ClaseAsociaClase.GetLinksToClaseAsociada(clase))
+        {
+            GenerarAccesor(
+                TipoConCardinalidad( asociacion.cardinalidadOrigen, asociacion.ClaseAsociada.nombre),
+                ObtenerNombreRelacionOrigen(asociacion));
+        }
+    }
+
+    private void GenerarAccesor(string tipo, string nombreAtributo)
+    {
+        string nombreMetodo = ObtenerNombreMetodo(nombreAtributo);
+
+        WriteLine("\tpublic {0} get{1}() {{", tipo, nombreMetodo);
+        WriteLine("\t\treturn this.{0};", nombreAtributo);
+        WriteLine("\t}");
+
+        WriteLine("\tpublic void set{0}({1} valor) {{", nombreMetodo, tipo);
+        WriteLine("\t\tthis.{0} = valor;", nombreAtributo);
+        WriteLine("\t}");
+
+        WriteLine("");
+    }
+
+// Operaciones propias -------------------------------------------------------------
+    private void GenerarOperacionesPropias(Clasificador clasificador)
+    {
+        foreach (Operacion operacion in clasificador.Operacion)
+        {
+            string modificadorEstatico = operacion.esEstatico ? "static " : "";
+            string tipoDevuelto = ObtenerTipoJava(operacion.tipo.ToString());
+            string visibilidad = operacion.visibilidad.ToString().ToLowerInvariant();
+
+            Write("\t{0} {1}{2} {3}(", visibilidad, modificadorEstatico, tipoDevuelto, operacion.nombre);
+
+            GenerarParametrosDeOperaciones(operacion);
+
+            WriteLine(") {");
+            WriteLine("\t\t// ToDo");
+
+            if (tipoDevuelto != "void")
+            {
+                WriteLine("\t\treturn {0};", ObtenerValorDevueltoPorDefectoSegunTipo(tipoDevuelto));
+            }
+
+            WriteLine("\t}");
+        }
+    }
+
+    private void GenerarParametrosDeOperaciones(Operacion operacion)
+    {
+        int total = operacion.Parametro.Count;
+        int indice = 0;
+
+        foreach (Parametro parametro in operacion.Parametro)
+        {
+            string separador = indice < total - 1 ? ", " : "";
+
+            Write("{0} {1}{2}", ObtenerTipoJava(parametro.tipo.ToString()), parametro.nombre, separador);
+
+            indice++;
+        }
+    }
+
+// Nombres y tipos Java ------------------------------------------------------------
+
+    private string ObtenerNombreMetodo(string nombre)
+    {
+        if (string.IsNullOrEmpty(nombre))
+        {
+            return nombre;
+        }
+
+        return char.ToUpperInvariant(nombre.First()) + nombre.Substring(1);
+    }
+
+    private string ObtenerTipoJava(string tipo)
+    {
+        switch (tipo.ToLowerInvariant())
+        {
+            case "string": return "String";
+            case "integer":
+            case "int": return "int";
+            case "long": return "long";
+            case "double": return "double";
+            case "float": return "float";
+            case "boolean": return "boolean";
+            case "character":
+            case "char": return "char";
+            case "byte": return "byte";
+            case "short": return "short";
+            case "void": return "void";
+            default: return tipo;
+        }
+    }
+
+    private string ObtenerValorDevueltoPorDefectoSegunTipo(string tipo)
+    {
+        switch (tipo.ToLowerInvariant())
+        {
+            case "int":
+            case "integer": return "0";
+            case "long": return "0L";
+            case "double": return "0.0";
+            case "float": return "0.0f";
+            case "boolean": return "true";
+            case "string": return "\"\"";
+            case "char":
+            case "character": return "'\\0'";
+            case "byte":
+            case "short": return "0";
+            default: return "null";
+        }
+    }
+
+    private bool EsLista(TipoCardinalidad cardinalidad)
+    {
+        return cardinalidad == TipoCardinalidad.CeroMuchos || cardinalidad == TipoCardinalidad.UnoMuchos;
+    }
+
+// Importaciones -------------------------------------------------------------------
+    private bool NecesitaImportarDate(Clasificador clasificador)
+    {
+        foreach (AtributoSecundario atributo in clasificador.AtributoSecundario)
+        {
+            if (EsTipoDate(atributo.tipo.ToString()))
+            {
+                return true;
+            }
+        }
+
+        if (clasificador is Clase)
+        {
+            Clase clase = (Clase)clasificador;
+
+            if (clase.AtributoClave != null && EsTipoDate(clase.AtributoClave.tipo.ToString()))
+            {
+                return true;
+            }
+
+            foreach (Operacion operacion in clase.Operacion)
+            {
+                if (EsTipoDate(operacion.tipo.ToString()))
+                {
+                    return true;
+                }
+
+                foreach (Parametro parametro in operacion.Parametro)
+                {
+                    if (EsTipoDate(parametro.tipo.ToString()))
+                    {
+                        return true;
+                    }
+                }
+            }
+        }
+
+        return false;
+    }
+
+    private bool NecesitaImportarList(Clasificador clasificador)
+    {
+        if (NecesitaImportarArrayList(clasificador))
+        {
+            return true;
+        }
+
+        foreach (AtributoSecundario atributo in clasificador.AtributoSecundario)
+        {
+            if (EsTipoList(atributo.tipo.ToString()))
+            {
+                return true;
+            }
+        }
+
+        if (clasificador is Clase)
+        {
+            Clase clase = (Clase)clasificador;
+
+            if (clase.AtributoClave != null && EsTipoList(clase.AtributoClave.tipo.ToString()))
+            {
+                return true;
+            }
+
+            foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseDestino(clase))
+            {
+                if (EsLista(relacion.cardinalidadDestino))
+                {
+                    return true;
+                }
+            }
+
+            foreach (ClaseAsociaClase asociacion in ClaseAsociaClase.GetLinksToClaseAsociada(clase))
+            {
+                if (EsLista(asociacion.cardinalidadOrigen))
+                {
+                    return true;
+                }
+            }
+
+            foreach (Operacion operacion in clase.Operacion)
+            {
+                if (EsTipoList(operacion.tipo.ToString()))
+                {
+                    return true;
+                }
+
+                foreach (Parametro parametro in operacion.Parametro)
+                {
+                    if (EsTipoList(parametro.tipo.ToString()))
+                    {
+                        return true;
+                    }
+                }
+            }
+        }
+
+        return false;
+    }
+
+    private bool NecesitaImportarArrayList(Clasificador clasificador)
+    {
+        if (clasificador is Clase)
+        {
+            Clase clase = (Clase)clasificador;
+
+            foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseDestino(clase))
+            {
+                if (EsComposicionMultipleDestino(relacion))
+                {
+                    return true;
+                }
+            }
+        }
+
+        return false;
+    }
+
+    private bool EsTipoDate(string tipo)
+    {
+        return tipo.Equals("Date", StringComparison.OrdinalIgnoreCase);
+    }
+
+    private bool EsTipoList(string tipo)
+    {
+        return tipo.Equals("List", StringComparison.OrdinalIgnoreCase) || tipo.StartsWith("List<", StringComparison.OrdinalIgnoreCase);
+    }
+#>

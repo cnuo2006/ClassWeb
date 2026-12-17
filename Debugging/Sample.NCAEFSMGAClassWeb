@@ -1,0 +1,395 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<classWeb xmlns:dm0="http://schemas.microsoft.com/VisualStudio/2008/DslTools/Core" dslVersion="1.0.0.0" Id="99b47b70-354c-4a54-8894-74c72d6accab" xmlns="http://schemas.microsoft.com/dsltools/NCAEFSMGAClassWeb">
+  <clasificador>
+    <classWebHasClasificador Id="e444025f-cef3-44c8-ab6e-dfef492a3315">
+      <claseEnriquecida Id="4ece7f98-dc5a-4064-9860-52d1e3dd5a36" nombre="Alumno" esAbstracta="false">
+        <operacion>
+          <clasificadorHasOperacion Id="f2b8c2aa-61d7-434d-91e6-df927590b591">
+            <operacion Id="b6ccb2ec-1844-4ebc-a0bc-f8fda820e211" nombre="estudiaAsignatura" esEstatico="false">
+              <parametro>
+                <operacionHasParametro Id="1df35553-b9de-4115-aff1-f940cfe459db">
+                  <parametro Id="eded4486-c2a0-452b-ac27-0cf6b353a9ff" nombre="asignatura" tipo="Asignatura" direccion="Entrada" />
+                </operacionHasParametro>
+              </parametro>
+            </operacion>
+          </clasificadorHasOperacion>
+        </operacion>
+        <atributoSecundario>
+          <clasificadorHasAtributoSecundario Id="2287c5b0-c130-4a4e-8f6d-79f098ce8af8">
+            <atributoSecundario Id="c6ec5154-ba53-4f82-847c-81d58997bc50" nombre="nombre" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+          <clasificadorHasAtributoSecundario Id="f1b877e3-229e-4bf0-bd3a-58072c8bf432">
+            <atributoSecundario Id="1ce13ea6-cf76-4299-ab99-778ca6a142e6" nombre="apellido" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+          <clasificadorHasAtributoSecundario Id="aff0fb74-176e-4685-9b49-20578049ac83">
+            <atributoSecundario Id="539d93a8-d250-4c24-a953-d658cae95f2c" nombre="curso" tipo="Curso" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+        </atributoSecundario>
+        <atributoClave>
+          <claseHasAtributoClave Id="da66397e-32b4-4fa9-a3a3-2267ddc7b1f4">
+            <atributoClave Id="20e8486b-aa62-4c2f-a003-3c068754a926" nombre="matricula" visibilidad="Private" esEstatico="false" esReadOnly="true" />
+          </claseHasAtributoClave>
+        </atributoClave>
+        <claseAsociadora>
+          <claseAsociaClase Id="286d8152-f44f-42c2-a7b9-7ec04628b846" nombreRelacion="asiste" cardinalidadDestino="UnoMuchos" nombreDestino="asiste" nombreOrigen="esAsistidoPor" cardinalidadOrigen="CeroMuchos">
+            <claseEnriquecidaMoniker Id="60090c73-ab79-4abe-ace4-8ab7ba7ce64b" />
+          </claseAsociaClase>
+        </claseAsociadora>
+        <estiloClase>
+          <claseEnriquecidaReferencesEstiloClase Id="264330bd-4cac-423e-bf93-c656506b5622">
+            <estiloClaseMoniker Id="cde7ed23-6043-46b9-85fa-e557beb53908" />
+          </claseEnriquecidaReferencesEstiloClase>
+        </estiloClase>
+      </claseEnriquecida>
+    </classWebHasClasificador>
+    <classWebHasClasificador Id="88a23b6d-7e79-4b7c-b03b-620dd084e268">
+      <claseEnumeration Id="ad9ab777-f289-483f-b809-b38ff1ebd314" nombre="Curso">
+        <operacion>
+          <clasificadorHasOperacion Id="7c809bfa-ae1c-4047-82a4-faf3d7bc0092">
+            <operacion Id="185b190a-095c-4ed7-923c-7c75a66bff1f" nombre="siguienteCurso" tipo="Curso" esEstatico="false" />
+          </clasificadorHasOperacion>
+        </operacion>
+        <atributoSecundario>
+          <clasificadorHasAtributoSecundario Id="cbd94f09-ccc6-49d6-87dd-8534a2049b84">
+            <atributoSecundario Id="ec2c3644-ca2b-4060-b951-f5129c5f4136" nombre="enumEjemplo" tipo="EnumEjemplo" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+        </atributoSecundario>
+        <literal>
+          <claseEnumerationHasLiteral Id="35dc0180-cab6-4871-88ee-a916d22e6d24">
+            <literal Id="8cc47c94-e87e-4899-82d9-384b26b00cbe" nombre="PRIMERO" />
+          </claseEnumerationHasLiteral>
+          <claseEnumerationHasLiteral Id="4ebad905-7793-465f-a435-51cb515f2425">
+            <literal Id="ab0d9b28-5e22-4b9e-8c1d-cf4613d710e7" nombre="SEGUNDO" />
+          </claseEnumerationHasLiteral>
+          <claseEnumerationHasLiteral Id="2c920001-7bdf-480c-a3bc-822166f10a0d">
+            <literal Id="3ffb2faa-9e59-47d2-a1fc-686da502e3ee" nombre="TERCERO" />
+          </claseEnumerationHasLiteral>
+        </literal>
+      </claseEnumeration>
+    </classWebHasClasificador>
+    <classWebHasClasificador Id="8a2de38d-5bbd-4e75-8a6e-f781667c8f1e">
+      <claseNormal Id="1c080349-a3b9-4577-bb63-d11584e28657" nombre="Trabajador" esAbstracta="true">
+        <operacion>
+          <clasificadorHasOperacion Id="b324f08b-6208-41e9-bfc3-955a838ae145">
+            <operacion Id="d0ecd4c7-53c1-4aaa-b794-5c85b1061236" nombre="getNombreCompleto" esEstatico="false" />
+          </clasificadorHasOperacion>
+        </operacion>
+        <atributoSecundario>
+          <clasificadorHasAtributoSecundario Id="654fb07f-d64a-4391-a918-5cf73fdc46e4">
+            <atributoSecundario Id="dcce7bf1-0b0d-4750-b12d-f3f0827f3cef" nombre="nombre" visibilidad="Protected" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+          <clasificadorHasAtributoSecundario Id="12d373b4-d73c-48aa-a416-828e4844a6bc">
+            <atributoSecundario Id="07c049c0-b7ea-4d92-8d95-497772a4f25e" nombre="apellido" visibilidad="Protected" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+          <clasificadorHasAtributoSecundario Id="34d29035-15c2-4f1e-a1b0-063557bc34f2">
+            <atributoSecundario Id="34133a8e-180b-46b4-801c-6245ef12fe5b" nombre="email" visibilidad="Protected" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+        </atributoSecundario>
+        <atributoClave>
+          <claseHasAtributoClave Id="47a80730-181c-4b00-b1d7-5dd744d3c475">
+            <atributoClave Id="c7cc3078-9bc1-4f83-953f-8bf8504f3a6c" nombre="NIF" visibilidad="Protected" esEstatico="false" esReadOnly="true" />
+          </claseHasAtributoClave>
+        </atributoClave>
+      </claseNormal>
+    </classWebHasClasificador>
+    <classWebHasClasificador Id="1ad832b1-849c-4f98-946d-ad56071b590e">
+      <claseNormal Id="3a771c26-afd6-4428-b2ab-0e770822b963" nombre="Docente" esAbstracta="true">
+        <operacion>
+          <clasificadorHasOperacion Id="bc8e7bb3-2b5d-4340-a7e6-0d995a29d014">
+            <operacion Id="a605d97e-4957-4da9-9ef6-2ba31925d26c" nombre="calcularCargaDocente" tipo="double" esEstatico="false" />
+          </clasificadorHasOperacion>
+        </operacion>
+        <atributoSecundario>
+          <clasificadorHasAtributoSecundario Id="d7543e70-0f81-4656-be73-fb4e249b22b2">
+            <atributoSecundario Id="397d6637-be22-46fd-b41f-40d5f32fefd8" nombre="despacho" visibilidad="Protected" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+          <clasificadorHasAtributoSecundario Id="64d845ad-06fe-495a-a1d6-de5ab2d03e9b">
+            <atributoSecundario Id="fbb77bb2-e32d-4e02-a8ea-d80a4b204888" nombre="horasTutoria" tipo="double" visibilidad="Protected" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+        </atributoSecundario>
+        <clasePadre>
+          <cNHeredaCN Id="3a2ab8f3-d6e4-4597-9091-4eeb3b1a2909" mostrarGeneralizacion="true" cobertura="Total" solapamiento="Solapada">
+            <claseNormalMoniker Id="1c080349-a3b9-4577-bb63-d11584e28657" />
+          </cNHeredaCN>
+        </clasePadre>
+      </claseNormal>
+    </classWebHasClasificador>
+    <classWebHasClasificador Id="80e22964-bac2-43fa-888b-ea137ea72ecb">
+      <claseNormal Id="352eac2a-d075-4571-8319-dd33019f2718" nombre="Profesor" esAbstracta="false">
+        <operacion>
+          <clasificadorHasOperacion Id="aafc661d-950c-4ffb-81fb-f2eefb6f4c3f">
+            <operacion Id="e2038acc-70f3-452f-8908-c99650de3b02" nombre="calificarAlumno" tipo="void" esEstatico="false">
+              <parametro>
+                <operacionHasParametro Id="dc3185fc-0abf-4ccf-a847-94fd3e7f464c">
+                  <parametro Id="1cd2c31e-334b-4e1c-838e-d954f9cd0acb" nombre="alumno" tipo="Alumno" direccion="Entrada" />
+                </operacionHasParametro>
+                <operacionHasParametro Id="c907dc06-a7a1-4b75-9a13-30704251b370">
+                  <parametro Id="b6885d25-12f5-4c31-995c-ee06ab122ecd" nombre="asignatura" tipo="Asignatura" direccion="Entrada" />
+                </operacionHasParametro>
+                <operacionHasParametro Id="efe43463-3d64-4df7-9a68-f6861ea1acf8">
+                  <parametro Id="5dea72f5-9f62-498c-b3b3-222b9b43f7b3" nombre="nota" tipo="double" direccion="Entrada" />
+                </operacionHasParametro>
+              </parametro>
+            </operacion>
+          </clasificadorHasOperacion>
+        </operacion>
+        <atributoSecundario>
+          <clasificadorHasAtributoSecundario Id="451be845-05b4-4cea-ba2f-cc4c19e40890">
+            <atributoSecundario Id="fb7682fe-05b4-418d-81b9-2dbc1f4d8ad4" nombre="categoria" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+          <clasificadorHasAtributoSecundario Id="1c2494f9-c884-483d-b501-deb9b7cb1801">
+            <atributoSecundario Id="faf56b58-3472-442d-af00-5591f0b655f2" nombre="numeroSexenios" tipo="Integer" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+        </atributoSecundario>
+        <claseAsociadora>
+          <claseAsociaClase Id="ea958b17-4a55-4ce8-b599-0daba08b3276" nombreRelacion="tutelar" cardinalidadDestino="CeroMuchos" nombreDestino="tutela" nombreOrigen="esTutelado" cardinalidadOrigen="CeroUno">
+            <claseNormalMoniker Id="352eac2a-d075-4571-8319-dd33019f2718" />
+          </claseAsociaClase>
+          <claseAsociaClase Id="249b5229-0d1e-47e7-b248-8feb033b10fc" nombreRelacion="ayuda" cardinalidadDestino="CeroMuchos" nombreDestino="esAyudado" nombreOrigen="ayuda" cardinalidadOrigen="CeroMuchos">
+            <claseNormalMoniker Id="6b648910-78e5-465f-8984-325b12de7a98" />
+          </claseAsociaClase>
+        </claseAsociadora>
+        <clasePadre>
+          <cNHeredaCN Id="eed667ec-6914-4061-9df3-ec547d02799b" mostrarGeneralizacion="true" cobertura="Total" solapamiento="Disjunta">
+            <claseNormalMoniker Id="3a771c26-afd6-4428-b2ab-0e770822b963" />
+          </cNHeredaCN>
+        </clasePadre>
+      </claseNormal>
+    </classWebHasClasificador>
+    <classWebHasClasificador Id="8e04c5ff-6046-41ee-a1ee-bf0861a79727">
+      <claseNormal Id="6b648910-78e5-465f-8984-325b12de7a98" nombre="Ayudante" esAbstracta="false">
+        <operacion>
+          <clasificadorHasOperacion Id="ecadcda4-f8e0-4478-9891-95a3762ccef1">
+            <operacion Id="4edb56f1-9d55-4e8f-8db5-9e853dab5f7a" nombre="corregirEntrega" tipo="void" esEstatico="false">
+              <parametro>
+                <operacionHasParametro Id="cfd2c5f6-998f-4118-bbe7-60dd56310780">
+                  <parametro Id="ba91f52a-116b-48d4-bc7e-9b108a2c53d1" nombre="alumno" tipo="Alumno" direccion="Entrada" />
+                </operacionHasParametro>
+                <operacionHasParametro Id="026ac1ed-1fd1-44f3-a29a-1e32eb58d8e7">
+                  <parametro Id="5a528f51-a596-42fe-a35d-9068187e8697" nombre="nota" tipo="double" direccion="Entrada" />
+                </operacionHasParametro>
+              </parametro>
+            </operacion>
+          </clasificadorHasOperacion>
+        </operacion>
+        <atributoSecundario>
+          <clasificadorHasAtributoSecundario Id="eaccc9d1-82ea-43fa-a71a-f45de7960563">
+            <atributoSecundario Id="92e9923f-1728-49ee-a9c9-5bda82ab221a" nombre="horasApoyo" tipo="Integer" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+          <clasificadorHasAtributoSecundario Id="5ddb4680-b4e0-48db-b4dd-8eaf65d818b0">
+            <atributoSecundario Id="3228f854-7216-4fb4-a78c-e0c1a8954440" nombre="esBecario" tipo="boolean" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+        </atributoSecundario>
+        <clasePadre>
+          <cNHeredaCN Id="207054fd-e4a0-493c-b746-b8036ac66d39" mostrarGeneralizacion="false" cobertura="Parcial" solapamiento="Disjunta">
+            <claseNormalMoniker Id="3a771c26-afd6-4428-b2ab-0e770822b963" />
+          </cNHeredaCN>
+        </clasePadre>
+      </claseNormal>
+    </classWebHasClasificador>
+    <classWebHasClasificador Id="b7d0dcaa-d2f4-484b-a6c5-f9b4837819e0">
+      <claseNormal Id="53e561d5-786a-4574-98b6-6190863ee4ed" nombre="Asignatura" esAbstracta="false">
+        <operacion>
+          <clasificadorHasOperacion Id="839d3a1e-3b47-4a63-ba2b-fe28179dec2b">
+            <operacion Id="481dd6b5-e509-4445-accf-e4e5e1dbe5c9" nombre="añadirTema" tipo="Void" esEstatico="false">
+              <parametro>
+                <operacionHasParametro Id="e79d5ded-300a-47e3-bf28-660bbfbbdf24">
+                  <parametro Id="81a1d1ba-c227-43a3-9576-addccfba3f3b" nombre="tema" tipo="Tema" direccion="Entrada" />
+                </operacionHasParametro>
+              </parametro>
+            </operacion>
+          </clasificadorHasOperacion>
+          <clasificadorHasOperacion Id="61e0ef53-0a6a-4afb-bc63-4992be2b07a7">
+            <operacion Id="8bf325ac-2fdf-4fb9-96bf-554d0cd360d4" nombre="plazasDisponibles" tipo="Integer" esEstatico="false" />
+          </clasificadorHasOperacion>
+        </operacion>
+        <atributoSecundario>
+          <clasificadorHasAtributoSecundario Id="b2203826-5efd-4deb-9ac3-c16519c1c779">
+            <atributoSecundario Id="ab04216f-b590-4424-828b-9ab915162203" nombre="creditos" tipo="Integer" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+          <clasificadorHasAtributoSecundario Id="1fcfe602-eaa4-456d-b96f-d9b4b98af87b">
+            <atributoSecundario Id="a926dfc9-1003-498c-a348-04b4a1854fcf" nombre="curso" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+          <clasificadorHasAtributoSecundario Id="1eabc766-3778-4253-9af6-eaf04f5ea520">
+            <atributoSecundario Id="16e29830-66ca-4d3b-ad66-dac5b32cfab3" nombre="esOptativa" tipo="boolean" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+        </atributoSecundario>
+        <atributoClave>
+          <claseHasAtributoClave Id="9b6c2557-f3d0-483b-a5eb-7b54a168247c">
+            <atributoClave Id="0a02aad2-83c3-4158-815e-ead1e9178046" nombre="codigoAsignatura" visibilidad="Private" esEstatico="false" esReadOnly="true" />
+          </claseHasAtributoClave>
+        </atributoClave>
+        <claseAsociadora>
+          <claseAsociaClase Id="ff322917-a2ed-4d6d-90de-5333c6f8e7e4" nombreRelacion="cursa" cardinalidadDestino="CeroMuchos" cardinalidadOrigen="CeroMuchos">
+            <claseEnriquecidaMoniker Id="4ece7f98-dc5a-4064-9860-52d1e3dd5a36" />
+          </claseAsociaClase>
+          <claseAsociaClase Id="2b9dfb07-899d-4b94-aaa2-61508efad413" nombreRelacion="imparteAsignatura" cardinalidadDestino="UnoMuchos" nombreDestino="esImpartidoPor" nombreOrigen="imparte" cardinalidadOrigen="CeroUno">
+            <claseNormalMoniker Id="352eac2a-d075-4571-8319-dd33019f2718" />
+          </claseAsociaClase>
+        </claseAsociadora>
+        <claseContenedora>
+          <claseComponeClase Id="d7584850-2634-4142-aca8-719b837aece3" nombreRelacion="tieneTemas" cardinalidadDestino="CeroMuchos" nombreDestino="tineTemas" nombreOrigen="perteneceAsignatura">
+            <claseNormalMoniker Id="005ebb2e-2f21-4696-9a29-a180ee8e3057" />
+          </claseComponeClase>
+        </claseContenedora>
+      </claseNormal>
+    </classWebHasClasificador>
+    <classWebHasClasificador Id="0280f638-6f1f-49cf-b8ff-d8222c808ba9">
+      <claseNormal Id="005ebb2e-2f21-4696-9a29-a180ee8e3057" nombre="Tema" esAbstracta="false">
+        <operacion>
+          <clasificadorHasOperacion Id="05080825-5962-4922-be83-36e0a9cd0a41">
+            <operacion Id="1126a265-1f38-489f-85f0-aa447d2dd6f1" nombre="getDescripcionCompleta" esEstatico="false" />
+          </clasificadorHasOperacion>
+        </operacion>
+        <atributoSecundario>
+          <clasificadorHasAtributoSecundario Id="53732d04-786b-48bb-b2d3-085fb8c7f174">
+            <atributoSecundario Id="6cd4288a-679f-46ca-97f7-260126871bc0" nombre="titulo" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+          <clasificadorHasAtributoSecundario Id="286406d5-ec74-4a5f-9e4f-8e441064ed87">
+            <atributoSecundario Id="c3e16304-9c98-4fcd-989d-a4af29834cb7" nombre="duracion" tipo="Integer" visibilidad="Private" esEstatico="false" esReadOnly="true" />
+          </clasificadorHasAtributoSecundario>
+        </atributoSecundario>
+        <atributoClave>
+          <claseHasAtributoClave Id="41e61eb0-5972-4531-8ee2-1fde23d659d4">
+            <atributoClave Id="bbe743c8-daa8-4bff-9d01-efc285e3550e" nombre="nombre" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </claseHasAtributoClave>
+        </atributoClave>
+      </claseNormal>
+    </classWebHasClasificador>
+    <classWebHasClasificador Id="434d7723-5c15-495b-8bc6-05a372362ba7">
+      <claseEnriquecida Id="14bcdf4c-1b3d-4b93-b11e-23a530305055" nombre="Edificio" esAbstracta="false">
+        <atributoClave>
+          <claseHasAtributoClave Id="b09f75fa-179d-4ecd-b463-48c0b37a3ae4">
+            <atributoClave Id="6f8272ab-5280-434e-8948-0a33b923ef1e" nombre="codigoEdificio" visibilidad="Private" esEstatico="false" esReadOnly="true" />
+          </claseHasAtributoClave>
+        </atributoClave>
+        <claseAsociadora>
+          <claseAsociaClase Id="7a04da00-0927-4b63-9ce9-357633acd73d" nombreRelacion="gestionaEdificio" cardinalidadDestino="UnoMuchos" nombreDestino="esGestionadoPor" nombreOrigen="gestiona" cardinalidadOrigen="CeroMuchos">
+            <claseNormalMoniker Id="983655dc-ef7c-498f-aa2a-e7f347d4822c" />
+          </claseAsociaClase>
+        </claseAsociadora>
+        <claseContenedora>
+          <claseComponeClase Id="292991e9-1a29-4e09-9b28-08de6c338603" nombreRelacion="tieneAulas" cardinalidadDestino="CeroMuchos">
+            <claseEnriquecidaMoniker Id="60090c73-ab79-4abe-ace4-8ab7ba7ce64b" />
+          </claseComponeClase>
+          <claseComponeClase Id="728cb6b0-2800-4003-9fd2-e0556f58b2aa" nombreRelacion="tieneDepartamentos" cardinalidadDestino="CeroMuchos" nombreDestino="tieneDepartamentos" nombreOrigen="perteneceEdificio">
+            <claseNormalMoniker Id="a0858bfe-ffb4-475d-97af-57f487bfb041" />
+          </claseComponeClase>
+        </claseContenedora>
+        <estiloClase>
+          <claseEnriquecidaReferencesEstiloClase Id="9790ca6f-e98e-427d-8a0e-1b3c96baeb22">
+            <estiloClaseMoniker Id="727c5cb6-97b6-496e-9ef0-d839627b2200" />
+          </claseEnriquecidaReferencesEstiloClase>
+        </estiloClase>
+      </claseEnriquecida>
+    </classWebHasClasificador>
+    <classWebHasClasificador Id="b3f0b9bb-2263-4241-ae3e-19f9fbb89969">
+      <claseNormal Id="983655dc-ef7c-498f-aa2a-e7f347d4822c" nombre="Encargado" esAbstracta="false">
+        <operacion>
+          <clasificadorHasOperacion Id="bea2eaa3-6b12-4dd7-9899-c17cdb0ed4e1">
+            <operacion Id="4934c0f1-e869-427a-bf1f-f1dd857a7321" nombre="registrarIncidencia" tipo="void" esEstatico="false">
+              <parametro>
+                <operacionHasParametro Id="06321073-d51b-418a-9412-db35d4c8dac1">
+                  <parametro Id="85ae9a95-7bf2-40fb-80d7-b3145b2d4503" nombre="descripcion" direccion="Entrada" />
+                </operacionHasParametro>
+                <operacionHasParametro Id="2bceeccf-0da9-4750-8d5b-3ade3e34ffcc">
+                  <parametro Id="f36c48ac-bf68-45d1-a56b-b58a98eb69ff" nombre="fecha" tipo="Date" direccion="Entrada" />
+                </operacionHasParametro>
+              </parametro>
+            </operacion>
+          </clasificadorHasOperacion>
+        </operacion>
+        <atributoSecundario>
+          <clasificadorHasAtributoSecundario Id="4177505f-2764-4c62-8612-6abd0fc80c6f">
+            <atributoSecundario Id="161d5a37-903e-4e30-be3d-6e3dd7bc0652" nombre="turno" tipo="Integer" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+        </atributoSecundario>
+        <clasePadre>
+          <cNHeredaCN Id="9af0ad22-585c-45e2-b810-8a4b8abda0ce" mostrarGeneralizacion="false" cobertura="Parcial" solapamiento="Disjunta">
+            <claseNormalMoniker Id="1c080349-a3b9-4577-bb63-d11584e28657" />
+          </cNHeredaCN>
+        </clasePadre>
+      </claseNormal>
+    </classWebHasClasificador>
+    <classWebHasClasificador Id="8f5a618e-9f0b-4616-98dc-6745467fe5be">
+      <claseEnriquecida Id="60090c73-ab79-4abe-ace4-8ab7ba7ce64b" nombre="Aula" esAbstracta="false">
+        <atributoSecundario>
+          <clasificadorHasAtributoSecundario Id="1e7f8a7f-be1b-4081-8bbd-fce507f19d94">
+            <atributoSecundario Id="40868b88-b28c-45e9-bc0e-3e98d73d5a4e" nombre="planta" tipo="Integer" visibilidad="Private" esEstatico="false" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+        </atributoSecundario>
+        <atributoClave>
+          <claseHasAtributoClave Id="201f14c0-b8d5-469d-9b43-fe9d3447213d">
+            <atributoClave Id="8c06fe27-3c28-4d7a-8651-2c7f196c7c13" nombre="codigoAula" visibilidad="Private" esEstatico="false" esReadOnly="true" />
+          </claseHasAtributoClave>
+        </atributoClave>
+        <estiloClase>
+          <claseEnriquecidaReferencesEstiloClase Id="66bd1d65-4564-472f-b475-8c042fd72a8c">
+            <estiloClaseMoniker Id="727c5cb6-97b6-496e-9ef0-d839627b2200" />
+          </claseEnriquecidaReferencesEstiloClase>
+        </estiloClase>
+      </claseEnriquecida>
+    </classWebHasClasificador>
+    <classWebHasClasificador Id="f1b737d8-669f-49df-a793-67d6afa891ff">
+      <claseNormal Id="a0858bfe-ffb4-475d-97af-57f487bfb041" nombre="Departamento" esAbstracta="false">
+        <operacion>
+          <clasificadorHasOperacion Id="77e66999-80d3-42f9-8b83-cde24c3a8dfc">
+            <operacion Id="05a6467c-c9f2-43ca-b020-f120675a0f1b" nombre="añadirProfesor" visibilidad="Private" esEstatico="false">
+              <parametro>
+                <operacionHasParametro Id="bf89e34a-1789-4d8d-8ac4-97f7a9ee090f">
+                  <parametro Id="392e2816-0e68-499f-b38a-a4051c35e0b6" nombre="profesor" tipo="Profesor" direccion="Entrada" />
+                </operacionHasParametro>
+              </parametro>
+            </operacion>
+          </clasificadorHasOperacion>
+        </operacion>
+        <atributoSecundario>
+          <clasificadorHasAtributoSecundario Id="8504b95a-35ff-4bf7-9d89-0926c8436200">
+            <atributoSecundario Id="4769b30d-db3b-4862-970a-9041d7a99aed" nombre="telefono" visibilidad="Private" esEstatico="true" esReadOnly="false" />
+          </clasificadorHasAtributoSecundario>
+        </atributoSecundario>
+        <atributoClave>
+          <claseHasAtributoClave Id="000efef8-9a2f-4898-b319-932b6c5551c7">
+            <atributoClave Id="cb9a37e7-8682-4b19-b0ff-f96fe3667f67" nombre="codigoDepartamento" visibilidad="Private" esEstatico="false" esReadOnly="true" />
+          </claseHasAtributoClave>
+        </atributoClave>
+        <claseAgregadora>
+          <claseAgregaClase Id="1886c956-85e3-4d0c-811b-e7639a4d4f0a" nombreRelacion="perteneceDepartamento" cardinalidadDestino="CeroMuchos">
+            <claseNormalMoniker Id="352eac2a-d075-4571-8319-dd33019f2718" />
+          </claseAgregaClase>
+        </claseAgregadora>
+      </claseNormal>
+    </classWebHasClasificador>
+    <classWebHasClasificador Id="8d9ed60c-32d2-48d1-9083-2d158a2b044e">
+      <claseEnumeration Id="f87a1e0e-38de-4e31-9a26-d010c1a46640" nombre="EnumEjemplo">
+        <literal>
+          <claseEnumerationHasLiteral Id="4f4aa749-0884-41c9-9d27-5b7e75f2e959">
+            <literal Id="88cf2eb8-d991-44e4-8e6b-1056fd9dc69c" nombre="EJEMPLO1" />
+          </claseEnumerationHasLiteral>
+          <claseEnumerationHasLiteral Id="0defcad2-b330-4b86-8ceb-c84874679aff">
+            <literal Id="c2fa86b5-b0ff-4041-b231-1576cf992837" nombre="EJEMPLO2" />
+          </claseEnumerationHasLiteral>
+        </literal>
+      </claseEnumeration>
+    </classWebHasClasificador>
+  </clasificador>
+  <estiloClase>
+    <classWebHasEstiloClase Id="0e9d0cf0-be48-4a8b-b79e-0dbb1afb59c8">
+      <estiloClase Id="cde7ed23-6043-46b9-85fa-e557beb53908" nombre="EstiloAlumno" formatoLetra="0" colorFondo="Azul" />
+    </classWebHasEstiloClase>
+    <classWebHasEstiloClase Id="2c0b32fa-bce8-4ff8-926f-cf3fb519ad1f">
+      <estiloClase Id="727c5cb6-97b6-496e-9ef0-d839627b2200" nombre="EstiloEdificio" colorLetra="Verde" formatoLetra="Cursiva, Negrita, Subrayada" tamañoLetra="14" colorFondo="Naranja">
+        <estiloAtributo>
+          <estiloClaseHasEstiloAtributo Id="839651b2-102b-45a6-a081-d84cfd53de64">
+            <estiloAtributo Id="ba9a54d7-f2bf-4d1c-b620-3cac0830e285" nombre="EstiloAtributoEdificio" colorLetra="Rojo" formatoLetra="0" tamañoLetra="11" formatoAtributoBooleano="Checkbox" />
+          </estiloClaseHasEstiloAtributo>
+        </estiloAtributo>
+        <estiloOperacion>
+          <estiloClaseHasEstiloOperacion Id="d9a5cf79-76cf-4add-b993-018819acc2bb">
+            <estiloOperacion Id="5c097d65-24b6-47fd-9446-18c4bd400b8c" nombre="EstiloOperacionEdificio" tipoLetra="TimesNewRoman" colorLetra="Gris" formatoLetra="0" colorFondo="Azul" />
+          </estiloClaseHasEstiloOperacion>
+        </estiloOperacion>
+      </estiloClase>
+    </classWebHasEstiloClase>
+  </estiloClase>
+</classWeb>

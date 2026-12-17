@@ -1,0 +1,495 @@
+<#@ template inherits="Microsoft.VisualStudio.TextTemplating.VSHost.ModelingTextTransformation" language="C#" hostspecific="True"#>
+<#@ output extension=".html" #>
+<#@ NCAEFSMGAClassWeb processor="NCAEFSMGAClassWebDirectiveProcessor" requires="fileName='Sample.NCAEFSMGAClassWeb'" #>
+<#@ include file="EF.utility.CS.ttinclude" #>
+<#
+    var fileManager = EntityFrameworkTemplateFileManager.Create(this);
+    fileManager.StartNewFile(MENU_APLICACION);
+    AbrirMenuAplicacion();
+
+    foreach (Clasificador clasificador in this.ClassWeb.Clasificador)
+    {
+        if (clasificador is Clase)
+        {
+            Clase clase = (Clase)clasificador;
+
+            if (!clase.esAbstracta)
+            {
+                GenerarBoton("\t\t", clase.nombre, "./" + ObtenerNombreFichero(clase) + ".html", "");
+            }
+
+            foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseDestino(clase))
+            {
+                if (relacion is ClaseAsociaClase)
+                {
+                    ClaseAsociaClase asociacion = (ClaseAsociaClase)relacion;
+
+                    if (EsLista(asociacion.cardinalidadDestino) && EsLista(asociacion.cardinalidadOrigen))
+                    {
+                        string nombreRelacion = ObtenerNombreRelacion(asociacion);
+                        GenerarBoton("\t\t", nombreRelacion, "./" + nombreRelacion + ".html", "");
+                    }
+                }
+            }
+        }
+    }
+
+    CerrarMenuAplicacion();
+
+    // Clases
+    foreach (Clasificador clasificador in this.ClassWeb.Clasificador)
+    {
+        if (clasificador is Clase)
+        {
+            Clase clase = (Clase)clasificador;
+
+            if (!clase.esAbstracta)
+            {
+                string nombre = clase.nombre;
+                string fichero = ObtenerNombreFichero(clase);
+                string cssFormulario = CssFormulario(clase);
+                string cssAtributos = CssAtributos(clase);
+                string cssBotones = CssBotones(clase);
+                string tipoBooleano = ObtenerTipoInputBooleano(clase);
+
+                // Pagina principal de la clase
+                fileManager.StartNewFile(fichero + ".html");
+                GenerarMenu(nombre, fichero, cssFormulario, cssBotones);
+
+                // Pagina de Alta
+                fileManager.StartNewFile(fichero + "Alta.html");
+                AbrirAlta(nombre, cssFormulario);
+                GenerarCamposAlta(clase, cssAtributos, tipoBooleano);
+                CerrarAlta(fichero, cssBotones);
+
+                // Pagina de Listado
+                fileManager.StartNewFile(fichero + "Listado.html");
+                AbrirListado(nombre, cssFormulario);
+                GenerarFilaListado(nombre + " 1", fichero, cssBotones, clase);
+                WriteLine("\t\t\t<tr><td> ... </td></tr>");
+                GenerarFilaListado(nombre + " N", fichero, cssBotones, clase);
+                CerrarListado(fichero, cssBotones);
+            }
+        }
+    }
+
+    // Relaciones
+    foreach (Clasificador clasificador in this.ClassWeb.Clasificador)
+    {
+        if (clasificador is Clase)
+        {
+            Clase clase = (Clase)clasificador;
+
+            foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseDestino(clase))
+            {
+                if (relacion is ClaseAsociaClase)
+                {
+                    ClaseAsociaClase asociacion = (ClaseAsociaClase)relacion;
+
+                    if (EsLista(asociacion.cardinalidadDestino) && EsLista(asociacion.cardinalidadOrigen))
+                    {
+                        string nombre = ObtenerNombreRelacion(asociacion);
+                        string cssFormulario = "style='" + FORMULARIO_DEFECTO + "'";
+                        string cssAtributos = "style='" + ATRIBUTO_DEFECTO + "'";
+                        string cssBotones = "";
+
+                        // Pagina principal de la relacion
+                        fileManager.StartNewFile(nombre + ".html");
+                        GenerarMenu(nombre, nombre, cssFormulario, cssBotones);
+
+                        // Pagina de Alta de la relacion
+                        fileManager.StartNewFile(nombre + "Alta.html");
+                        AbrirAlta(nombre, cssFormulario);
+                        GenerarCampoClave(asociacion.ClaseAsociadora, cssAtributos);
+                        GenerarCampoClave(asociacion.ClaseAsociada, cssAtributos);
+                        CerrarAlta(nombre, cssBotones);
+
+                        // Pagina de Listado de la relacion
+                        fileManager.StartNewFile(nombre + "Listado.html");
+                        AbrirListado(nombre, cssFormulario);
+                        GenerarFilaListado(nombre + " 1", nombre, cssBotones, null);
+                        WriteLine("\t\t\t<tr><td> ... </td></tr>");
+                        GenerarFilaListado(nombre + " N", nombre, cssBotones, null);
+                        CerrarListado(nombre, cssBotones);
+                    }
+                }
+            }
+        }
+    }
+
+    fileManager.Process();
+#>
+
+<#+
+    private const string FORMULARIO_DEFECTO = "background-color:#f2f2f2;color:#000000;font-family:Arial;text-align:left;font-weight:bold;font-size:14px;";
+    private const string ATRIBUTO_DEFECTO = "color:#000000;font-family:Arial;font-size:15px;";
+    private const int TAMAÑO_FORMULARIO_DEFECTO = 14;
+    private const int TAMAÑO_ATRIBUTO_DEFECTO = 15;
+    private const int TAMAÑO_BOTON_DEFECTO = 13;
+    private const string MENU_APLICACION = "MenuAplicacion.html";
+
+// Estructura de las paginas
+    private void AbrirPagina(string titulo)
+    {
+        WriteLine("<html>");
+        WriteLine("<head>");
+        WriteLine("\t<title>{0}</title>", titulo);
+        WriteLine("</head>");
+        WriteLine("<body>");
+        WriteLine("<div style='border:1px solid black; margin:20px'>");
+    }
+
+    private void CerrarPagina()
+    {
+        WriteLine("</div>");
+        WriteLine("</body>");
+        WriteLine("</html>");
+    }
+
+    private void GenerarBoton(string indentacion, string texto, string href, string cssBoton)
+    {
+        WriteLine("{0}<button {1}> <a href='{2}'>{3}</a> </button>", indentacion, cssBoton, href, texto);
+    }
+
+    private void AbrirMenuAplicacion()
+    {
+        AbrirPagina("AplicacionHome");
+
+        WriteLine("\t<form name='Aplicacion' style='{0}'>", FORMULARIO_DEFECTO);
+        WriteLine("\t\t<h1>Menu de la aplicacion</h1>");
+        WriteLine("\t\t<p>Seleccione una clase:</p>");
+    }
+
+    private void CerrarMenuAplicacion()
+    {
+        WriteLine("\t</form>");
+        CerrarPagina();
+    }
+
+    private void GenerarMenu(string nombre, string fichero, string cssFormulario, string cssBotones)
+    {
+        AbrirPagina(nombre + "Home");
+
+        WriteLine("\t<form name='{0}' {1}>", nombre, cssFormulario);
+        WriteLine("\t\t<h1>{0}</h1>", nombre);
+        GenerarBoton("\t\t", "Alta", "./" + fichero + "Alta.html", cssBotones);
+        GenerarBoton("\t\t", "Listado", "./" + fichero + "Listado.html", cssBotones);
+        GenerarBoton("\t\t", "Menu", "./" + MENU_APLICACION, cssBotones);
+        WriteLine("\t</form>");
+
+        CerrarPagina();
+    }
+
+    private void AbrirAlta(string nombre, string cssFormulario)
+    {
+        AbrirPagina(nombre + "Alta");
+
+        WriteLine("\t<p {0}> Alta {1}</p>", cssFormulario, nombre);
+        WriteLine("\t<form name='{0}' {1}>", nombre, cssFormulario);
+        WriteLine("\t\t<table>");
+    }
+
+    private void CerrarAlta(string fichero, string cssBotones)
+    {
+        WriteLine("\t\t</table>");
+        GenerarBoton("\t\t", "Guardar", "./" + fichero + ".html", cssBotones);
+        GenerarBoton("\t\t", "Volver", "./" + fichero + ".html", cssBotones);
+        WriteLine("\t</form>");
+
+        CerrarPagina();
+    }
+
+    private void AbrirListado(string nombre, string cssFormulario)
+    {
+        AbrirPagina(nombre + "Listado");
+
+        WriteLine("\t<form name='{0}' {1}>", nombre, cssFormulario);
+        WriteLine("\t\t<h2> Listado de {0}</h2>", nombre);
+        WriteLine("\t\t<table>");
+    }
+
+    private void CerrarListado(string fichero, string cssBotones)
+    {
+        WriteLine("\t\t</table>");
+        GenerarBoton("\t\t", "Volver", "./" + fichero + ".html", cssBotones);
+        WriteLine("\t</form>");
+
+        CerrarPagina();
+    }
+
+    private void GenerarFilaListado(string etiqueta, string fichero, string cssBotones, Clase clase)
+    {
+        string home = "./" + fichero + ".html";
+
+        WriteLine("\t\t\t<tr>");
+        WriteLine("\t\t\t\t<td>{0}</td>", etiqueta);
+        WriteLine("\t\t\t\t<td>");
+
+        GenerarBoton("\t\t\t\t\t", "Consultar", home, cssBotones);
+        GenerarBoton("\t\t\t\t\t", "Modificar", home, cssBotones);
+        GenerarBoton("\t\t\t\t\t", "Eliminar", home, cssBotones);
+
+        if (clase != null)
+        {
+            GenerarBotonesOperaciones(clase, home, cssBotones);
+        }
+
+        WriteLine("\t\t\t\t</td>");
+        WriteLine("\t\t\t</tr>");
+    }
+
+// Atributos y operaciones
+    private void GenerarCamposAlta(Clase clase, string cssAtributos, string tipoBooleano)
+    {
+        if (clase.ClasePadre != null)
+        {
+            GenerarCamposAlta(clase.ClasePadre, cssAtributos, tipoBooleano);
+        }
+
+        if (clase.AtributoClave != null)
+        {
+            GenerarCampo(clase.AtributoClave, cssAtributos, tipoBooleano);
+        }
+
+        foreach (AtributoSecundario atributo in clase.AtributoSecundario)
+        {
+            GenerarCampo(atributo, cssAtributos, tipoBooleano);
+        }
+    }
+
+    private void GenerarCampo(Atributo atributo, string cssAtributos, string tipoBooleano)
+    {
+        string tipoInput = EsBooleano(atributo.tipo.ToString()) ? tipoBooleano : "text";
+
+        WriteLine("\t\t\t<tr><td {0}>{1}: <input type='{2}' id='{1}'></td></tr>", cssAtributos, atributo.nombre, tipoInput);
+    }
+
+    private void GenerarBotonesOperaciones(Clase clase, string href, string cssBotones)
+    {
+        if (clase.ClasePadre != null)
+        {
+            GenerarBotonesOperaciones(clase.ClasePadre, href, cssBotones);
+        }
+
+        foreach (Operacion operacion in clase.Operacion)
+        {
+            GenerarBoton("\t\t\t\t\t", operacion.nombre, href, cssBotones);
+        }
+    }
+
+    private Atributo ObtenerAtributoClave(Clase clase)
+    {
+        if (clase.AtributoClave != null)
+        {
+            return clase.AtributoClave;
+        }
+
+        if (clase.ClasePadre != null)
+        {
+            return ObtenerAtributoClave(clase.ClasePadre);
+        }
+
+        return null;
+    }
+
+    private void GenerarCampoClave(Clase clase, string cssAtributos)
+    {
+        Atributo clave = ObtenerAtributoClave(clase);
+
+        if (clave != null)
+        {
+            WriteLine("\t\t\t<tr><td {0}>{1}.{2}: <input type='text' id='{1}_{2}'></td></tr>", cssAtributos, clase.nombre, clave.nombre);
+        }
+    }
+
+    private bool EsBooleano(string tipo)
+    {
+        return String.Equals(tipo, "Boolean", StringComparison.OrdinalIgnoreCase)
+            || String.Equals(tipo, "Bool", StringComparison.OrdinalIgnoreCase);
+    }
+
+// Nombres
+    private string ObtenerNombreFichero(Clase clase)
+    {
+        return (clase is ClaseEnriquecida) ? clase.nombre + "Enriquecido" : clase.nombre;
+    }
+
+    private string ObtenerNombreRelacion(RelacionCardinalidad relacion)
+    {
+        return !String.IsNullOrEmpty(relacion.nombreRelacion)
+            ? relacion.nombreRelacion
+            : relacion.ClaseDestino.nombre + "_" + relacion.ClaseOrigen.nombre;
+    }
+
+    private bool EsLista(TipoCardinalidad cardinalidad)
+    {
+        return cardinalidad == TipoCardinalidad.CeroMuchos
+            || cardinalidad == TipoCardinalidad.UnoMuchos;
+    }
+
+// Estilos
+    private EstiloClase ObtenerEstiloClase(Clase clase)
+    {
+        Clase claseActual = clase;
+
+        while (claseActual.ClasePadre != null)
+        {
+            claseActual = claseActual.ClasePadre;
+        }
+
+        if (claseActual is ClaseEnriquecida)
+        {
+            return ((ClaseEnriquecida)claseActual).EstiloClase;
+        }
+
+        return null;
+    }
+
+    private EstiloAtributo ObtenerEstiloAtributo(Clase clase)
+    {
+        EstiloClase estiloClase = ObtenerEstiloClase(clase);
+
+        return estiloClase != null ? estiloClase.EstiloAtributo : null;
+    }
+
+    private EstiloOperacion ObtenerEstiloOperacion(Clase clase)
+    {
+        EstiloClase estiloClase = ObtenerEstiloClase(clase);
+
+        return estiloClase != null ? estiloClase.EstiloOperacion : null;
+    }
+
+    private string ObtenerTipoInputBooleano(Clase clase)
+    {
+        EstiloAtributo estiloAtributo = ObtenerEstiloAtributo(clase);
+
+        if (estiloAtributo == null)
+        {
+            return "text";
+        }
+
+        switch (estiloAtributo.formatoAtributoBooleano)
+        {
+            case TipoFormatoAtributoBooleano.Checkbox: return "checkbox";
+            case TipoFormatoAtributoBooleano.RadioButton: return "radio";
+            case TipoFormatoAtributoBooleano.TextoNormal: return "text";
+            default: return "text";
+        }
+    }
+
+    private string CssFormulario(Clase clase)
+    {
+        EstiloClase estiloClase = ObtenerEstiloClase(clase);
+
+        if (estiloClase == null)
+        {
+            return "style='" + FORMULARIO_DEFECTO + "'";
+        }
+
+        return "style='background-color:" + AColor(estiloClase.colorFondo, "#ffffff")
+            + ";color:" + AColor(estiloClase.colorLetra, "#000000")
+            + ";font-family:" + AFuente(estiloClase.tipoLetra)
+            + ";text-align:" + AAlineacion(estiloClase.alineacion) + ";"
+            + AFormato(estiloClase.formatoLetra)
+            + "font-size:" + ATamaño(estiloClase.tamañoLetra, TAMAÑO_FORMULARIO_DEFECTO) + "px;'";
+    }
+
+    private string CssAtributos(Clase clase)
+    {
+        EstiloAtributo estiloAtributo = ObtenerEstiloAtributo(clase);
+
+        if (estiloAtributo == null)
+        {
+            return "style='" + ATRIBUTO_DEFECTO + "'";
+        }
+
+        return "style='color:" + AColor(estiloAtributo.colorLetra, "#000000")
+            + ";font-family:" + AFuente(estiloAtributo.tipoLetra) + ";"
+            + AFormato(estiloAtributo.formatoLetra)
+            + "font-size:" + ATamaño(estiloAtributo.tamañoLetra, TAMAÑO_ATRIBUTO_DEFECTO) + "px;'";
+    }
+
+    private string CssBotones(Clase clase)
+    {
+        EstiloOperacion estiloOperacion = ObtenerEstiloOperacion(clase);
+
+        if (estiloOperacion == null)
+        {
+            return "";
+        }
+
+        return "style='color:" + AColor(estiloOperacion.colorLetra, "#000000")
+            + ";font-family:" + AFuente(estiloOperacion.tipoLetra)
+            + ";background-color:" + AColor(estiloOperacion.colorFondo, "#aaddff") + ";"
+            + AFormato(estiloOperacion.formatoLetra)
+            + "font-size:" + ATamaño(estiloOperacion.tamañoLetra, TAMAÑO_BOTON_DEFECTO) + "px;'";
+    }
+
+    private string AColor(TipoColor color, string defecto)
+    {
+        switch (color)
+        {
+            case TipoColor.Azul: return "#00aabb";
+            case TipoColor.Blanco: return "#ffffff";
+            case TipoColor.Gris: return "#cccccc";
+            case TipoColor.Naranja: return "#ffa500";
+            case TipoColor.Negro: return "#000000";
+            case TipoColor.Rojo: return "#ff0000";
+            case TipoColor.Rosa: return "#ffc0cb";
+            case TipoColor.Verde: return "#00aa00";
+            default: return defecto;
+        }
+    }
+
+    private string AFuente(TipoLetra fuente)
+    {
+        switch (fuente)
+        {
+            case TipoLetra.Arial: return "Arial";
+            case TipoLetra.Calibri: return "Calibri";
+            case TipoLetra.Georgia: return "Georgia";
+            case TipoLetra.TimesNewRoman: return "Times New Roman";
+            case TipoLetra.Verdana: return "Verdana";
+            default: return "Arial";
+        }
+    }
+
+    private string AFormato(TipoFormatoLetra formato)
+    {
+        string css = "";
+
+        if ((formato & TipoFormatoLetra.Negrita) != 0)
+        {
+            css += "font-weight:bold;";
+        }
+
+        if ((formato & TipoFormatoLetra.Cursiva) != 0)
+        {
+            css += "font-style:italic;";
+        }
+
+        if ((formato & TipoFormatoLetra.Subrayada) != 0)
+        {
+            css += "text-decoration:underline;";
+        }
+
+        return css;
+    }
+
+    private string AAlineacion(TipoAlineacion alineacion)
+    {
+        switch (alineacion)
+        {
+            case TipoAlineacion.Centrado: return "center";
+            case TipoAlineacion.Derecha: return "right";
+            case TipoAlineacion.Izquierda: return "left";
+            case TipoAlineacion.Justificado: return "justify";
+            default: return "left";
+        }
+    }
+
+    private int ATamaño(int tamaño, int defecto)
+    {
+        return tamaño > 0 ? tamaño : defecto;
+    }
+#>

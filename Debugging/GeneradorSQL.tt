@@ -1,0 +1,357 @@
+<#@ template inherits="Microsoft.VisualStudio.TextTemplating.VSHost.ModelingTextTransformation" language="C#" hostspecific="True"#>
+<#@ output extension=".sql" #>
+<#@ NCAEFSMGAClassWeb processor="NCAEFSMGAClassWebDirectiveProcessor" requires="fileName='Sample.NCAEFSMGAClassWeb'" #>
+<#@ include file="EF.utility.CS.ttinclude" #>
+<#
+    foreach (Clasificador clasificador in this.ClassWeb.Clasificador)
+    {
+        if (clasificador is Clase)
+        {
+            Clase clase = (Clase)clasificador;
+
+            if (!clase.esAbstracta)
+            {
+                GenerarTablaClase(clase);
+                GenerarTablasRelacionesNM(clase);
+            }
+        }
+    }
+
+    foreach (Clasificador clasificador in this.ClassWeb.Clasificador)
+    {
+        if (clasificador is Clase)
+        {
+            Clase clase = (Clase)clasificador;
+
+            if (!clase.esAbstracta)
+            {
+                GenerarRestriccionesForaneas(clase, clase);
+                GenerarRestriccionesRelacionesNM(clase);
+            }
+        }
+    }
+#>
+
+<#+
+// Genera tablas principales -------------------------------------------------------
+    private int contadorColumnas;
+
+    private void GenerarTablaClase(Clase clase)
+    {
+        contadorColumnas = 0;
+
+        WriteLine("CREATE TABLE {0} (", clase.nombre);
+
+        GenerarAtributoClave(clase);
+        GenerarAtributosSecundarios(clase);
+        GenerarColumnasForaneas(clase);
+
+        WriteLine("");
+        WriteLine(");");
+        WriteLine("");
+    }
+
+    private void GenerarAtributoClave(Clase clase)
+    {
+        Atributo clave = ConseguirClavePrimariaOriginal(clase);
+
+        if (clave != null)
+        {
+            EscribirColumna(string.Format("{0} {1} PRIMARY KEY", clave.nombre, ConseguirTipo(clave)));
+        }
+    }
+
+    private void GenerarAtributosSecundarios(Clase clase)
+    {
+        if (clase.ClasePadre != null)
+        {
+            GenerarAtributosSecundarios(clase.ClasePadre);
+        }
+
+        foreach (Atributo atributo in clase.AtributoSecundario)
+        {
+            if (!atributo.esEstatico && !EsAtributoHeredadoDuplicado(clase, atributo))
+            {
+                EscribirColumna(string.Format("{0} {1}", atributo.nombre, ConseguirTipo(atributo)));
+            }
+        }
+    }
+
+    private bool EsAtributoHeredadoDuplicado(Clase clase, Atributo atributo)
+    {
+        Clase padre = clase.ClasePadre;
+
+        while (padre != null)
+        {
+            foreach (Atributo atributoPadre in padre.AtributoSecundario)
+            {
+                if (atributoPadre.nombre == atributo.nombre)
+                {
+                    return true;
+                }
+            }
+
+            padre = padre.ClasePadre;
+        }
+
+        return false;
+    }
+
+// Claves foráneas de las tablas de clase ------------------------------------------
+    private void GenerarColumnasForaneas(Clase clase)
+    {
+        if (clase.ClasePadre != null)
+        {
+            GenerarColumnasForaneas(clase.ClasePadre);
+        }
+
+        foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseOrigen(clase))
+        {
+            if (EsClaveForanea(relacion))
+            {
+                Atributo clave = ConseguirClavePrimariaOriginal(relacion.ClaseOrigen);
+
+                string obligatoria = EsObligatoria(relacion) ? " NOT NULL" : "";
+
+                EscribirColumna(string.Format("{0} {1}{2}", NombreColumnaForanea(relacion, clave), ConseguirTipo(clave), obligatoria));
+            }
+        }
+    }
+
+    private void GenerarRestriccionesForaneas(Clase claseTabla, Clase claseActual)
+    {
+        if (claseActual.ClasePadre != null)
+        {
+            GenerarRestriccionesForaneas(claseTabla, claseActual.ClasePadre);
+        }
+
+        foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseOrigen(claseActual))
+        {
+            if (EsClaveForanea(relacion))
+            {
+                Atributo clave = ConseguirClavePrimariaOriginal(relacion.ClaseOrigen);
+
+                WriteLine("ALTER TABLE {0} ADD FOREIGN KEY ({1}) REFERENCES {2}({3});",
+                    claseTabla.nombre, NombreColumnaForanea(relacion, clave), relacion.ClaseOrigen.nombre, clave.nombre);
+            }
+        }
+    }
+
+    private bool EsClaveForanea(RelacionCardinalidad relacion)
+    {
+        if (ConseguirClavePrimariaOriginal(relacion.ClaseOrigen) == null)
+        {
+            return false;
+        }
+
+        if (relacion is ClaseAsociaClase)
+        {
+            TipoCardinalidad cardinalidad = ((ClaseAsociaClase)relacion).cardinalidadOrigen;
+
+            return cardinalidad == TipoCardinalidad.CeroUno || cardinalidad == TipoCardinalidad.UnoUno;
+        }
+
+        return true;
+    }
+
+    private bool EsObligatoria(RelacionCardinalidad relacion)
+    {
+        if (relacion is ClaseComponeClase)
+        {
+            return true;
+        }
+        else if (relacion is ClaseAsociaClase)
+        {
+            return ((ClaseAsociaClase)relacion).cardinalidadOrigen == TipoCardinalidad.UnoUno;
+        }
+
+        return false;
+    }
+
+    private string NombreColumnaForanea(RelacionCardinalidad relacion, Atributo clave)
+    {
+        string prefijo =!string.IsNullOrWhiteSpace(relacion.nombreRelacion)
+            ? relacion.nombreRelacion : relacion.nombreDestino;
+
+        return prefijo + "_" + clave.nombre;
+    }
+
+// Relaciones muchos a muchos ------------------------------------------------------
+    private void GenerarTablasRelacionesNM(Clase clase)
+    {
+        foreach (RelacionCardinalidad relacion in
+            RelacionCardinalidad.GetLinksToClaseOrigen(clase))
+        {
+            if (relacion is ClaseAsociaClase)
+            {
+                ClaseAsociaClase asociacion = (ClaseAsociaClase)relacion;
+
+                if (EsRelacionNM(asociacion) && !TablaRelacionGeneradaAnteriormente(asociacion))
+                {
+                    GenerarTablaRelacionNM(asociacion);
+                }
+            }
+        }
+    }
+
+    private void GenerarRestriccionesRelacionesNM(Clase clase)
+    {
+        foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseOrigen(clase))
+        {
+            if (relacion is ClaseAsociaClase)
+            {
+                ClaseAsociaClase asociacion = (ClaseAsociaClase)relacion;
+
+                if (EsRelacionNM(asociacion) && !TablaRelacionGeneradaAnteriormente(asociacion))
+                {
+                    GenerarRestriccionesRelacionNM(asociacion);
+                }
+            }
+        }
+    }
+
+    private void GenerarTablaRelacionNM(ClaseAsociaClase asociacion)
+    {
+        Atributo claveOrigen = ConseguirClavePrimariaOriginal(asociacion.ClaseOrigen);
+        Atributo claveDestino = ConseguirClavePrimariaOriginal(asociacion.ClaseDestino);
+
+        if (claveOrigen != null && claveDestino != null)
+        {
+            string columnaOrigen = NombreColumnaRelacionNM(asociacion, true);
+            string columnaDestino = NombreColumnaRelacionNM(asociacion, false);
+
+            WriteLine("CREATE TABLE {0} (", ObtenerNombreTablaRelacion(asociacion));
+            WriteLine("\t{0} {1},", columnaOrigen, ConseguirTipo(claveOrigen));
+            WriteLine("\t{0} {1},", columnaDestino, ConseguirTipo(claveDestino));
+            WriteLine("\tPRIMARY KEY ({0}, {1})", columnaOrigen, columnaDestino);
+            WriteLine(");");
+            WriteLine("");
+        }
+    }
+
+    private void GenerarRestriccionesRelacionNM(ClaseAsociaClase asociacion)
+    {
+        Atributo claveOrigen =ConseguirClavePrimariaOriginal(asociacion.ClaseOrigen);
+        Atributo claveDestino = ConseguirClavePrimariaOriginal(asociacion.ClaseDestino);
+
+        if (claveOrigen != null && claveDestino != null)
+        {
+            string tabla = ObtenerNombreTablaRelacion(asociacion);
+
+            WriteLine("ALTER TABLE {0} ADD FOREIGN KEY ({1}) REFERENCES {2}({3});",
+                tabla, NombreColumnaRelacionNM(asociacion, true), asociacion.ClaseOrigen.nombre, claveOrigen.nombre);
+
+            WriteLine("ALTER TABLE {0} ADD FOREIGN KEY ({1}) REFERENCES {2}({3});",
+                tabla, NombreColumnaRelacionNM(asociacion, false), asociacion.ClaseDestino.nombre, claveDestino.nombre);
+        }
+    }
+
+    private string NombreColumnaRelacionNM(ClaseAsociaClase asociacion, bool esOrigen)
+    {
+        Clase clase = esOrigen ? asociacion.ClaseOrigen : asociacion.ClaseDestino;
+
+        Atributo clave = ConseguirClavePrimariaOriginal(clase);
+        string prefijo = clase.nombre;
+
+        if (asociacion.ClaseOrigen == asociacion.ClaseDestino)
+        {
+            prefijo = esOrigen ? "origen" : "destino";
+        }
+
+        return prefijo + "_" + clave.nombre;
+    }
+
+    private string ObtenerNombreTablaRelacion(ClaseAsociaClase asociacion)
+    {
+        if (!string.IsNullOrWhiteSpace(asociacion.nombreRelacion))
+        {
+            return asociacion.nombreRelacion;
+        }
+
+        return string.Format("{0}_{1}", asociacion.ClaseOrigen.nombre, asociacion.ClaseDestino.nombre);
+    }
+
+    private bool TablaRelacionGeneradaAnteriormente(ClaseAsociaClase asociacion)
+    {
+        string nombreTabla = ObtenerNombreTablaRelacion(asociacion);
+
+        foreach (Clasificador clasificador in this.ClassWeb.Clasificador)
+        {
+            if (clasificador is Clase)
+            {
+                Clase clase = (Clase)clasificador;
+
+                if (!clase.esAbstracta)
+                {
+                    foreach (RelacionCardinalidad relacion in RelacionCardinalidad.GetLinksToClaseOrigen(clase))
+                    {
+                        if (relacion == asociacion)
+                        {
+                            return false;
+                        }
+
+                        if (relacion is ClaseAsociaClase)
+                        {
+                            ClaseAsociaClase asociacionAnterior = (ClaseAsociaClase)relacion;
+
+                            if (EsRelacionNM(asociacionAnterior) && ObtenerNombreTablaRelacion(asociacionAnterior) == nombreTabla)
+                            {
+                                return true;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        return false;
+    }
+
+    private bool EsRelacionNM(ClaseAsociaClase asociacion)
+    {
+        return (asociacion.cardinalidadOrigen == TipoCardinalidad.CeroMuchos || asociacion.cardinalidadOrigen == TipoCardinalidad.UnoMuchos) &&
+            (asociacion.cardinalidadDestino == TipoCardinalidad.CeroMuchos || asociacion.cardinalidadDestino == TipoCardinalidad.UnoMuchos);
+    }
+
+// Métodos auxiliares --------------------------------------------------------------
+    private Atributo ConseguirClavePrimariaOriginal(Clase clase)
+    {
+        Clase claseActual = clase;
+
+        while (claseActual.ClasePadre != null)
+        {
+            claseActual = claseActual.ClasePadre;
+        }
+
+        return claseActual.AtributoClave;
+    }
+
+    private void EscribirColumna(string columna)
+    {
+        if (contadorColumnas > 0)
+        {
+            WriteLine(",");
+        }
+
+        Write("\t{0}", columna);
+        contadorColumnas++;
+    }
+
+    private string ConseguirTipo(Atributo atributo)
+    {
+        return atributo.tipo.ToString().ToLower() switch
+        {
+            "string" => "VARCHAR(255)",
+            "int" or "integer" => "INT",
+            "long" => "BIGINT",
+            "double" => "DOUBLE",
+            "float" => "FLOAT",
+            "boolean" => "BOOLEAN",
+            "char" or "character" => "CHAR(1)",
+            "byte" => "TINYINT",
+            "short" => "SMALLINT",
+            "date" => "DATE",
+            _ => "VARCHAR(255)"
+        };
+    }
+#>

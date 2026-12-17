@@ -1,0 +1,256 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="17.0">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>10.0.10318</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{345FDF30-2638-4812-AE7B-E6ACF5D2071E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Debugging</RootNamespace>
+    <AssemblyName>Debugging</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <MinimumVisualStudioVersion>17.0</MinimumVisualStudioVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\Dsl\GeneratedCode\NCAEFSMGAClassWebSchema.xsd">
+      <Link>NCAEFSMGAClassWebSchema.xsd</Link>
+      <SubType>
+      </SubType>
+    </None>
+    <None Include="Sample.NCAEFSMGAClassWeb" />
+    <None Include="Sample.NCAEFSMGAClassWeb.diagram">
+      <DependentUpon>Sample.NCAEFSMGAClassWeb</DependentUpon>
+    </None>
+    <None Include="Test.NCAEFSMGAClassWeb" />
+    <None Include="Test.NCAEFSMGAClassWeb.diagram">
+      <DependentUpon>Test.NCAEFSMGAClassWeb</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4df5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Alumno.java">
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+    <Content Include="AlumnoEnriquecido.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="AlumnoEnriquecidoAlta.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="AlumnoEnriquecidoListado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Asignatura.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Asignatura.java">
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+    <Content Include="AsignaturaAlta.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="AsignaturaListado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="asiste.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="asisteAlta.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="asisteListado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Aula.java">
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+    <Content Include="AulaEnriquecido.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="AulaEnriquecidoAlta.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="AulaEnriquecidoListado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="ayuda.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="ayudaAlta.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="ayudaListado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Ayudante.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Ayudante.java">
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+    <Content Include="AyudanteAlta.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="AyudanteListado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="cursa.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="cursaAlta.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="cursaListado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Curso.java">
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+    <Content Include="Departamento.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Departamento.java">
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+    <Content Include="DepartamentoAlta.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="DepartamentoListado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Docente.java">
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+    <Content Include="Edificio.java">
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+    <Content Include="EdificioEnriquecido.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="EdificioEnriquecidoAlta.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="EdificioEnriquecidoListado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Encargado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Encargado.java">
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+    <Content Include="EncargadoAlta.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="EncargadoListado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="EnumEjemplo.java">
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+    <Content Include="GeneradorHTML.html">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="GeneradorHTML.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>GeneradorHTML.html</LastGenOutput>
+    </Content>
+    <Content Include="GeneradorJava.java">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+    <Content Include="GeneradorJava.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>GeneradorJava.java</LastGenOutput>
+    </Content>
+    <Content Include="GeneradorSQL.sql">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GeneradorSQL.tt</DependentUpon>
+    </Content>
+    <Content Include="GeneradorSQL.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>GeneradorSQL.sql</LastGenOutput>
+    </Content>
+    <Content Include="gestionaEdificio.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="gestionaEdificioAlta.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="gestionaEdificioListado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="MenuAplicacion.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Profesor.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Profesor.java">
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+    <Content Include="ProfesorAlta.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="ProfesorListado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Tema.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Tema.java">
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+    <Content Include="TemaAlta.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="TemaListado.html">
+      <DependentUpon>GeneradorHTML.tt</DependentUpon>
+    </Content>
+    <Content Include="Trabajador.java">
+      <DependentUpon>GeneradorJava.tt</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

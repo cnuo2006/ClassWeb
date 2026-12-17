@@ -1,0 +1,1991 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.NCAEFSMGAClassWebDomainModel.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.NCAEFSMGAClassWeb</value>
+    <comment>Description for DslLibrary &apos;NCAEFSMGAClassWeb&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.NCAEFSMGAClassWebDomainModel.DisplayName" xml:space="preserve">
+    <value>NCAEFSMGAClassWeb</value>
+    <comment>DisplayName for DslLibrary &apos;NCAEFSMGAClassWeb&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWeb.Description" xml:space="preserve">
+    <value>The root in which all other elements are embedded. Appears as a diagram.</value>
+    <comment>Description for DomainClass &apos;ClassWeb&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWeb.DisplayName" xml:space="preserve">
+    <value>Class Web</value>
+    <comment>DisplayName for DomainClass &apos;ClassWeb&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoNombrado.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ElementoNombrado</value>
+    <comment>Description for DomainClass &apos;ElementoNombrado&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoNombrado.DisplayName" xml:space="preserve">
+    <value>Elemento Nombrado</value>
+    <comment>DisplayName for DomainClass &apos;ElementoNombrado&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoNombrado/nombre.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ElementoNombrado.Nombre</value>
+    <comment>Description for DomainProperty &apos;nombre&apos; on DomainClass &apos;ElementoNombrado&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoNombrado/nombre.DisplayName" xml:space="preserve">
+    <value>Nombre</value>
+    <comment>DisplayName for DomainProperty &apos;nombre&apos; on DomainClass &apos;ElementoNombrado&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoNombrado/nombreMostrado.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ElementoNombrado.Nombre Mostrado</value>
+    <comment>Description for DomainProperty &apos;nombreMostrado&apos; on DomainClass &apos;ElementoNombrado&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoNombrado/nombreMostrado.DisplayName" xml:space="preserve">
+    <value>Nombre Mostrado</value>
+    <comment>DisplayName for DomainProperty &apos;nombreMostrado&apos; on DomainClass &apos;ElementoNombrado&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Clasificador.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.Clasificador</value>
+    <comment>Description for DomainClass &apos;Clasificador&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Clasificador.DisplayName" xml:space="preserve">
+    <value>Clasificador</value>
+    <comment>DisplayName for DomainClass &apos;Clasificador&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Clasificador/contenidoMostrado.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.Clasificador.Contenido Mostrado</value>
+    <comment>Description for DomainProperty &apos;contenidoMostrado&apos; on DomainClass &apos;Clasificador&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Clasificador/contenidoMostrado.DisplayName" xml:space="preserve">
+    <value>Contenido Mostrado</value>
+    <comment>DisplayName for DomainProperty &apos;contenidoMostrado&apos; on DomainClass &apos;Clasificador&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoTipado.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ElementoTipado</value>
+    <comment>Description for DomainClass &apos;ElementoTipado&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoTipado.DisplayName" xml:space="preserve">
+    <value>Elemento Tipado</value>
+    <comment>DisplayName for DomainClass &apos;ElementoTipado&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoTipado/tipo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ElementoTipado.Tipo</value>
+    <comment>Description for DomainProperty &apos;tipo&apos; on DomainClass &apos;ElementoTipado&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoTipado/tipo.DisplayName" xml:space="preserve">
+    <value>Tipo</value>
+    <comment>DisplayName for DomainProperty &apos;tipo&apos; on DomainClass &apos;ElementoTipado&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumeration.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumeration</value>
+    <comment>Description for DomainClass &apos;ClaseEnumeration&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumeration.DisplayName" xml:space="preserve">
+    <value>Clase Enumeration</value>
+    <comment>DisplayName for DomainClass &apos;ClaseEnumeration&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Clase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.Clase</value>
+    <comment>Description for DomainClass &apos;Clase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Clase.DisplayName" xml:space="preserve">
+    <value>Clase</value>
+    <comment>DisplayName for DomainClass &apos;Clase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Clase/esAbstracta.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.Clase.Es Abstracta</value>
+    <comment>Description for DomainProperty &apos;esAbstracta&apos; on DomainClass &apos;Clase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Clase/esAbstracta.DisplayName" xml:space="preserve">
+    <value>Es Abstracta</value>
+    <comment>DisplayName for DomainProperty &apos;esAbstracta&apos; on DomainClass &apos;Clase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseNormal.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseNormal</value>
+    <comment>Description for DomainClass &apos;ClaseNormal&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseNormal.DisplayName" xml:space="preserve">
+    <value>Clase Normal</value>
+    <comment>DisplayName for DomainClass &apos;ClaseNormal&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecida.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecida</value>
+    <comment>Description for DomainClass &apos;ClaseEnriquecida&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecida.DisplayName" xml:space="preserve">
+    <value>Clase Enriquecida</value>
+    <comment>DisplayName for DomainClass &apos;ClaseEnriquecida&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoConVisibilidad.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ElementoConVisibilidad</value>
+    <comment>Description for DomainClass &apos;ElementoConVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoConVisibilidad.DisplayName" xml:space="preserve">
+    <value>Elemento Con Visibilidad</value>
+    <comment>DisplayName for DomainClass &apos;ElementoConVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoConVisibilidad/visibilidad.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ElementoConVisibilidad.Visibilidad</value>
+    <comment>Description for DomainProperty &apos;visibilidad&apos; on DomainClass &apos;ElementoConVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoConVisibilidad/visibilidad.DisplayName" xml:space="preserve">
+    <value>Visibilidad</value>
+    <comment>DisplayName for DomainProperty &apos;visibilidad&apos; on DomainClass &apos;ElementoConVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoConVisibilidad/esEstatico.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ElementoConVisibilidad.Es Estatico</value>
+    <comment>Description for DomainProperty &apos;esEstatico&apos; on DomainClass &apos;ElementoConVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ElementoConVisibilidad/esEstatico.DisplayName" xml:space="preserve">
+    <value>Es Estatico</value>
+    <comment>DisplayName for DomainProperty &apos;esEstatico&apos; on DomainClass &apos;ElementoConVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Parametro.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.Parametro</value>
+    <comment>Description for DomainClass &apos;Parametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Parametro.DisplayName" xml:space="preserve">
+    <value>Parametro</value>
+    <comment>DisplayName for DomainClass &apos;Parametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Parametro/direccion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.Parametro.Direccion</value>
+    <comment>Description for DomainProperty &apos;direccion&apos; on DomainClass &apos;Parametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Parametro/direccion.DisplayName" xml:space="preserve">
+    <value>Direccion</value>
+    <comment>DisplayName for DomainProperty &apos;direccion&apos; on DomainClass &apos;Parametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Atributo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.Atributo</value>
+    <comment>Description for DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Atributo.DisplayName" xml:space="preserve">
+    <value>Atributo</value>
+    <comment>DisplayName for DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Atributo/esReadOnly.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.Atributo.Es Read Only</value>
+    <comment>Description for DomainProperty &apos;esReadOnly&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Atributo/esReadOnly.DisplayName" xml:space="preserve">
+    <value>Es Read Only</value>
+    <comment>DisplayName for DomainProperty &apos;esReadOnly&apos; on DomainClass &apos;Atributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.AtributoClave.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.AtributoClave</value>
+    <comment>Description for DomainClass &apos;AtributoClave&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.AtributoClave.DisplayName" xml:space="preserve">
+    <value>Atributo Clave</value>
+    <comment>DisplayName for DomainClass &apos;AtributoClave&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.AtributoSecundario.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.AtributoSecundario</value>
+    <comment>Description for DomainClass &apos;AtributoSecundario&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.AtributoSecundario.DisplayName" xml:space="preserve">
+    <value>Atributo Secundario</value>
+    <comment>DisplayName for DomainClass &apos;AtributoSecundario&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto</value>
+    <comment>Description for DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto.DisplayName" xml:space="preserve">
+    <value>Estilo Texto</value>
+    <comment>DisplayName for DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto/tipoLetra.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto.Tipo Letra</value>
+    <comment>Description for DomainProperty &apos;tipoLetra&apos; on DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto/tipoLetra.DisplayName" xml:space="preserve">
+    <value>Tipo Letra</value>
+    <comment>DisplayName for DomainProperty &apos;tipoLetra&apos; on DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto/colorLetra.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto.Color Letra</value>
+    <comment>Description for DomainProperty &apos;colorLetra&apos; on DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto/colorLetra.DisplayName" xml:space="preserve">
+    <value>Color Letra</value>
+    <comment>DisplayName for DomainProperty &apos;colorLetra&apos; on DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto/formatoLetra.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto.Formato Letra</value>
+    <comment>Description for DomainProperty &apos;formatoLetra&apos; on DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto/formatoLetra.DisplayName" xml:space="preserve">
+    <value>Formato Letra</value>
+    <comment>DisplayName for DomainProperty &apos;formatoLetra&apos; on DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto/tamañoLetra.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto.Tamaño Letra</value>
+    <comment>Description for DomainProperty &apos;tamañoLetra&apos; on DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto/tamañoLetra.DisplayName" xml:space="preserve">
+    <value>Tamaño Letra</value>
+    <comment>DisplayName for DomainProperty &apos;tamañoLetra&apos; on DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto/contenidoMostrado.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto.Contenido Mostrado</value>
+    <comment>Description for DomainProperty &apos;contenidoMostrado&apos; on DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto/contenidoMostrado.DisplayName" xml:space="preserve">
+    <value>Contenido Mostrado</value>
+    <comment>DisplayName for DomainProperty &apos;contenidoMostrado&apos; on DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto/mostrarContenido.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto.Mostrar Contenido</value>
+    <comment>Description for DomainProperty &apos;mostrarContenido&apos; on DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloTexto/mostrarContenido.DisplayName" xml:space="preserve">
+    <value>Mostrar Contenido</value>
+    <comment>DisplayName for DomainProperty &apos;mostrarContenido&apos; on DomainClass &apos;EstiloTexto&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Literal.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.Literal</value>
+    <comment>Description for DomainClass &apos;Literal&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Literal.DisplayName" xml:space="preserve">
+    <value>Literal</value>
+    <comment>DisplayName for DomainClass &apos;Literal&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloAtributo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloAtributo</value>
+    <comment>Description for DomainClass &apos;EstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloAtributo.DisplayName" xml:space="preserve">
+    <value>Estilo Atributo</value>
+    <comment>DisplayName for DomainClass &apos;EstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloAtributo/formatoAtributoBooleano.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloAtributo.Formato Atributo Booleano</value>
+    <comment>Description for DomainProperty &apos;formatoAtributoBooleano&apos; on DomainClass &apos;EstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloAtributo/formatoAtributoBooleano.DisplayName" xml:space="preserve">
+    <value>Formato Atributo Booleano</value>
+    <comment>DisplayName for DomainProperty &apos;formatoAtributoBooleano&apos; on DomainClass &apos;EstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloFondo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloFondo</value>
+    <comment>Description for DomainClass &apos;EstiloFondo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloFondo.DisplayName" xml:space="preserve">
+    <value>Estilo Fondo</value>
+    <comment>DisplayName for DomainClass &apos;EstiloFondo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloFondo/colorFondo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloFondo.Color Fondo</value>
+    <comment>Description for DomainProperty &apos;colorFondo&apos; on DomainClass &apos;EstiloFondo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloFondo/colorFondo.DisplayName" xml:space="preserve">
+    <value>Color Fondo</value>
+    <comment>DisplayName for DomainProperty &apos;colorFondo&apos; on DomainClass &apos;EstiloFondo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloClase</value>
+    <comment>Description for DomainClass &apos;EstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClase.DisplayName" xml:space="preserve">
+    <value>Estilo Clase</value>
+    <comment>DisplayName for DomainClass &apos;EstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClase/alineacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloClase.Alineacion</value>
+    <comment>Description for DomainProperty &apos;alineacion&apos; on DomainClass &apos;EstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClase/alineacion.DisplayName" xml:space="preserve">
+    <value>Alineacion</value>
+    <comment>DisplayName for DomainProperty &apos;alineacion&apos; on DomainClass &apos;EstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloOperacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloOperacion</value>
+    <comment>Description for DomainClass &apos;EstiloOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloOperacion.DisplayName" xml:space="preserve">
+    <value>Estilo Operacion</value>
+    <comment>DisplayName for DomainClass &apos;EstiloOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Operacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.Operacion</value>
+    <comment>Description for DomainClass &apos;Operacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.Operacion.DisplayName" xml:space="preserve">
+    <value>Operacion</value>
+    <comment>DisplayName for DomainClass &apos;Operacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasOperacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasOperacion</value>
+    <comment>Description for DomainClass &apos;ClasificadorHasOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasOperacion.DisplayName" xml:space="preserve">
+    <value>Clasificador Has Operacion</value>
+    <comment>DisplayName for DomainClass &apos;ClasificadorHasOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasOperacion/Clasificador.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasOperacion.Clasificador</value>
+    <comment>Description for DomainRole &apos;Clasificador&apos; on DomainRelationship &apos;ClasificadorHasOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasOperacion/Clasificador.DisplayName" xml:space="preserve">
+    <value>Clasificador</value>
+    <comment>DisplayName for DomainRole &apos;Clasificador&apos; on DomainRelationship &apos;ClasificadorHasOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasOperacion/Clasificador.PropertyDisplayName" xml:space="preserve">
+    <value>Operacion</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Clasificador&apos; on DomainRelationship &apos;ClasificadorHasOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasOperacion/Operacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasOperacion.Operacion</value>
+    <comment>Description for DomainRole &apos;Operacion&apos; on DomainRelationship &apos;ClasificadorHasOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasOperacion/Operacion.DisplayName" xml:space="preserve">
+    <value>Operacion</value>
+    <comment>DisplayName for DomainRole &apos;Operacion&apos; on DomainRelationship &apos;ClasificadorHasOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasOperacion/Operacion.PropertyDisplayName" xml:space="preserve">
+    <value>Clasificador</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Operacion&apos; on DomainRelationship &apos;ClasificadorHasOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasAtributoSecundario.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasAtributoSecundario</value>
+    <comment>Description for DomainClass &apos;ClasificadorHasAtributoSecundario&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasAtributoSecundario.DisplayName" xml:space="preserve">
+    <value>Clasificador Has Atributo Secundario</value>
+    <comment>DisplayName for DomainClass &apos;ClasificadorHasAtributoSecundario&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasAtributoSecundario/Clasificador.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasAtributoSecundario.Clasificador</value>
+    <comment>Description for DomainRole &apos;Clasificador&apos; on DomainRelationship &apos;ClasificadorHasAtributoSecundario&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasAtributoSecundario/Clasificador.DisplayName" xml:space="preserve">
+    <value>Clasificador</value>
+    <comment>DisplayName for DomainRole &apos;Clasificador&apos; on DomainRelationship &apos;ClasificadorHasAtributoSecundario&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasAtributoSecundario/Clasificador.PropertyDisplayName" xml:space="preserve">
+    <value>Atributo Secundario</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Clasificador&apos; on DomainRelationship &apos;ClasificadorHasAtributoSecundario&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasAtributoSecundario/AtributoSecundario.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasAtributoSecundario.AtributoSecundario</value>
+    <comment>Description for DomainRole &apos;AtributoSecundario&apos; on DomainRelationship &apos;ClasificadorHasAtributoSecundario&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasAtributoSecundario/AtributoSecundario.DisplayName" xml:space="preserve">
+    <value>Atributo Secundario</value>
+    <comment>DisplayName for DomainRole &apos;AtributoSecundario&apos; on DomainRelationship &apos;ClasificadorHasAtributoSecundario&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClasificadorHasAtributoSecundario/AtributoSecundario.PropertyDisplayName" xml:space="preserve">
+    <value>Clasificador</value>
+    <comment>PropertyDisplayName for DomainRole &apos;AtributoSecundario&apos; on DomainRelationship &apos;ClasificadorHasAtributoSecundario&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumerationHasLiteral.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumerationHasLiteral</value>
+    <comment>Description for DomainClass &apos;ClaseEnumerationHasLiteral&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumerationHasLiteral.DisplayName" xml:space="preserve">
+    <value>Clase Enumeration Has Literal</value>
+    <comment>DisplayName for DomainClass &apos;ClaseEnumerationHasLiteral&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumerationHasLiteral/ClaseEnumeration.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumerationHasLiteral.ClaseEnumeration</value>
+    <comment>Description for DomainRole &apos;ClaseEnumeration&apos; on DomainRelationship &apos;ClaseEnumerationHasLiteral&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumerationHasLiteral/ClaseEnumeration.DisplayName" xml:space="preserve">
+    <value>Clase Enumeration</value>
+    <comment>DisplayName for DomainRole &apos;ClaseEnumeration&apos; on DomainRelationship &apos;ClaseEnumerationHasLiteral&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumerationHasLiteral/ClaseEnumeration.PropertyDisplayName" xml:space="preserve">
+    <value>Literal</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseEnumeration&apos; on DomainRelationship &apos;ClaseEnumerationHasLiteral&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumerationHasLiteral/Literal.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumerationHasLiteral.Literal</value>
+    <comment>Description for DomainRole &apos;Literal&apos; on DomainRelationship &apos;ClaseEnumerationHasLiteral&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumerationHasLiteral/Literal.DisplayName" xml:space="preserve">
+    <value>Literal</value>
+    <comment>DisplayName for DomainRole &apos;Literal&apos; on DomainRelationship &apos;ClaseEnumerationHasLiteral&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnumerationHasLiteral/Literal.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Enumeration</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Literal&apos; on DomainRelationship &apos;ClaseEnumerationHasLiteral&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHasAtributoClave.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseHasAtributoClave</value>
+    <comment>Description for DomainClass &apos;ClaseHasAtributoClave&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHasAtributoClave.DisplayName" xml:space="preserve">
+    <value>Clase Has Atributo Clave</value>
+    <comment>DisplayName for DomainClass &apos;ClaseHasAtributoClave&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHasAtributoClave/Clase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseHasAtributoClave.Clase</value>
+    <comment>Description for DomainRole &apos;Clase&apos; on DomainRelationship &apos;ClaseHasAtributoClave&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHasAtributoClave/Clase.DisplayName" xml:space="preserve">
+    <value>Clase</value>
+    <comment>DisplayName for DomainRole &apos;Clase&apos; on DomainRelationship &apos;ClaseHasAtributoClave&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHasAtributoClave/Clase.PropertyDisplayName" xml:space="preserve">
+    <value>Atributo Clave</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Clase&apos; on DomainRelationship &apos;ClaseHasAtributoClave&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHasAtributoClave/AtributoClave.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseHasAtributoClave.AtributoClave</value>
+    <comment>Description for DomainRole &apos;AtributoClave&apos; on DomainRelationship &apos;ClaseHasAtributoClave&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHasAtributoClave/AtributoClave.DisplayName" xml:space="preserve">
+    <value>Atributo Clave</value>
+    <comment>DisplayName for DomainRole &apos;AtributoClave&apos; on DomainRelationship &apos;ClaseHasAtributoClave&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHasAtributoClave/AtributoClave.PropertyDisplayName" xml:space="preserve">
+    <value>Clase</value>
+    <comment>PropertyDisplayName for DomainRole &apos;AtributoClave&apos; on DomainRelationship &apos;ClaseHasAtributoClave&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase</value>
+    <comment>Description for DomainClass &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase.DisplayName" xml:space="preserve">
+    <value>Clase Hereda Clase</value>
+    <comment>DisplayName for DomainClass &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/generalizacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase.Generalizacion</value>
+    <comment>Description for DomainProperty &apos;generalizacion&apos; on DomainClass &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/generalizacion.DisplayName" xml:space="preserve">
+    <value>Generalizacion</value>
+    <comment>DisplayName for DomainProperty &apos;generalizacion&apos; on DomainClass &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/mostrarGeneralizacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase.Mostrar Generalizacion</value>
+    <comment>Description for DomainProperty &apos;mostrarGeneralizacion&apos; on DomainClass &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/mostrarGeneralizacion.DisplayName" xml:space="preserve">
+    <value>Mostrar Generalizacion</value>
+    <comment>DisplayName for DomainProperty &apos;mostrarGeneralizacion&apos; on DomainClass &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/cobertura.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase.Cobertura</value>
+    <comment>Description for DomainProperty &apos;cobertura&apos; on DomainClass &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/cobertura.DisplayName" xml:space="preserve">
+    <value>Cobertura</value>
+    <comment>DisplayName for DomainProperty &apos;cobertura&apos; on DomainClass &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/solapamiento.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase.Solapamiento</value>
+    <comment>Description for DomainProperty &apos;solapamiento&apos; on DomainClass &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/solapamiento.DisplayName" xml:space="preserve">
+    <value>Solapamiento</value>
+    <comment>DisplayName for DomainProperty &apos;solapamiento&apos; on DomainClass &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/ClaseHija.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase.ClaseHija</value>
+    <comment>Description for DomainRole &apos;ClaseHija&apos; on DomainRelationship &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/ClaseHija.DisplayName" xml:space="preserve">
+    <value>Clase Hija</value>
+    <comment>DisplayName for DomainRole &apos;ClaseHija&apos; on DomainRelationship &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/ClaseHija.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Padre</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseHija&apos; on DomainRelationship &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/ClasePadre.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase.ClasePadre</value>
+    <comment>Description for DomainRole &apos;ClasePadre&apos; on DomainRelationship &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/ClasePadre.DisplayName" xml:space="preserve">
+    <value>Clase Padre</value>
+    <comment>DisplayName for DomainRole &apos;ClasePadre&apos; on DomainRelationship &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseHeredaClase/ClasePadre.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Hija</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClasePadre&apos; on DomainRelationship &apos;ClaseHeredaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad</value>
+    <comment>Description for DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad.DisplayName" xml:space="preserve">
+    <value>Relacion Cardinalidad</value>
+    <comment>DisplayName for DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/nombreRelacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad.Nombre Relacion</value>
+    <comment>Description for DomainProperty &apos;nombreRelacion&apos; on DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/nombreRelacion.DisplayName" xml:space="preserve">
+    <value>Nombre Relacion</value>
+    <comment>DisplayName for DomainProperty &apos;nombreRelacion&apos; on DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/cardinalidadMostradaDestino.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad.Cardinalidad Mostrada Destino</value>
+    <comment>Description for DomainProperty &apos;cardinalidadMostradaDestino&apos; on DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/cardinalidadMostradaDestino.DisplayName" xml:space="preserve">
+    <value>Cardinalidad Mostrada Destino</value>
+    <comment>DisplayName for DomainProperty &apos;cardinalidadMostradaDestino&apos; on DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/cardinalidadDestino.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad.Cardinalidad Destino</value>
+    <comment>Description for DomainProperty &apos;cardinalidadDestino&apos; on DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/cardinalidadDestino.DisplayName" xml:space="preserve">
+    <value>Cardinalidad Destino</value>
+    <comment>DisplayName for DomainProperty &apos;cardinalidadDestino&apos; on DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/nombreDestino.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad.Nombre Destino</value>
+    <comment>Description for DomainProperty &apos;nombreDestino&apos; on DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/nombreDestino.DisplayName" xml:space="preserve">
+    <value>Nombre Destino</value>
+    <comment>DisplayName for DomainProperty &apos;nombreDestino&apos; on DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/cardinalidadMostradaOrigen.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad.Cardinalidad Mostrada Origen</value>
+    <comment>Description for DomainProperty &apos;cardinalidadMostradaOrigen&apos; on DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/cardinalidadMostradaOrigen.DisplayName" xml:space="preserve">
+    <value>Cardinalidad Mostrada Origen</value>
+    <comment>DisplayName for DomainProperty &apos;cardinalidadMostradaOrigen&apos; on DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/nombreOrigen.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad.Nombre Origen</value>
+    <comment>Description for DomainProperty &apos;nombreOrigen&apos; on DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/nombreOrigen.DisplayName" xml:space="preserve">
+    <value>Nombre Origen</value>
+    <comment>DisplayName for DomainProperty &apos;nombreOrigen&apos; on DomainClass &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/ClaseOrigen.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad.ClaseOrigen</value>
+    <comment>Description for DomainRole &apos;ClaseOrigen&apos; on DomainRelationship &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/ClaseOrigen.DisplayName" xml:space="preserve">
+    <value>Clase Origen</value>
+    <comment>DisplayName for DomainRole &apos;ClaseOrigen&apos; on DomainRelationship &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/ClaseOrigen.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Destino</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseOrigen&apos; on DomainRelationship &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/ClaseDestino.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad.ClaseDestino</value>
+    <comment>Description for DomainRole &apos;ClaseDestino&apos; on DomainRelationship &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/ClaseDestino.DisplayName" xml:space="preserve">
+    <value>Clase Destino</value>
+    <comment>DisplayName for DomainRole &apos;ClaseDestino&apos; on DomainRelationship &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.RelacionCardinalidad/ClaseDestino.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Origen</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseDestino&apos; on DomainRelationship &apos;RelacionCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase</value>
+    <comment>Description for DomainClass &apos;ClaseAsociaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase.DisplayName" xml:space="preserve">
+    <value>Clase Asocia Clase</value>
+    <comment>DisplayName for DomainClass &apos;ClaseAsociaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase/cardinalidadOrigen.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase.Cardinalidad Origen</value>
+    <comment>Description for DomainProperty &apos;cardinalidadOrigen&apos; on DomainClass &apos;ClaseAsociaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase/cardinalidadOrigen.DisplayName" xml:space="preserve">
+    <value>Cardinalidad Origen</value>
+    <comment>DisplayName for DomainProperty &apos;cardinalidadOrigen&apos; on DomainClass &apos;ClaseAsociaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase/ClaseAsociada.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase.ClaseAsociada</value>
+    <comment>Description for DomainRole &apos;ClaseAsociada&apos; on DomainRelationship &apos;ClaseAsociaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase/ClaseAsociada.DisplayName" xml:space="preserve">
+    <value>Clase Asociada</value>
+    <comment>DisplayName for DomainRole &apos;ClaseAsociada&apos; on DomainRelationship &apos;ClaseAsociaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase/ClaseAsociada.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Asociadora</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseAsociada&apos; on DomainRelationship &apos;ClaseAsociaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase/ClaseAsociadora.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase.ClaseAsociadora</value>
+    <comment>Description for DomainRole &apos;ClaseAsociadora&apos; on DomainRelationship &apos;ClaseAsociaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase/ClaseAsociadora.DisplayName" xml:space="preserve">
+    <value>Clase Asociadora</value>
+    <comment>DisplayName for DomainRole &apos;ClaseAsociadora&apos; on DomainRelationship &apos;ClaseAsociaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAsociaClase/ClaseAsociadora.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Asociada</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseAsociadora&apos; on DomainRelationship &apos;ClaseAsociaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseComponeClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseComponeClase</value>
+    <comment>Description for DomainClass &apos;ClaseComponeClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseComponeClase.DisplayName" xml:space="preserve">
+    <value>Clase Compone Clase</value>
+    <comment>DisplayName for DomainClass &apos;ClaseComponeClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseComponeClase/ClaseCompuesta.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseComponeClase.ClaseCompuesta</value>
+    <comment>Description for DomainRole &apos;ClaseCompuesta&apos; on DomainRelationship &apos;ClaseComponeClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseComponeClase/ClaseCompuesta.DisplayName" xml:space="preserve">
+    <value>Clase Compuesta</value>
+    <comment>DisplayName for DomainRole &apos;ClaseCompuesta&apos; on DomainRelationship &apos;ClaseComponeClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseComponeClase/ClaseCompuesta.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Contenedora</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseCompuesta&apos; on DomainRelationship &apos;ClaseComponeClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseComponeClase/ClaseContenedora.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseComponeClase.ClaseContenedora</value>
+    <comment>Description for DomainRole &apos;ClaseContenedora&apos; on DomainRelationship &apos;ClaseComponeClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseComponeClase/ClaseContenedora.DisplayName" xml:space="preserve">
+    <value>Clase Contenedora</value>
+    <comment>DisplayName for DomainRole &apos;ClaseContenedora&apos; on DomainRelationship &apos;ClaseComponeClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseComponeClase/ClaseContenedora.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Compuesta</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseContenedora&apos; on DomainRelationship &apos;ClaseComponeClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAgregaClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseAgregaClase</value>
+    <comment>Description for DomainClass &apos;ClaseAgregaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAgregaClase.DisplayName" xml:space="preserve">
+    <value>Clase Agrega Clase</value>
+    <comment>DisplayName for DomainClass &apos;ClaseAgregaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAgregaClase/ClaseAgregadora.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseAgregaClase.ClaseAgregadora</value>
+    <comment>Description for DomainRole &apos;ClaseAgregadora&apos; on DomainRelationship &apos;ClaseAgregaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAgregaClase/ClaseAgregadora.DisplayName" xml:space="preserve">
+    <value>Clase Agregadora</value>
+    <comment>DisplayName for DomainRole &apos;ClaseAgregadora&apos; on DomainRelationship &apos;ClaseAgregaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAgregaClase/ClaseAgregadora.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Agregadora</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseAgregadora&apos; on DomainRelationship &apos;ClaseAgregaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAgregaClase/ClaseAgregada.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseAgregaClase.ClaseAgregada</value>
+    <comment>Description for DomainRole &apos;ClaseAgregada&apos; on DomainRelationship &apos;ClaseAgregaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAgregaClase/ClaseAgregada.DisplayName" xml:space="preserve">
+    <value>Clase Agregada</value>
+    <comment>DisplayName for DomainRole &apos;ClaseAgregada&apos; on DomainRelationship &apos;ClaseAgregaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseAgregaClase/ClaseAgregada.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Agregada</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseAgregada&apos; on DomainRelationship &apos;ClaseAgregaClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CNHeredaCN.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.CNHeredaCN</value>
+    <comment>Description for DomainClass &apos;CNHeredaCN&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CNHeredaCN.DisplayName" xml:space="preserve">
+    <value>CNHereda CN</value>
+    <comment>DisplayName for DomainClass &apos;CNHeredaCN&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CNHeredaCN/ClasePadreNormal.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.CNHeredaCN.ClasePadreNormal</value>
+    <comment>Description for DomainRole &apos;ClasePadreNormal&apos; on DomainRelationship &apos;CNHeredaCN&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CNHeredaCN/ClasePadreNormal.DisplayName" xml:space="preserve">
+    <value>Clase Padre Normal</value>
+    <comment>DisplayName for DomainRole &apos;ClasePadreNormal&apos; on DomainRelationship &apos;CNHeredaCN&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CNHeredaCN/ClasePadreNormal.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Padre</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClasePadreNormal&apos; on DomainRelationship &apos;CNHeredaCN&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CNHeredaCN/ClaseHijaNormal.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.CNHeredaCN.ClaseHijaNormal</value>
+    <comment>Description for DomainRole &apos;ClaseHijaNormal&apos; on DomainRelationship &apos;CNHeredaCN&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CNHeredaCN/ClaseHijaNormal.DisplayName" xml:space="preserve">
+    <value>Clase Hija Normal</value>
+    <comment>DisplayName for DomainRole &apos;ClaseHijaNormal&apos; on DomainRelationship &apos;CNHeredaCN&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CNHeredaCN/ClaseHijaNormal.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Hija</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseHijaNormal&apos; on DomainRelationship &apos;CNHeredaCN&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CEHeredaCE.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.CEHeredaCE</value>
+    <comment>Description for DomainClass &apos;CEHeredaCE&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CEHeredaCE.DisplayName" xml:space="preserve">
+    <value>CEHereda CE</value>
+    <comment>DisplayName for DomainClass &apos;CEHeredaCE&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CEHeredaCE/ClaseEnriquecidaHija.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.CEHeredaCE.ClaseEnriquecidaHija</value>
+    <comment>Description for DomainRole &apos;ClaseEnriquecidaHija&apos; on DomainRelationship &apos;CEHeredaCE&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CEHeredaCE/ClaseEnriquecidaHija.DisplayName" xml:space="preserve">
+    <value>Clase Enriquecida Hija</value>
+    <comment>DisplayName for DomainRole &apos;ClaseEnriquecidaHija&apos; on DomainRelationship &apos;CEHeredaCE&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CEHeredaCE/ClaseEnriquecidaHija.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Enriquecida Padre</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseEnriquecidaHija&apos; on DomainRelationship &apos;CEHeredaCE&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CEHeredaCE/ClaseEnriquecidaPadre.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.CEHeredaCE.ClaseEnriquecidaPadre</value>
+    <comment>Description for DomainRole &apos;ClaseEnriquecidaPadre&apos; on DomainRelationship &apos;CEHeredaCE&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CEHeredaCE/ClaseEnriquecidaPadre.DisplayName" xml:space="preserve">
+    <value>Clase Enriquecida Padre</value>
+    <comment>DisplayName for DomainRole &apos;ClaseEnriquecidaPadre&apos; on DomainRelationship &apos;CEHeredaCE&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.CEHeredaCE/ClaseEnriquecidaPadre.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Enriquecida Hija</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseEnriquecidaPadre&apos; on DomainRelationship &apos;CEHeredaCE&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.OperacionHasParametro.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.OperacionHasParametro</value>
+    <comment>Description for DomainClass &apos;OperacionHasParametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.OperacionHasParametro.DisplayName" xml:space="preserve">
+    <value>Operacion Has Parametro</value>
+    <comment>DisplayName for DomainClass &apos;OperacionHasParametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.OperacionHasParametro/Operacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.OperacionHasParametro.Operacion</value>
+    <comment>Description for DomainRole &apos;Operacion&apos; on DomainRelationship &apos;OperacionHasParametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.OperacionHasParametro/Operacion.DisplayName" xml:space="preserve">
+    <value>Operacion</value>
+    <comment>DisplayName for DomainRole &apos;Operacion&apos; on DomainRelationship &apos;OperacionHasParametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.OperacionHasParametro/Operacion.PropertyDisplayName" xml:space="preserve">
+    <value>Parametro</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Operacion&apos; on DomainRelationship &apos;OperacionHasParametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.OperacionHasParametro/Parametro.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.OperacionHasParametro.Parametro</value>
+    <comment>Description for DomainRole &apos;Parametro&apos; on DomainRelationship &apos;OperacionHasParametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.OperacionHasParametro/Parametro.DisplayName" xml:space="preserve">
+    <value>Parametro</value>
+    <comment>DisplayName for DomainRole &apos;Parametro&apos; on DomainRelationship &apos;OperacionHasParametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.OperacionHasParametro/Parametro.PropertyDisplayName" xml:space="preserve">
+    <value>Operacion</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Parametro&apos; on DomainRelationship &apos;OperacionHasParametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloAtributo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloAtributo</value>
+    <comment>Description for DomainClass &apos;EstiloClaseHasEstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloAtributo.DisplayName" xml:space="preserve">
+    <value>Estilo Clase Has Estilo Atributo</value>
+    <comment>DisplayName for DomainClass &apos;EstiloClaseHasEstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloAtributo/EstiloClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloAtributo.EstiloClase</value>
+    <comment>Description for DomainRole &apos;EstiloClase&apos; on DomainRelationship &apos;EstiloClaseHasEstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloAtributo/EstiloClase.DisplayName" xml:space="preserve">
+    <value>Estilo Clase</value>
+    <comment>DisplayName for DomainRole &apos;EstiloClase&apos; on DomainRelationship &apos;EstiloClaseHasEstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloAtributo/EstiloClase.PropertyDisplayName" xml:space="preserve">
+    <value>Estilo Atributo</value>
+    <comment>PropertyDisplayName for DomainRole &apos;EstiloClase&apos; on DomainRelationship &apos;EstiloClaseHasEstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloAtributo/EstiloAtributo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloAtributo.EstiloAtributo</value>
+    <comment>Description for DomainRole &apos;EstiloAtributo&apos; on DomainRelationship &apos;EstiloClaseHasEstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloAtributo/EstiloAtributo.DisplayName" xml:space="preserve">
+    <value>Estilo Atributo</value>
+    <comment>DisplayName for DomainRole &apos;EstiloAtributo&apos; on DomainRelationship &apos;EstiloClaseHasEstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloAtributo/EstiloAtributo.PropertyDisplayName" xml:space="preserve">
+    <value>Estilo Clase</value>
+    <comment>PropertyDisplayName for DomainRole &apos;EstiloAtributo&apos; on DomainRelationship &apos;EstiloClaseHasEstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloOperacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloOperacion</value>
+    <comment>Description for DomainClass &apos;EstiloClaseHasEstiloOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloOperacion.DisplayName" xml:space="preserve">
+    <value>Estilo Clase Has Estilo Operacion</value>
+    <comment>DisplayName for DomainClass &apos;EstiloClaseHasEstiloOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloOperacion/EstiloClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloOperacion.EstiloClase</value>
+    <comment>Description for DomainRole &apos;EstiloClase&apos; on DomainRelationship &apos;EstiloClaseHasEstiloOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloOperacion/EstiloClase.DisplayName" xml:space="preserve">
+    <value>Estilo Clase</value>
+    <comment>DisplayName for DomainRole &apos;EstiloClase&apos; on DomainRelationship &apos;EstiloClaseHasEstiloOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloOperacion/EstiloClase.PropertyDisplayName" xml:space="preserve">
+    <value>Estilo Operacion</value>
+    <comment>PropertyDisplayName for DomainRole &apos;EstiloClase&apos; on DomainRelationship &apos;EstiloClaseHasEstiloOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloOperacion/EstiloOperacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloOperacion.EstiloOperacion</value>
+    <comment>Description for DomainRole &apos;EstiloOperacion&apos; on DomainRelationship &apos;EstiloClaseHasEstiloOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloOperacion/EstiloOperacion.DisplayName" xml:space="preserve">
+    <value>Estilo Operacion</value>
+    <comment>DisplayName for DomainRole &apos;EstiloOperacion&apos; on DomainRelationship &apos;EstiloClaseHasEstiloOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.EstiloClaseHasEstiloOperacion/EstiloOperacion.PropertyDisplayName" xml:space="preserve">
+    <value>Estilo Clase</value>
+    <comment>PropertyDisplayName for DomainRole &apos;EstiloOperacion&apos; on DomainRelationship &apos;EstiloClaseHasEstiloOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasClasificador.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasClasificador</value>
+    <comment>Description for DomainClass &apos;ClassWebHasClasificador&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasClasificador.DisplayName" xml:space="preserve">
+    <value>Class Web Has Clasificador</value>
+    <comment>DisplayName for DomainClass &apos;ClassWebHasClasificador&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasClasificador/ClassWeb.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasClasificador.ClassWeb</value>
+    <comment>Description for DomainRole &apos;ClassWeb&apos; on DomainRelationship &apos;ClassWebHasClasificador&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasClasificador/ClassWeb.DisplayName" xml:space="preserve">
+    <value>Class Web</value>
+    <comment>DisplayName for DomainRole &apos;ClassWeb&apos; on DomainRelationship &apos;ClassWebHasClasificador&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasClasificador/ClassWeb.PropertyDisplayName" xml:space="preserve">
+    <value>Clasificador</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClassWeb&apos; on DomainRelationship &apos;ClassWebHasClasificador&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasClasificador/Clasificador.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasClasificador.Clasificador</value>
+    <comment>Description for DomainRole &apos;Clasificador&apos; on DomainRelationship &apos;ClassWebHasClasificador&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasClasificador/Clasificador.DisplayName" xml:space="preserve">
+    <value>Clasificador</value>
+    <comment>DisplayName for DomainRole &apos;Clasificador&apos; on DomainRelationship &apos;ClassWebHasClasificador&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasClasificador/Clasificador.PropertyDisplayName" xml:space="preserve">
+    <value>Class Web</value>
+    <comment>PropertyDisplayName for DomainRole &apos;Clasificador&apos; on DomainRelationship &apos;ClassWebHasClasificador&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasEstiloClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasEstiloClase</value>
+    <comment>Description for DomainClass &apos;ClassWebHasEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasEstiloClase.DisplayName" xml:space="preserve">
+    <value>Class Web Has Estilo Clase</value>
+    <comment>DisplayName for DomainClass &apos;ClassWebHasEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasEstiloClase/ClassWeb.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasEstiloClase.ClassWeb</value>
+    <comment>Description for DomainRole &apos;ClassWeb&apos; on DomainRelationship &apos;ClassWebHasEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasEstiloClase/ClassWeb.DisplayName" xml:space="preserve">
+    <value>Class Web</value>
+    <comment>DisplayName for DomainRole &apos;ClassWeb&apos; on DomainRelationship &apos;ClassWebHasEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasEstiloClase/ClassWeb.PropertyDisplayName" xml:space="preserve">
+    <value>Estilo Clase</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClassWeb&apos; on DomainRelationship &apos;ClassWebHasEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasEstiloClase/EstiloClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasEstiloClase.EstiloClase</value>
+    <comment>Description for DomainRole &apos;EstiloClase&apos; on DomainRelationship &apos;ClassWebHasEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasEstiloClase/EstiloClase.DisplayName" xml:space="preserve">
+    <value>Estilo Clase</value>
+    <comment>DisplayName for DomainRole &apos;EstiloClase&apos; on DomainRelationship &apos;ClassWebHasEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClassWebHasEstiloClase/EstiloClase.PropertyDisplayName" xml:space="preserve">
+    <value>Class Web</value>
+    <comment>PropertyDisplayName for DomainRole &apos;EstiloClase&apos; on DomainRelationship &apos;ClassWebHasEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecidaReferencesEstiloClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecidaReferencesEstiloClase</value>
+    <comment>Description for DomainClass &apos;ClaseEnriquecidaReferencesEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecidaReferencesEstiloClase.DisplayName" xml:space="preserve">
+    <value>Clase Enriquecida References Estilo Clase</value>
+    <comment>DisplayName for DomainClass &apos;ClaseEnriquecidaReferencesEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecidaReferencesEstiloClase/ClaseEnriquecida.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecidaReferencesEstiloClase.ClaseEnriquecida</value>
+    <comment>Description for DomainRole &apos;ClaseEnriquecida&apos; on DomainRelationship &apos;ClaseEnriquecidaReferencesEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecidaReferencesEstiloClase/ClaseEnriquecida.DisplayName" xml:space="preserve">
+    <value>Clase Enriquecida</value>
+    <comment>DisplayName for DomainRole &apos;ClaseEnriquecida&apos; on DomainRelationship &apos;ClaseEnriquecidaReferencesEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecidaReferencesEstiloClase/ClaseEnriquecida.PropertyDisplayName" xml:space="preserve">
+    <value>Estilo Clase</value>
+    <comment>PropertyDisplayName for DomainRole &apos;ClaseEnriquecida&apos; on DomainRelationship &apos;ClaseEnriquecidaReferencesEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecidaReferencesEstiloClase/EstiloClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecidaReferencesEstiloClase.EstiloClase</value>
+    <comment>Description for DomainRole &apos;EstiloClase&apos; on DomainRelationship &apos;ClaseEnriquecidaReferencesEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecidaReferencesEstiloClase/EstiloClase.DisplayName" xml:space="preserve">
+    <value>Estilo Clase</value>
+    <comment>DisplayName for DomainRole &apos;EstiloClase&apos; on DomainRelationship &apos;ClaseEnriquecidaReferencesEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.ClaseEnriquecidaReferencesEstiloClase/EstiloClase.PropertyDisplayName" xml:space="preserve">
+    <value>Clase Enriquecida</value>
+    <comment>PropertyDisplayName for DomainRole &apos;EstiloClase&apos; on DomainRelationship &apos;ClaseEnriquecidaReferencesEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoAlineacion/Izquierda.DisplayName" xml:space="preserve">
+    <value>Izquierda</value>
+    <comment>Display name for EnumerationLiteral &apos;Izquierda&apos; on DomainEnumeration &apos;TipoAlineacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoAlineacion/Izquierda.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoAlineacion.Izquierda</value>
+    <comment>Description for EnumerationLiteral &apos;Izquierda&apos; on DomainEnumeration &apos;TipoAlineacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoAlineacion/Derecha.DisplayName" xml:space="preserve">
+    <value>Derecha</value>
+    <comment>Display name for EnumerationLiteral &apos;Derecha&apos; on DomainEnumeration &apos;TipoAlineacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoAlineacion/Derecha.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoAlineacion.Derecha</value>
+    <comment>Description for EnumerationLiteral &apos;Derecha&apos; on DomainEnumeration &apos;TipoAlineacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoAlineacion/Centrado.DisplayName" xml:space="preserve">
+    <value>Centrado</value>
+    <comment>Display name for EnumerationLiteral &apos;Centrado&apos; on DomainEnumeration &apos;TipoAlineacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoAlineacion/Centrado.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoAlineacion.Centrado</value>
+    <comment>Description for EnumerationLiteral &apos;Centrado&apos; on DomainEnumeration &apos;TipoAlineacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoAlineacion/Justificado.DisplayName" xml:space="preserve">
+    <value>Justificado</value>
+    <comment>Display name for EnumerationLiteral &apos;Justificado&apos; on DomainEnumeration &apos;TipoAlineacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoAlineacion/Justificado.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoAlineacion.Justificado</value>
+    <comment>Description for EnumerationLiteral &apos;Justificado&apos; on DomainEnumeration &apos;TipoAlineacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoCardinalidad/CeroUno.DisplayName" xml:space="preserve">
+    <value>CeroUno</value>
+    <comment>Display name for EnumerationLiteral &apos;CeroUno&apos; on DomainEnumeration &apos;TipoCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoCardinalidad/CeroUno.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoCardinalidad.CeroUno</value>
+    <comment>Description for EnumerationLiteral &apos;CeroUno&apos; on DomainEnumeration &apos;TipoCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoCardinalidad/CeroMuchos.DisplayName" xml:space="preserve">
+    <value>CeroMuchos</value>
+    <comment>Display name for EnumerationLiteral &apos;CeroMuchos&apos; on DomainEnumeration &apos;TipoCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoCardinalidad/CeroMuchos.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoCardinalidad.CeroMuchos</value>
+    <comment>Description for EnumerationLiteral &apos;CeroMuchos&apos; on DomainEnumeration &apos;TipoCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoCardinalidad/UnoUno.DisplayName" xml:space="preserve">
+    <value>UnoUno</value>
+    <comment>Display name for EnumerationLiteral &apos;UnoUno&apos; on DomainEnumeration &apos;TipoCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoCardinalidad/UnoUno.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoCardinalidad.UnoUno</value>
+    <comment>Description for EnumerationLiteral &apos;UnoUno&apos; on DomainEnumeration &apos;TipoCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoCardinalidad/UnoMuchos.DisplayName" xml:space="preserve">
+    <value>UnoMuchos</value>
+    <comment>Display name for EnumerationLiteral &apos;UnoMuchos&apos; on DomainEnumeration &apos;TipoCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoCardinalidad/UnoMuchos.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoCardinalidad.UnoMuchos</value>
+    <comment>Description for EnumerationLiteral &apos;UnoMuchos&apos; on DomainEnumeration &apos;TipoCardinalidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoCobertura/Parcial.DisplayName" xml:space="preserve">
+    <value>Parcial</value>
+    <comment>Display name for EnumerationLiteral &apos;Parcial&apos; on DomainEnumeration &apos;TipoCobertura&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoCobertura/Parcial.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoCobertura.Parcial</value>
+    <comment>Description for EnumerationLiteral &apos;Parcial&apos; on DomainEnumeration &apos;TipoCobertura&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoCobertura/Total.DisplayName" xml:space="preserve">
+    <value>Total</value>
+    <comment>Display name for EnumerationLiteral &apos;Total&apos; on DomainEnumeration &apos;TipoCobertura&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoCobertura/Total.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoCobertura.Total</value>
+    <comment>Description for EnumerationLiteral &apos;Total&apos; on DomainEnumeration &apos;TipoCobertura&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Blanco.DisplayName" xml:space="preserve">
+    <value>Blanco</value>
+    <comment>Display name for EnumerationLiteral &apos;Blanco&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Blanco.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoColor.Blanco</value>
+    <comment>Description for EnumerationLiteral &apos;Blanco&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Negro.DisplayName" xml:space="preserve">
+    <value>Negro</value>
+    <comment>Display name for EnumerationLiteral &apos;Negro&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Negro.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoColor.Negro</value>
+    <comment>Description for EnumerationLiteral &apos;Negro&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Rojo.DisplayName" xml:space="preserve">
+    <value>Rojo</value>
+    <comment>Display name for EnumerationLiteral &apos;Rojo&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Rojo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoColor.Rojo</value>
+    <comment>Description for EnumerationLiteral &apos;Rojo&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Verde.DisplayName" xml:space="preserve">
+    <value>Verde</value>
+    <comment>Display name for EnumerationLiteral &apos;Verde&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Verde.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoColor.Verde</value>
+    <comment>Description for EnumerationLiteral &apos;Verde&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Azul.DisplayName" xml:space="preserve">
+    <value>Azul</value>
+    <comment>Display name for EnumerationLiteral &apos;Azul&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Azul.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoColor.Azul</value>
+    <comment>Description for EnumerationLiteral &apos;Azul&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Gris.DisplayName" xml:space="preserve">
+    <value>Gris</value>
+    <comment>Display name for EnumerationLiteral &apos;Gris&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Gris.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoColor.Gris</value>
+    <comment>Description for EnumerationLiteral &apos;Gris&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Naranja.DisplayName" xml:space="preserve">
+    <value>Naranja</value>
+    <comment>Display name for EnumerationLiteral &apos;Naranja&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Naranja.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoColor.Naranja</value>
+    <comment>Description for EnumerationLiteral &apos;Naranja&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Rosa.DisplayName" xml:space="preserve">
+    <value>Rosa</value>
+    <comment>Display name for EnumerationLiteral &apos;Rosa&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoColor/Rosa.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoColor.Rosa</value>
+    <comment>Description for EnumerationLiteral &apos;Rosa&apos; on DomainEnumeration &apos;TipoColor&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoDireccion/Entrada.DisplayName" xml:space="preserve">
+    <value>Entrada</value>
+    <comment>Display name for EnumerationLiteral &apos;Entrada&apos; on DomainEnumeration &apos;TipoDireccion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoDireccion/Entrada.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoDireccion.Entrada</value>
+    <comment>Description for EnumerationLiteral &apos;Entrada&apos; on DomainEnumeration &apos;TipoDireccion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoDireccion/Salida.DisplayName" xml:space="preserve">
+    <value>Salida</value>
+    <comment>Display name for EnumerationLiteral &apos;Salida&apos; on DomainEnumeration &apos;TipoDireccion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoDireccion/Salida.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoDireccion.Salida</value>
+    <comment>Description for EnumerationLiteral &apos;Salida&apos; on DomainEnumeration &apos;TipoDireccion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoDireccion/EntradaSalida.DisplayName" xml:space="preserve">
+    <value>EntradaSalida</value>
+    <comment>Display name for EnumerationLiteral &apos;EntradaSalida&apos; on DomainEnumeration &apos;TipoDireccion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoDireccion/EntradaSalida.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoDireccion.EntradaSalida</value>
+    <comment>Description for EnumerationLiteral &apos;EntradaSalida&apos; on DomainEnumeration &apos;TipoDireccion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoAtributoBooleano/TextoNormal.DisplayName" xml:space="preserve">
+    <value>TextoNormal</value>
+    <comment>Display name for EnumerationLiteral &apos;TextoNormal&apos; on DomainEnumeration &apos;TipoFormatoAtributoBooleano&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoAtributoBooleano/TextoNormal.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoAtributoBooleano.TextoNormal</value>
+    <comment>Description for EnumerationLiteral &apos;TextoNormal&apos; on DomainEnumeration &apos;TipoFormatoAtributoBooleano&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoAtributoBooleano/Checkbox.DisplayName" xml:space="preserve">
+    <value>Checkbox</value>
+    <comment>Display name for EnumerationLiteral &apos;Checkbox&apos; on DomainEnumeration &apos;TipoFormatoAtributoBooleano&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoAtributoBooleano/Checkbox.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoAtributoBooleano.Checkbox</value>
+    <comment>Description for EnumerationLiteral &apos;Checkbox&apos; on DomainEnumeration &apos;TipoFormatoAtributoBooleano&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoAtributoBooleano/RadioButton.DisplayName" xml:space="preserve">
+    <value>RadioButton</value>
+    <comment>Display name for EnumerationLiteral &apos;RadioButton&apos; on DomainEnumeration &apos;TipoFormatoAtributoBooleano&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoAtributoBooleano/RadioButton.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoAtributoBooleano.RadioButton</value>
+    <comment>Description for EnumerationLiteral &apos;RadioButton&apos; on DomainEnumeration &apos;TipoFormatoAtributoBooleano&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoLetra/Negrita.DisplayName" xml:space="preserve">
+    <value>Negrita</value>
+    <comment>Display name for EnumerationLiteral &apos;Negrita&apos; on DomainEnumeration &apos;TipoFormatoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoLetra/Negrita.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoLetra.Negrita</value>
+    <comment>Description for EnumerationLiteral &apos;Negrita&apos; on DomainEnumeration &apos;TipoFormatoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoLetra/Cursiva.DisplayName" xml:space="preserve">
+    <value>Cursiva</value>
+    <comment>Display name for EnumerationLiteral &apos;Cursiva&apos; on DomainEnumeration &apos;TipoFormatoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoLetra/Cursiva.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoLetra.Cursiva</value>
+    <comment>Description for EnumerationLiteral &apos;Cursiva&apos; on DomainEnumeration &apos;TipoFormatoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoLetra/Subrayada.DisplayName" xml:space="preserve">
+    <value>Subrayada</value>
+    <comment>Display name for EnumerationLiteral &apos;Subrayada&apos; on DomainEnumeration &apos;TipoFormatoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoLetra/Subrayada.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoFormatoLetra.Subrayada</value>
+    <comment>Description for EnumerationLiteral &apos;Subrayada&apos; on DomainEnumeration &apos;TipoFormatoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoLetra/Arial.DisplayName" xml:space="preserve">
+    <value>Arial</value>
+    <comment>Display name for EnumerationLiteral &apos;Arial&apos; on DomainEnumeration &apos;TipoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoLetra/Arial.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoLetra.Arial</value>
+    <comment>Description for EnumerationLiteral &apos;Arial&apos; on DomainEnumeration &apos;TipoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoLetra/TimesNewRoman.DisplayName" xml:space="preserve">
+    <value>TimesNewRoman</value>
+    <comment>Display name for EnumerationLiteral &apos;TimesNewRoman&apos; on DomainEnumeration &apos;TipoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoLetra/TimesNewRoman.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoLetra.TimesNewRoman</value>
+    <comment>Description for EnumerationLiteral &apos;TimesNewRoman&apos; on DomainEnumeration &apos;TipoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoLetra/Calibri.DisplayName" xml:space="preserve">
+    <value>Calibri</value>
+    <comment>Display name for EnumerationLiteral &apos;Calibri&apos; on DomainEnumeration &apos;TipoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoLetra/Calibri.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoLetra.Calibri</value>
+    <comment>Description for EnumerationLiteral &apos;Calibri&apos; on DomainEnumeration &apos;TipoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoLetra/Verdana.DisplayName" xml:space="preserve">
+    <value>Verdana</value>
+    <comment>Display name for EnumerationLiteral &apos;Verdana&apos; on DomainEnumeration &apos;TipoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoLetra/Verdana.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoLetra.Verdana</value>
+    <comment>Description for EnumerationLiteral &apos;Verdana&apos; on DomainEnumeration &apos;TipoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoLetra/Georgia.DisplayName" xml:space="preserve">
+    <value>Georgia</value>
+    <comment>Display name for EnumerationLiteral &apos;Georgia&apos; on DomainEnumeration &apos;TipoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoLetra/Georgia.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoLetra.Georgia</value>
+    <comment>Description for EnumerationLiteral &apos;Georgia&apos; on DomainEnumeration &apos;TipoLetra&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoSolapamiento/Disjunta.DisplayName" xml:space="preserve">
+    <value>Disjunta</value>
+    <comment>Display name for EnumerationLiteral &apos;Disjunta&apos; on DomainEnumeration &apos;TipoSolapamiento&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoSolapamiento/Disjunta.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoSolapamiento.Disjunta</value>
+    <comment>Description for EnumerationLiteral &apos;Disjunta&apos; on DomainEnumeration &apos;TipoSolapamiento&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoSolapamiento/Solapada.DisplayName" xml:space="preserve">
+    <value>Solapada</value>
+    <comment>Display name for EnumerationLiteral &apos;Solapada&apos; on DomainEnumeration &apos;TipoSolapamiento&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoSolapamiento/Solapada.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoSolapamiento.Solapada</value>
+    <comment>Description for EnumerationLiteral &apos;Solapada&apos; on DomainEnumeration &apos;TipoSolapamiento&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoVisibilidad/Default.DisplayName" xml:space="preserve">
+    <value>Default</value>
+    <comment>Display name for EnumerationLiteral &apos;Default&apos; on DomainEnumeration &apos;TipoVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoVisibilidad/Default.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoVisibilidad.Default</value>
+    <comment>Description for EnumerationLiteral &apos;Default&apos; on DomainEnumeration &apos;TipoVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoVisibilidad/Public.DisplayName" xml:space="preserve">
+    <value>Public</value>
+    <comment>Display name for EnumerationLiteral &apos;Public&apos; on DomainEnumeration &apos;TipoVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoVisibilidad/Public.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoVisibilidad.Public</value>
+    <comment>Description for EnumerationLiteral &apos;Public&apos; on DomainEnumeration &apos;TipoVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoVisibilidad/Protected.DisplayName" xml:space="preserve">
+    <value>Protected</value>
+    <comment>Display name for EnumerationLiteral &apos;Protected&apos; on DomainEnumeration &apos;TipoVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoVisibilidad/Protected.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoVisibilidad.Protected</value>
+    <comment>Description for EnumerationLiteral &apos;Protected&apos; on DomainEnumeration &apos;TipoVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoVisibilidad/Private.DisplayName" xml:space="preserve">
+    <value>Private</value>
+    <comment>Display name for EnumerationLiteral &apos;Private&apos; on DomainEnumeration &apos;TipoVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.TipoVisibilidad/Private.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.TipoVisibilidad.Private</value>
+    <comment>Description for EnumerationLiteral &apos;Private&apos; on DomainEnumeration &apos;TipoVisibilidad&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaClasificador.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaClasificador</value>
+    <comment>Description for DomainClass &apos;MetaforaClasificador&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaClasificador.DisplayName" xml:space="preserve">
+    <value>Metafora Clasificador</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaClasificador&apos;</comment>
+  </data>
+  <data name="MetaforaClasificadornombreMostradoDecDefaultText" xml:space="preserve">
+    <value>nombreMostradoDec</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="MetaforaClasificadorcontenidoMostradoDecDefaultText" xml:space="preserve">
+    <value>contenidoMostradoDec</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaEnumeration.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaEnumeration</value>
+    <comment>Description for DomainClass &apos;MetaforaEnumeration&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaEnumeration.DisplayName" xml:space="preserve">
+    <value>Metafora Enumeration</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaEnumeration&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaClaseNormal.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaClaseNormal</value>
+    <comment>Description for DomainClass &apos;MetaforaClaseNormal&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaClaseNormal.DisplayName" xml:space="preserve">
+    <value>Metafora Clase Normal</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaClaseNormal&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaClaseEnriquecida.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaClaseEnriquecida</value>
+    <comment>Description for DomainClass &apos;MetaforaClaseEnriquecida&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaClaseEnriquecida.DisplayName" xml:space="preserve">
+    <value>Metafora Clase Enriquecida</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaClaseEnriquecida&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaElementoDeClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaElementoDeClase</value>
+    <comment>Description for DomainClass &apos;MetaforaElementoDeClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaElementoDeClase.DisplayName" xml:space="preserve">
+    <value>Metafora Elemento De Clase</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaElementoDeClase&apos;</comment>
+  </data>
+  <data name="MetaforaElementoDeClasenombreMostradoDecDefaultText" xml:space="preserve">
+    <value>nombreMostradoDec</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaAtributoClave.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaAtributoClave</value>
+    <comment>Description for DomainClass &apos;MetaforaAtributoClave&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaAtributoClave.DisplayName" xml:space="preserve">
+    <value>Metafora Atributo Clave</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaAtributoClave&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaAtributoSecundario.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaAtributoSecundario</value>
+    <comment>Description for DomainClass &apos;MetaforaAtributoSecundario&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaAtributoSecundario.DisplayName" xml:space="preserve">
+    <value>Metafora Atributo Secundario</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaAtributoSecundario&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaOperacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaOperacion</value>
+    <comment>Description for DomainClass &apos;MetaforaOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaOperacion.DisplayName" xml:space="preserve">
+    <value>Metafora Operacion</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaParametro.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaParametro</value>
+    <comment>Description for DomainClass &apos;MetaforaParametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaParametro.DisplayName" xml:space="preserve">
+    <value>Metafora Parametro</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaParametro&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaLiteral.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaLiteral</value>
+    <comment>Description for DomainClass &apos;MetaforaLiteral&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaLiteral.DisplayName" xml:space="preserve">
+    <value>Metafora Literal</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaLiteral&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaEstilo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaEstilo</value>
+    <comment>Description for DomainClass &apos;MetaforaEstilo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaEstilo.DisplayName" xml:space="preserve">
+    <value>Metafora Estilo</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaEstilo&apos;</comment>
+  </data>
+  <data name="MetaforaEstilonombreMostradoDecDefaultText" xml:space="preserve">
+    <value>nombreMostradoDec</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="MetaforaEstilocontenidoMostradoDefaultText" xml:space="preserve">
+    <value>contenidoMostrado</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaEstiloAtributo.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaEstiloAtributo</value>
+    <comment>Description for DomainClass &apos;MetaforaEstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaEstiloAtributo.DisplayName" xml:space="preserve">
+    <value>Metafora Estilo Atributo</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaEstiloAtributo&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaEstiloClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaEstiloClase</value>
+    <comment>Description for DomainClass &apos;MetaforaEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaEstiloClase.DisplayName" xml:space="preserve">
+    <value>Metafora Estilo Clase</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaEstiloClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaEstiloOperacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaEstiloOperacion</value>
+    <comment>Description for DomainClass &apos;MetaforaEstiloOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaEstiloOperacion.DisplayName" xml:space="preserve">
+    <value>Metafora Estilo Operacion</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaEstiloOperacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaDeRelacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaDeRelacion</value>
+    <comment>Description for DomainClass &apos;MetaforaDeRelacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaDeRelacion.DisplayName" xml:space="preserve">
+    <value>Metafora De Relacion</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaDeRelacion&apos;</comment>
+  </data>
+  <data name="MetaforaDeRelacionnombreRelacionDecDefaultText" xml:space="preserve">
+    <value>nombreRelacionDec</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="MetaforaDeRelacioncardinalidadDestinoDecDefaultText" xml:space="preserve">
+    <value>cardinalidadDestinoDec</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="MetaforaDeRelacioncardinalidadOrigenDecDefaultText" xml:space="preserve">
+    <value>cardinalidadOrigenDec</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="MetaforaDeRelacionnombreDestinoDecDefaultText" xml:space="preserve">
+    <value>nombreDestinoDec</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="MetaforaDeRelacionnombreOrigenDecDefaultText" xml:space="preserve">
+    <value>nombreOrigenDec</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaAsociacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaAsociacion</value>
+    <comment>Description for DomainClass &apos;MetaforaAsociacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaAsociacion.DisplayName" xml:space="preserve">
+    <value>Metafora Asociacion</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaAsociacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaComposicion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaComposicion</value>
+    <comment>Description for DomainClass &apos;MetaforaComposicion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaComposicion.DisplayName" xml:space="preserve">
+    <value>Metafora Composicion</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaComposicion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaAgregacion.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaAgregacion</value>
+    <comment>Description for DomainClass &apos;MetaforaAgregacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaAgregacion.DisplayName" xml:space="preserve">
+    <value>Metafora Agregacion</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaAgregacion&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaHerencia.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaHerencia</value>
+    <comment>Description for DomainClass &apos;MetaforaHerencia&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaHerencia.DisplayName" xml:space="preserve">
+    <value>Metafora Herencia</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaHerencia&apos;</comment>
+  </data>
+  <data name="MetaforaHerenciageneralizacionDecDefaultText" xml:space="preserve">
+    <value>generalizacionDec</value>
+    <comment>Text decorator default text</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaConexionDirectaAClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaConexionDirectaAClase</value>
+    <comment>Description for DomainClass &apos;MetaforaConexionDirectaAClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaConexionDirectaAClase.DisplayName" xml:space="preserve">
+    <value>Metafora Conexion Directa AClase</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaConexionDirectaAClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaConexionIndirectaAClase.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.MetaforaConexionIndirectaAClase</value>
+    <comment>Description for DomainClass &apos;MetaforaConexionIndirectaAClase&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.MetaforaConexionIndirectaAClase.DisplayName" xml:space="preserve">
+    <value>Metafora Conexion Indirecta AClase</value>
+    <comment>DisplayName for DomainClass &apos;MetaforaConexionIndirectaAClase&apos;</comment>
+  </data>
+  <data name="FormatList" xml:space="preserve">
+    <value>NCAEFSMGAClassWeb (*.NCAEFSMGAClassWeb)|*.NCAEFSMGAClassWeb</value>
+    <comment>A list of file format specifiers for the Save dialog box</comment>
+  </data>
+  <data name="ModelExplorerTitle" xml:space="preserve">
+    <value>NCAEFSMGAClassWeb Explorer</value>
+    <comment>Model Explorer Toolwindow title</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.NCAEFSMGAClassWebDiagram.Description" xml:space="preserve">
+    <value>Description for UPM_IPS.NCAEFSMGAClassWeb.NCAEFSMGAClassWebDiagram</value>
+    <comment>Description for DomainClass &apos;NCAEFSMGAClassWebDiagram&apos;</comment>
+  </data>
+  <data name="UPM_IPS.NCAEFSMGAClassWeb.NCAEFSMGAClassWebDiagram.DisplayName" xml:space="preserve">
+    <value>Minimal Language Diagram</value>
+    <comment>DisplayName for DomainClass &apos;NCAEFSMGAClassWebDiagram&apos;</comment>
+  </data>
+  <data name="ClasesToolboxTab" xml:space="preserve">
+    <value>Clases</value>
+    <comment>Toolbox item tab name</comment>
+  </data>
+  <data name="ClaseNormalToolToolboxItem" xml:space="preserve">
+    <value>Clase</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="ClaseNormalToolToolboxTooltip" xml:space="preserve">
+    <value>Clase Normal Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="ClaseEnumToolToolboxItem" xml:space="preserve">
+    <value>Enumeration</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="ClaseEnumToolToolboxTooltip" xml:space="preserve">
+    <value>Clase Enum Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="ClaseEnriquecidaToolToolboxItem" xml:space="preserve">
+    <value>Clase Enriquecida</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="ClaseEnriquecidaToolToolboxTooltip" xml:space="preserve">
+    <value>Clase Enriquecida Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="ElementosDeClasesDeEnriquecimientoToolboxTab" xml:space="preserve">
+    <value>ElementosDeClasesDeEnriquecimiento</value>
+    <comment>Toolbox item tab name</comment>
+  </data>
+  <data name="EstiloClaseToolToolboxItem" xml:space="preserve">
+    <value>Estilo de clase</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="EstiloClaseToolToolboxTooltip" xml:space="preserve">
+    <value>Estilo Clase Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="EstiloAtributoToolToolboxItem" xml:space="preserve">
+    <value>Estilo de atributo</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="EstiloAtributoToolToolboxTooltip" xml:space="preserve">
+    <value>Estilo Atributo Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="EstiloOperacionToolToolboxItem" xml:space="preserve">
+    <value>Estilo de operacion</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="EstiloOperacionToolToolboxTooltip" xml:space="preserve">
+    <value>Estilo Operacion Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="ConectoresToolboxTab" xml:space="preserve">
+    <value>Conectores</value>
+    <comment>Toolbox item tab name</comment>
+  </data>
+  <data name="HerenciaToolToolboxItem" xml:space="preserve">
+    <value>Herencia</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="HerenciaToolToolboxTooltip" xml:space="preserve">
+    <value>Herencia Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="AsociacionToolToolboxItem" xml:space="preserve">
+    <value>Asociacion</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="AsociacionToolToolboxTooltip" xml:space="preserve">
+    <value>Asociacion Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="ComposicionToolToolboxItem" xml:space="preserve">
+    <value>Composicion</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="ComposicionToolToolboxTooltip" xml:space="preserve">
+    <value>Composicion Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="AgregacionToolToolboxItem" xml:space="preserve">
+    <value>Agregacion</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="AgregacionToolToolboxTooltip" xml:space="preserve">
+    <value>Agregacion Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="ConectoresEspecialesToolboxTab" xml:space="preserve">
+    <value>ConectoresEspeciales</value>
+    <comment>Toolbox item tab name</comment>
+  </data>
+  <data name="EstilizacionToolToolboxItem" xml:space="preserve">
+    <value>Estilizacion</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="EstilizacionToolToolboxTooltip" xml:space="preserve">
+    <value>Estilizacion Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="HerenciaEnriquecidaToolToolboxItem" xml:space="preserve">
+    <value>Herencia de clases enriquecidas</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="HerenciaEnriquecidaToolToolboxTooltip" xml:space="preserve">
+    <value>Herencia Enriquecida Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="ElementosDeClasesToolboxTab" xml:space="preserve">
+    <value>ElementosDeClases</value>
+    <comment>Toolbox item tab name</comment>
+  </data>
+  <data name="AtributoClaveToolToolboxItem" xml:space="preserve">
+    <value>AtributoClave</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="AtributoClaveToolToolboxTooltip" xml:space="preserve">
+    <value>Atributo Clave Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="AtributoSecundarioToolToolboxItem" xml:space="preserve">
+    <value>AtributoSecundario</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="AtributoSecundarioToolToolboxTooltip" xml:space="preserve">
+    <value>Atributo Secundario Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="OperacionToolToolboxItem" xml:space="preserve">
+    <value>Operacion</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="OperacionToolToolboxTooltip" xml:space="preserve">
+    <value>Operacion Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="ParametroToolToolboxItem" xml:space="preserve">
+    <value>Parametro</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="ParametroToolToolboxTooltip" xml:space="preserve">
+    <value>Parametro Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="LiteralToolToolboxItem" xml:space="preserve">
+    <value>Literal De Enum</value>
+    <comment>Toolbox item name</comment>
+  </data>
+  <data name="LiteralToolToolboxTooltip" xml:space="preserve">
+    <value>Literal Tool</value>
+    <comment>Toolbox tooltip text</comment>
+  </data>
+  <data name="UnresolvedToolboxItem" xml:space="preserve">
+    <value>ToolboxItem {0} was not found</value>
+    <comment>Invalid toolId</comment>
+  </data>
+  <data name="UnsupportedToolboxFormat" xml:space="preserve">
+    <value>Unsupported toolbox format: {0}</value>
+    <comment>Unsupported format Id</comment>
+  </data>
+  <data name="UnrecognizedElementType" xml:space="preserve">
+    <value>ElementType {0} is not recognized as a type of domain class which belongs to this domain model.</value>
+    <comment>Incorrect ElementType passed in to Model.CreateElement method</comment>
+  </data>
+  <data name="UnrecognizedElementLinkType" xml:space="preserve">
+    <value>ElementLinkType {0} is not recognized as a type of domain relationship which belongs to this domain model.</value>
+    <comment>Incorrect ElementLinkType passed in to Model.CreateElementLink method</comment>
+  </data>
+  <data name="AmbiguousSchema" xml:space="preserve">
+    <value>More than one schema found for target namespace &apos;{0}&apos;, use the first one at &apos;{1}&apos;.</value>
+    <comment>Serialization Warning: AmbiguousSchema</comment>
+  </data>
+  <data name="ExpectingFullFormRelationship" xml:space="preserve">
+    <value>Element &apos;{0}&apos; is treated as the target role-player of a relationship &apos;{1}&apos; instance, which should be serialized in full-form.</value>
+    <comment>Serialization Warning: ExpectingFullFormRelationship</comment>
+  </data>
+  <data name="ExpectingShortFormRelationship" xml:space="preserve">
+    <value>Instances of relationship &apos;{0}&apos; should be serialized in short-form.</value>
+    <comment>Serialization Warning: ExpectingShortFormRelationship</comment>
+  </data>
+  <data name="IgnoredPropertyValue" xml:space="preserve">
+    <value>Invalid property value &apos;{0}&apos; for property &apos;{1}&apos; with type &apos;{2}&apos;, ignored.</value>
+    <comment>Serialization Warning: IgnoredPropertyValue</comment>
+  </data>
+  <data name="MissingId" xml:space="preserve">
+    <value>Missing &apos;Id&apos; attribute, a new Guid &apos;{0}&apos; is auto-generated.</value>
+    <comment>Serialization Warning: MissingId</comment>
+  </data>
+  <data name="MonikerResolvedToDuplicateLink" xml:space="preserve">
+    <value>Resolving moniker &apos;{0}&apos; causes a duplicate link to be created, so the link and the moniker are ignored.</value>
+    <comment>Serialization Warning: MonikerResolvedToDuplicateLink</comment>
+  </data>
+  <data name="NoSchema" xml:space="preserve">
+    <value>Cannot find a schema that defines target namespace &apos;{0}&apos;, schema validation skipped.</value>
+    <comment>Serialization Warning: NoSchema</comment>
+  </data>
+  <data name="UnexpectedXmlElement" xml:space="preserve">
+    <value>Unexpected XML element &apos;{0}&apos;, ignored.</value>
+    <comment>Serialization Warning: UnexpectedXmlElement</comment>
+  </data>
+  <data name="AmbiguousMoniker" xml:space="preserve">
+    <value>Ambiguous moniker &apos;{0}&apos; encountered. It is used for both &apos;{1}&apos; and &apos;{2}&apos;.</value>
+    <comment>Serialization Error: AmbiguousMoniker</comment>
+  </data>
+  <data name="CannotMonikerizeElement" xml:space="preserve">
+    <value>Instances of DomainClass &apos;{0}&apos; cannot be serialized as a moniker.
+A DomainClass can be serialized as a moniker only if 
+1) it has a defined/inherited DomainProperty marked as IsMonikerKey=true, or 
+2) it is marked/inherited with SerializeId=true.</value>
+    <comment>Serialization Error: CannotMonikerizeElement</comment>
+  </data>
+  <data name="CannotOpenDocument" xml:space="preserve">
+    <value>Error encountered, check Error List window for details.</value>
+    <comment>Serialization Error: CannotOpenDocument</comment>
+  </data>
+  <data name="CannotSaveDocument" xml:space="preserve">
+    <value>Error encountered, check Error List window for details.</value>
+    <comment>Serialization Error: CannotSaveDocument</comment>
+  </data>
+  <data name="DanglingRelationship" xml:space="preserve">
+    <value>Relationship &apos;{0}&apos; instance is missing target role-player.</value>
+    <comment>Serialization Error: DanglingRelationship</comment>
+  </data>
+  <data name="InvalidPropertyValue" xml:space="preserve">
+    <value>Invalid property value &apos;{0}&apos; for property &apos;{1}&apos; with type &apos;{2}&apos;.</value>
+    <comment>Serialization Error: InvalidPropertyValue</comment>
+  </data>
+  <data name="MissingMoniker" xml:space="preserve">
+    <value>Missing moniker. A moniker is expected in attribute &apos;{0}&apos;.</value>
+    <comment>Serialization Error: MissingMoniker</comment>
+  </data>
+  <data name="MissingTransaction" xml:space="preserve">
+    <value>This must be called within the context of an active transaction.</value>
+    <comment>Serialization Error: MissingTransaction</comment>
+  </data>
+  <data name="UnresolvedMoniker" xml:space="preserve">
+    <value>Cannot resolve moniker &apos;{0}&apos;.</value>
+    <comment>Serialization Error: UnresolvedMoniker</comment>
+  </data>
+  <data name="VersionMismatch" xml:space="preserve">
+    <value>Unsupported version &apos;{0}&apos;, can only support &apos;{1}&apos;.</value>
+    <comment>Serialization Error: VersionMismatch</comment>
+  </data>
+  <data name="CannotCloseExistingDiagramDocument" xml:space="preserve">
+    <value>Diagram file &apos;{0}&apos; cannot be closed.</value>
+    <comment>User cancel closing diagram file. Hence, the DSL model file cannot be opened</comment>
+  </data>
+  <data name="BindingErrorOccurred" xml:space="preserve">
+    <value>Extensions for this designer may not be found as a MEF binding error has occurred. The error that occurred was:
+{0}</value>
+    <comment>MEF binding error occurred - exception message being logged in the error window so the user is aware.</comment>
+  </data>
+  <data name="InvalidSaveRootElementType" xml:space="preserve">
+    <value>&apos;{0}&apos; is not a valid root element type.</value>
+    <comment>Exception message used if an invalid root element type is passed to IDomainModelSerializer.SaveModel / SaveModelAndDiagram</comment>
+  </data>
+  <data name="InvalidSaveDiagramType" xml:space="preserve">
+    <value>&apos;{0}&apos; is not a valid diagram type.</value>
+    <comment>Exception message used if an invalid diagram type is passed to IDomainModelSerializer.SaveModelAndDiagram</comment>
+  </data>
+  <data name="MinimumMultiplicityMissingLink" xml:space="preserve">
+    <value>{0} {1} has no {2}.</value>
+    <comment>Multiplicity underflow validation.</comment>
+  </data>
+  <data name="SaveOperationCancelled" xml:space="preserve">
+    <value>Save operation cancelled.</value>
+    <comment>Message when save is cancelled on validation errors</comment>
+  </data>
+  <data name="SaveValidationFailed" xml:space="preserve">
+    <value>There were validation errors, continue save?</value>
+    <comment>Message when validation errors are found on save</comment>
+  </data>
+  <data name="UnloadableSaveValidationFailed" xml:space="preserve">
+    <value>There were validation errors. Continuing to save may cause the file to become unloadable, do you want to continue?</value>
+    <comment>Message when validation errors are found on save that will cause file to become unloadable</comment>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="MetaforaEnumerationiconClaseEnumerationDefaultImage" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\Enumeration.png;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Icon decorator default image</comment>
+  </data>
+  <data name="MetaforaClaseNormaliconClaseNormalDefaultImage" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\Clase.png;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Icon decorator default image</comment>
+  </data>
+  <data name="MetaforaClaseEnriquecidaiconoClaseEnriquecidaDefaultImage" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\ClaseEnriquecida.png;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Icon decorator default image</comment>
+  </data>
+  <data name="MetaforaAtributoClaveiconAtributoClaveDefaultImage" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\AtributoClave.png;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Icon decorator default image</comment>
+  </data>
+  <data name="MetaforaAtributoSecundarioiconAtributoClaveDefaultImage" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\AtributoSecundario.png;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Icon decorator default image</comment>
+  </data>
+  <data name="MetaforaOperacioniconOperacionDefaultImage" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\EstiloOperacion.png;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Icon decorator default image</comment>
+  </data>
+  <data name="MetaforaParametroiconParametroDefaultImage" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\Parametro.png;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Icon decorator default image</comment>
+  </data>
+  <data name="MetaforaLiteraliconoLiteralDefaultImage" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\Literal.png;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Icon decorator default image</comment>
+  </data>
+  <data name="MetaforaEstiloAtributoiconEstiloAtributoDefaultImage" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\EstiloAtributo.png;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Icon decorator default image</comment>
+  </data>
+  <data name="MetaforaEstiloClaseiconoEstiloClaseDefaultImage" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\EstiloClase.png;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Icon decorator default image</comment>
+  </data>
+  <data name="MetaforaEstiloOperacioniconEstiloOperacionDefaultImage" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\EstiloOperacion.png;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Icon decorator default image</comment>
+  </data>
+  <data name="ClaseNormalToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\ClaseBitMap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="ClaseEnumToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\EnumerationBitMap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="ClaseEnriquecidaToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\ClaseEnriquecidaBitMap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="EstiloClaseToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\EstiloClaseBitMap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="EstiloAtributoToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\EstiloAtributoBitMap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="EstiloOperacionToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\EstiloOperacionBitMap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="HerenciaToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\RelacionesMaps\Herencia.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="AsociacionToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\RelacionesMaps\Asociacion.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="ComposicionToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\RelacionesMaps\Composicion.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="AgregacionToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\RelacionesMaps\Agregacion.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="EstilizacionToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\RelacionesMaps\UsoEnriquecido.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="HerenciaEnriquecidaToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\RelacionesMaps\HerenciaEnriquecida.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="AtributoClaveToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\AtributoClaveBitMap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="AtributoSecundarioToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\AtributoSecundarioBitMap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="OperacionToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\OperacionBitMap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="ParametroToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\ParametroBitMap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+  <data name="LiteralToolToolboxBitmap" type="System.Resources.ResXFileRef, System.Windows.Forms" xml:space="preserve">
+    <value>..\Resources\ClasesMaps\LiteralBitMap.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+    <comment>Toolbox item image</comment>
+  </data>
+</root>
+
+

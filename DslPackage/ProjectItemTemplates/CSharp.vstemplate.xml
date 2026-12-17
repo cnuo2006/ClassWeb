@@ -1,0 +1,17 @@
+﻿<!--DSL Tools Language Template-->
+<VSTemplate Version="3.0.0" Type="Item" xmlns="http://schemas.microsoft.com/developer/vstemplate/2005" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+	<TemplateData>
+		<TemplateID>{1ff2b38a-434f-45f7-81d5-4d9c8b9dad2f}</TemplateID>
+		<Name Package="{7d49a686-2121-4959-b828-375a17f8a29a}" ID="103"/>
+		<Description Package="{7d49a686-2121-4959-b828-375a17f8a29a}" ID="102"/>
+		<Icon Package="{7d49a686-2121-4959-b828-375a17f8a29a}" ID="201" />
+		<ProjectType>CSharp</ProjectType>
+		<SortOrder>360</SortOrder>
+		<DefaultName>NCAEFSMGAClassWeb.NCAEFSMGAClassWeb</DefaultName>
+	</TemplateData>
+	<TemplateContent>
+		<ProjectItem TargetFileName="$fileinputname$.NCAEFSMGAClassWeb">NCAEFSMGAClassWeb.NCAEFSMGAClassWeb</ProjectItem>
+		<ProjectItem TargetFileName="$fileinputname$.NCAEFSMGAClassWeb.diagram">NCAEFSMGAClassWeb.diagram</ProjectItem>
+	</TemplateContent>
+</VSTemplate>
+

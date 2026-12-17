@@ -1,0 +1,1568 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xsd:schema id="NCAEFSMGAClassWebSchema" targetNamespace="http://schemas.microsoft.com/dsltools/NCAEFSMGAClassWeb" elementFormDefault="qualified" xmlns="http://schemas.microsoft.com/dsltools/NCAEFSMGAClassWeb" xmlns:core="http://schemas.microsoft.com/VisualStudio/2008/DslTools/Core" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <xsd:import id="CoreSchema" namespace="http://schemas.microsoft.com/VisualStudio/2008/DslTools/Core" />
+  <!-- ClassWeb -->
+  <xsd:element name="classWeb" type="ClassWeb" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="ClassWeb">
+    <xsd:annotation>
+      <xsd:documentation>The root in which all other elements are embedded. Appears as a diagram.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Relationship: ClassWebHasClasificador -->
+          <xsd:element name="clasificador" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instances of ClassWebHasClasificador</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="classWebHasClasificador" minOccurs="0" maxOccurs="unbounded">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of ClassWebHasClasificador needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+          <!-- Relationship: ClassWebHasEstiloClase -->
+          <xsd:element name="estiloClase" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instances of ClassWebHasEstiloClase</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="classWebHasEstiloClase" minOccurs="0" maxOccurs="unbounded">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of ClassWebHasEstiloClase needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- dslVersion -->
+        <xsd:attribute name="dslVersion" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Version of the model serialized in this file.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClassWeb Moniker -->
+  <xsd:element name="classWebMoniker" type="ClassWebMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="ClassWebMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClassWeb instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ElementoNombrado -->
+  <xsd:element name="elementoNombrado" abstract="true" type="ElementoNombrado" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="ElementoNombrado" abstract="true" >
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- Property: nombre -->
+        <xsd:attribute name="nombre" type="xsd:string" />
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ElementoNombrado Moniker -->
+  <xsd:element name="elementoNombradoMoniker" abstract="true" type="ElementoNombradoMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="ElementoNombradoMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ElementoNombrado instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- Clasificador -->
+  <xsd:element name="clasificador" abstract="true" type="Clasificador" substitutionGroup="elementoNombrado" />
+  <xsd:complexType name="Clasificador" abstract="true" >
+    <xsd:complexContent>
+      <xsd:extension base="ElementoNombrado">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Relationship: ClasificadorHasOperacion -->
+          <xsd:element name="operacion" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instances of ClasificadorHasOperacion</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="clasificadorHasOperacion" minOccurs="0" maxOccurs="unbounded">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of ClasificadorHasOperacion needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+          <!-- Relationship: ClasificadorHasAtributoSecundario -->
+          <xsd:element name="atributoSecundario" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instances of ClasificadorHasAtributoSecundario</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="clasificadorHasAtributoSecundario" minOccurs="0" maxOccurs="unbounded">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of ClasificadorHasAtributoSecundario needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- Clasificador Moniker -->
+  <xsd:element name="clasificadorMoniker" abstract="true" type="ClasificadorMoniker" substitutionGroup="elementoNombradoMoniker" />
+  <xsd:complexType name="ClasificadorMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for Clasificador instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ElementoNombradoMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ElementoTipado -->
+  <xsd:element name="elementoTipado" abstract="true" type="ElementoTipado" substitutionGroup="elementoNombrado" />
+  <xsd:complexType name="ElementoTipado" abstract="true" >
+    <xsd:complexContent>
+      <xsd:extension base="ElementoNombrado">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- Property: tipo -->
+        <xsd:attribute name="tipo" type="xsd:string" />
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ElementoTipado Moniker -->
+  <xsd:element name="elementoTipadoMoniker" abstract="true" type="ElementoTipadoMoniker" substitutionGroup="elementoNombradoMoniker" />
+  <xsd:complexType name="ElementoTipadoMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ElementoTipado instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ElementoNombradoMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseEnumeration -->
+  <xsd:element name="claseEnumeration" type="ClaseEnumeration" substitutionGroup="clasificador" />
+  <xsd:complexType name="ClaseEnumeration">
+    <xsd:complexContent>
+      <xsd:extension base="Clasificador">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Relationship: ClaseEnumerationHasLiteral -->
+          <xsd:element name="literal" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instances of ClaseEnumerationHasLiteral</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="claseEnumerationHasLiteral" minOccurs="0" maxOccurs="unbounded">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of ClaseEnumerationHasLiteral needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseEnumeration Moniker -->
+  <xsd:element name="claseEnumerationMoniker" type="ClaseEnumerationMoniker" substitutionGroup="clasificadorMoniker" />
+  <xsd:complexType name="ClaseEnumerationMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClaseEnumeration instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ClasificadorMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- Clase -->
+  <xsd:element name="clase" abstract="true" type="Clase" substitutionGroup="clasificador" />
+  <xsd:complexType name="Clase" abstract="true" >
+    <xsd:complexContent>
+      <xsd:extension base="Clasificador">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Relationship: ClaseHasAtributoClave -->
+          <xsd:element name="atributoClave" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instance of ClaseHasAtributoClave</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="claseHasAtributoClave" minOccurs="1" maxOccurs="1">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of ClaseHasAtributoClave needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+          <!-- Relationship: ClaseAsociaClase -->
+          <xsd:element name="claseAsociadora" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instances of ClaseAsociaClase</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="claseAsociaClase" minOccurs="0" maxOccurs="unbounded">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of ClaseAsociaClase needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+          <!-- Relationship: ClaseComponeClase -->
+          <xsd:element name="claseContenedora" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instances of ClaseComponeClase</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="claseComponeClase" minOccurs="0" maxOccurs="unbounded">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of ClaseComponeClase needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+          <!-- Relationship: ClaseAgregaClase -->
+          <xsd:element name="claseAgregadora" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instances of ClaseAgregaClase</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="claseAgregaClase" minOccurs="0" maxOccurs="unbounded">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of ClaseAgregaClase needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- Property: esAbstracta -->
+        <xsd:attribute name="esAbstracta" type="xsd:boolean" />
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- Clase Moniker -->
+  <xsd:element name="claseMoniker" abstract="true" type="ClaseMoniker" substitutionGroup="clasificadorMoniker" />
+  <xsd:complexType name="ClaseMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for Clase instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ClasificadorMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseNormal -->
+  <xsd:element name="claseNormal" type="ClaseNormal" substitutionGroup="clase" />
+  <xsd:complexType name="ClaseNormal">
+    <xsd:complexContent>
+      <xsd:extension base="Clase">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Relationship: CNHeredaCN -->
+          <xsd:element name="clasePadre" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instance of CNHeredaCN</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="cNHeredaCN" minOccurs="0" maxOccurs="1">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of CNHeredaCN needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseNormal Moniker -->
+  <xsd:element name="claseNormalMoniker" type="ClaseNormalMoniker" substitutionGroup="claseMoniker" />
+  <xsd:complexType name="ClaseNormalMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClaseNormal instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ClaseMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseEnriquecida -->
+  <xsd:element name="claseEnriquecida" type="ClaseEnriquecida" substitutionGroup="clase" />
+  <xsd:complexType name="ClaseEnriquecida">
+    <xsd:complexContent>
+      <xsd:extension base="Clase">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Relationship: CEHeredaCE -->
+          <xsd:element name="claseEnriquecidaPadre" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instance of CEHeredaCE</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="cEHeredaCE" minOccurs="0" maxOccurs="1">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of CEHeredaCE needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+          <!-- Relationship: ClaseEnriquecidaReferencesEstiloClase -->
+          <xsd:element name="estiloClase" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instance of ClaseEnriquecidaReferencesEstiloClase</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="claseEnriquecidaReferencesEstiloClase" minOccurs="1" maxOccurs="1">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of ClaseEnriquecidaReferencesEstiloClase needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseEnriquecida Moniker -->
+  <xsd:element name="claseEnriquecidaMoniker" type="ClaseEnriquecidaMoniker" substitutionGroup="claseMoniker" />
+  <xsd:complexType name="ClaseEnriquecidaMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClaseEnriquecida instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ClaseMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ElementoConVisibilidad -->
+  <xsd:element name="elementoConVisibilidad" abstract="true" type="ElementoConVisibilidad" substitutionGroup="elementoTipado" />
+  <xsd:complexType name="ElementoConVisibilidad" abstract="true" >
+    <xsd:complexContent>
+      <xsd:extension base="ElementoTipado">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- Property: visibilidad -->
+        <xsd:attribute name="visibilidad" type="TipoVisibilidad" />
+        <!-- Property: esEstatico -->
+        <xsd:attribute name="esEstatico" type="xsd:boolean" />
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ElementoConVisibilidad Moniker -->
+  <xsd:element name="elementoConVisibilidadMoniker" abstract="true" type="ElementoConVisibilidadMoniker" substitutionGroup="elementoTipadoMoniker" />
+  <xsd:complexType name="ElementoConVisibilidadMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ElementoConVisibilidad instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ElementoTipadoMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- Parametro -->
+  <xsd:element name="parametro" type="Parametro" substitutionGroup="elementoTipado" />
+  <xsd:complexType name="Parametro">
+    <xsd:complexContent>
+      <xsd:extension base="ElementoTipado">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- Property: direccion -->
+        <xsd:attribute name="direccion" type="TipoDireccion" />
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- Parametro Moniker -->
+  <xsd:element name="parametroMoniker" type="ParametroMoniker" substitutionGroup="elementoTipadoMoniker" />
+  <xsd:complexType name="ParametroMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for Parametro instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ElementoTipadoMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- Atributo -->
+  <xsd:element name="atributo" abstract="true" type="Atributo" substitutionGroup="elementoConVisibilidad" />
+  <xsd:complexType name="Atributo" abstract="true" >
+    <xsd:complexContent>
+      <xsd:extension base="ElementoConVisibilidad">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- Property: esReadOnly -->
+        <xsd:attribute name="esReadOnly" type="xsd:boolean" />
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- Atributo Moniker -->
+  <xsd:element name="atributoMoniker" abstract="true" type="AtributoMoniker" substitutionGroup="elementoConVisibilidadMoniker" />
+  <xsd:complexType name="AtributoMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for Atributo instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ElementoConVisibilidadMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- AtributoClave -->
+  <xsd:element name="atributoClave" type="AtributoClave" substitutionGroup="atributo" />
+  <xsd:complexType name="AtributoClave">
+    <xsd:complexContent>
+      <xsd:extension base="Atributo">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- AtributoClave Moniker -->
+  <xsd:element name="atributoClaveMoniker" type="AtributoClaveMoniker" substitutionGroup="atributoMoniker" />
+  <xsd:complexType name="AtributoClaveMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for AtributoClave instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="AtributoMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- AtributoSecundario -->
+  <xsd:element name="atributoSecundario" type="AtributoSecundario" substitutionGroup="atributo" />
+  <xsd:complexType name="AtributoSecundario">
+    <xsd:complexContent>
+      <xsd:extension base="Atributo">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- AtributoSecundario Moniker -->
+  <xsd:element name="atributoSecundarioMoniker" type="AtributoSecundarioMoniker" substitutionGroup="atributoMoniker" />
+  <xsd:complexType name="AtributoSecundarioMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for AtributoSecundario instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="AtributoMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloTexto -->
+  <xsd:element name="estiloTexto" abstract="true" type="EstiloTexto" substitutionGroup="elementoNombrado" />
+  <xsd:complexType name="EstiloTexto" abstract="true" >
+    <xsd:complexContent>
+      <xsd:extension base="ElementoNombrado">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- Property: tipoLetra -->
+        <xsd:attribute name="tipoLetra" type="TipoLetra" />
+        <!-- Property: colorLetra -->
+        <xsd:attribute name="colorLetra" type="TipoColor" />
+        <!-- Property: formatoLetra -->
+        <xsd:attribute name="formatoLetra" type="TipoFormatoLetra" />
+        <!-- Property: tamañoLetra -->
+        <xsd:attribute name="tamañoLetra" type="xsd:string" />
+        <!-- Property: mostrarContenido -->
+        <xsd:attribute name="mostrarContenido" type="xsd:boolean" />
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloTexto Moniker -->
+  <xsd:element name="estiloTextoMoniker" abstract="true" type="EstiloTextoMoniker" substitutionGroup="elementoNombradoMoniker" />
+  <xsd:complexType name="EstiloTextoMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for EstiloTexto instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ElementoNombradoMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- Literal -->
+  <xsd:element name="literal" type="Literal" substitutionGroup="elementoNombrado" />
+  <xsd:complexType name="Literal">
+    <xsd:complexContent>
+      <xsd:extension base="ElementoNombrado">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- Literal Moniker -->
+  <xsd:element name="literalMoniker" type="LiteralMoniker" substitutionGroup="elementoNombradoMoniker" />
+  <xsd:complexType name="LiteralMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for Literal instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ElementoNombradoMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloAtributo -->
+  <xsd:element name="estiloAtributo" type="EstiloAtributo" substitutionGroup="estiloTexto" />
+  <xsd:complexType name="EstiloAtributo">
+    <xsd:complexContent>
+      <xsd:extension base="EstiloTexto">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- Property: formatoAtributoBooleano -->
+        <xsd:attribute name="formatoAtributoBooleano" type="TipoFormatoAtributoBooleano" />
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloAtributo Moniker -->
+  <xsd:element name="estiloAtributoMoniker" type="EstiloAtributoMoniker" substitutionGroup="estiloTextoMoniker" />
+  <xsd:complexType name="EstiloAtributoMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for EstiloAtributo instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="EstiloTextoMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloFondo -->
+  <xsd:element name="estiloFondo" abstract="true" type="EstiloFondo" substitutionGroup="estiloTexto" />
+  <xsd:complexType name="EstiloFondo" abstract="true" >
+    <xsd:complexContent>
+      <xsd:extension base="EstiloTexto">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- Property: colorFondo -->
+        <xsd:attribute name="colorFondo" type="TipoColor" />
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloFondo Moniker -->
+  <xsd:element name="estiloFondoMoniker" abstract="true" type="EstiloFondoMoniker" substitutionGroup="estiloTextoMoniker" />
+  <xsd:complexType name="EstiloFondoMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for EstiloFondo instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="EstiloTextoMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloClase -->
+  <xsd:element name="estiloClase" type="EstiloClase" substitutionGroup="estiloFondo" />
+  <xsd:complexType name="EstiloClase">
+    <xsd:complexContent>
+      <xsd:extension base="EstiloFondo">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Relationship: EstiloClaseHasEstiloAtributo -->
+          <xsd:element name="estiloAtributo" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instance of EstiloClaseHasEstiloAtributo</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="estiloClaseHasEstiloAtributo" minOccurs="1" maxOccurs="1">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of EstiloClaseHasEstiloAtributo needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+          <!-- Relationship: EstiloClaseHasEstiloOperacion -->
+          <xsd:element name="estiloOperacion" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instance of EstiloClaseHasEstiloOperacion</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="estiloClaseHasEstiloOperacion" minOccurs="1" maxOccurs="1">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of EstiloClaseHasEstiloOperacion needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- Property: alineacion -->
+        <xsd:attribute name="alineacion" type="TipoAlineacion" />
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloClase Moniker -->
+  <xsd:element name="estiloClaseMoniker" type="EstiloClaseMoniker" substitutionGroup="estiloFondoMoniker" />
+  <xsd:complexType name="EstiloClaseMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for EstiloClase instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="EstiloFondoMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloOperacion -->
+  <xsd:element name="estiloOperacion" type="EstiloOperacion" substitutionGroup="estiloFondo" />
+  <xsd:complexType name="EstiloOperacion">
+    <xsd:complexContent>
+      <xsd:extension base="EstiloFondo">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloOperacion Moniker -->
+  <xsd:element name="estiloOperacionMoniker" type="EstiloOperacionMoniker" substitutionGroup="estiloFondoMoniker" />
+  <xsd:complexType name="EstiloOperacionMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for EstiloOperacion instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="EstiloFondoMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- Operacion -->
+  <xsd:element name="operacion" type="Operacion" substitutionGroup="elementoConVisibilidad" />
+  <xsd:complexType name="Operacion">
+    <xsd:complexContent>
+      <xsd:extension base="ElementoConVisibilidad">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Relationship: OperacionHasParametro -->
+          <xsd:element name="parametro" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>Instances of OperacionHasParametro</xsd:documentation>
+            </xsd:annotation>
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element ref="operacionHasParametro" minOccurs="0" maxOccurs="unbounded">
+                  <xsd:annotation>
+                    <xsd:documentation>[Instance of OperacionHasParametro needs to be serialized in full-form]</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- Operacion Moniker -->
+  <xsd:element name="operacionMoniker" type="OperacionMoniker" substitutionGroup="elementoConVisibilidadMoniker" />
+  <xsd:complexType name="OperacionMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for Operacion instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ElementoConVisibilidadMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClasificadorHasOperacion -->
+  <xsd:element name="clasificadorHasOperacion" type="ClasificadorHasOperacion" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="ClasificadorHasOperacion">
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Target end Operacion -->
+          <xsd:element ref="operacion" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>[Target role-player]</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClasificadorHasOperacion Moniker -->
+  <xsd:element name="clasificadorHasOperacionMoniker" type="ClasificadorHasOperacionMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="ClasificadorHasOperacionMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClasificadorHasOperacion instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClasificadorHasAtributoSecundario -->
+  <xsd:element name="clasificadorHasAtributoSecundario" type="ClasificadorHasAtributoSecundario" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="ClasificadorHasAtributoSecundario">
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Target end AtributoSecundario -->
+          <xsd:element ref="atributoSecundario" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>[Target role-player]</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClasificadorHasAtributoSecundario Moniker -->
+  <xsd:element name="clasificadorHasAtributoSecundarioMoniker" type="ClasificadorHasAtributoSecundarioMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="ClasificadorHasAtributoSecundarioMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClasificadorHasAtributoSecundario instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseEnumerationHasLiteral -->
+  <xsd:element name="claseEnumerationHasLiteral" type="ClaseEnumerationHasLiteral" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="ClaseEnumerationHasLiteral">
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Target end Literal -->
+          <xsd:element ref="literal" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>[Target role-player]</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseEnumerationHasLiteral Moniker -->
+  <xsd:element name="claseEnumerationHasLiteralMoniker" type="ClaseEnumerationHasLiteralMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="ClaseEnumerationHasLiteralMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClaseEnumerationHasLiteral instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseHasAtributoClave -->
+  <xsd:element name="claseHasAtributoClave" type="ClaseHasAtributoClave" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="ClaseHasAtributoClave">
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Target end AtributoClave -->
+          <xsd:element ref="atributoClave" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>[Target role-player]</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseHasAtributoClave Moniker -->
+  <xsd:element name="claseHasAtributoClaveMoniker" type="ClaseHasAtributoClaveMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="ClaseHasAtributoClaveMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClaseHasAtributoClave instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseHeredaClase -->
+  <xsd:element name="claseHeredaClase" abstract="true" type="ClaseHeredaClase" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="ClaseHeredaClase" abstract="true" >
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Target end Clase -->
+          <xsd:element ref="claseMoniker" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>[Target role-player]</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- Property: mostrarGeneralizacion -->
+        <xsd:attribute name="mostrarGeneralizacion" type="xsd:boolean" />
+        <!-- Property: cobertura -->
+        <xsd:attribute name="cobertura" type="TipoCobertura" />
+        <!-- Property: solapamiento -->
+        <xsd:attribute name="solapamiento" type="TipoSolapamiento" />
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseHeredaClase Moniker -->
+  <xsd:element name="claseHeredaClaseMoniker" abstract="true" type="ClaseHeredaClaseMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="ClaseHeredaClaseMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClaseHeredaClase instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- RelacionCardinalidad -->
+  <xsd:element name="relacionCardinalidad" abstract="true" type="RelacionCardinalidad" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="RelacionCardinalidad" abstract="true" >
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Target end Clase -->
+          <xsd:element ref="claseMoniker" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>[Target role-player]</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- Property: nombreRelacion -->
+        <xsd:attribute name="nombreRelacion" type="xsd:string" />
+        <!-- Property: cardinalidadDestino -->
+        <xsd:attribute name="cardinalidadDestino" type="TipoCardinalidad" />
+        <!-- Property: nombreDestino -->
+        <xsd:attribute name="nombreDestino" type="xsd:string" />
+        <!-- Property: nombreOrigen -->
+        <xsd:attribute name="nombreOrigen" type="xsd:string" />
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- RelacionCardinalidad Moniker -->
+  <xsd:element name="relacionCardinalidadMoniker" abstract="true" type="RelacionCardinalidadMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="RelacionCardinalidadMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for RelacionCardinalidad instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseAsociaClase -->
+  <xsd:element name="claseAsociaClase" type="ClaseAsociaClase" substitutionGroup="relacionCardinalidad" />
+  <xsd:complexType name="ClaseAsociaClase">
+    <xsd:complexContent>
+      <xsd:extension base="RelacionCardinalidad">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+        <!-- Property: cardinalidadOrigen -->
+        <xsd:attribute name="cardinalidadOrigen" type="TipoCardinalidad" />
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseAsociaClase Moniker -->
+  <xsd:element name="claseAsociaClaseMoniker" type="ClaseAsociaClaseMoniker" substitutionGroup="relacionCardinalidadMoniker" />
+  <xsd:complexType name="ClaseAsociaClaseMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClaseAsociaClase instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="RelacionCardinalidadMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseComponeClase -->
+  <xsd:element name="claseComponeClase" type="ClaseComponeClase" substitutionGroup="relacionCardinalidad" />
+  <xsd:complexType name="ClaseComponeClase">
+    <xsd:complexContent>
+      <xsd:extension base="RelacionCardinalidad">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseComponeClase Moniker -->
+  <xsd:element name="claseComponeClaseMoniker" type="ClaseComponeClaseMoniker" substitutionGroup="relacionCardinalidadMoniker" />
+  <xsd:complexType name="ClaseComponeClaseMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClaseComponeClase instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="RelacionCardinalidadMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseAgregaClase -->
+  <xsd:element name="claseAgregaClase" type="ClaseAgregaClase" substitutionGroup="relacionCardinalidad" />
+  <xsd:complexType name="ClaseAgregaClase">
+    <xsd:complexContent>
+      <xsd:extension base="RelacionCardinalidad">
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseAgregaClase Moniker -->
+  <xsd:element name="claseAgregaClaseMoniker" type="ClaseAgregaClaseMoniker" substitutionGroup="relacionCardinalidadMoniker" />
+  <xsd:complexType name="ClaseAgregaClaseMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClaseAgregaClase instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="RelacionCardinalidadMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- CNHeredaCN -->
+  <xsd:element name="cNHeredaCN" type="CNHeredaCN" substitutionGroup="claseHeredaClase" />
+  <xsd:complexType name="CNHeredaCN">
+    <xsd:complexContent>
+      <xsd:extension base="ClaseHeredaClase">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- CNHeredaCN Moniker -->
+  <xsd:element name="cNHeredaCNMoniker" type="CNHeredaCNMoniker" substitutionGroup="claseHeredaClaseMoniker" />
+  <xsd:complexType name="CNHeredaCNMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for CNHeredaCN instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ClaseHeredaClaseMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- CEHeredaCE -->
+  <xsd:element name="cEHeredaCE" type="CEHeredaCE" substitutionGroup="claseHeredaClase" />
+  <xsd:complexType name="CEHeredaCE">
+    <xsd:complexContent>
+      <xsd:extension base="ClaseHeredaClase">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- CEHeredaCE Moniker -->
+  <xsd:element name="cEHeredaCEMoniker" type="CEHeredaCEMoniker" substitutionGroup="claseHeredaClaseMoniker" />
+  <xsd:complexType name="CEHeredaCEMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for CEHeredaCE instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="ClaseHeredaClaseMoniker">
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- OperacionHasParametro -->
+  <xsd:element name="operacionHasParametro" type="OperacionHasParametro" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="OperacionHasParametro">
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Target end Parametro -->
+          <xsd:element ref="parametro" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>[Target role-player]</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- OperacionHasParametro Moniker -->
+  <xsd:element name="operacionHasParametroMoniker" type="OperacionHasParametroMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="OperacionHasParametroMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for OperacionHasParametro instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloClaseHasEstiloAtributo -->
+  <xsd:element name="estiloClaseHasEstiloAtributo" type="EstiloClaseHasEstiloAtributo" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="EstiloClaseHasEstiloAtributo">
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Target end EstiloAtributo -->
+          <xsd:element ref="estiloAtributo" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>[Target role-player]</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloClaseHasEstiloAtributo Moniker -->
+  <xsd:element name="estiloClaseHasEstiloAtributoMoniker" type="EstiloClaseHasEstiloAtributoMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="EstiloClaseHasEstiloAtributoMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for EstiloClaseHasEstiloAtributo instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloClaseHasEstiloOperacion -->
+  <xsd:element name="estiloClaseHasEstiloOperacion" type="EstiloClaseHasEstiloOperacion" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="EstiloClaseHasEstiloOperacion">
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Target end EstiloOperacion -->
+          <xsd:element ref="estiloOperacion" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>[Target role-player]</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- EstiloClaseHasEstiloOperacion Moniker -->
+  <xsd:element name="estiloClaseHasEstiloOperacionMoniker" type="EstiloClaseHasEstiloOperacionMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="EstiloClaseHasEstiloOperacionMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for EstiloClaseHasEstiloOperacion instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClassWebHasClasificador -->
+  <xsd:element name="classWebHasClasificador" type="ClassWebHasClasificador" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="ClassWebHasClasificador">
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Target end Clasificador -->
+          <xsd:element ref="clasificador" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>[Target role-player]</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClassWebHasClasificador Moniker -->
+  <xsd:element name="classWebHasClasificadorMoniker" type="ClassWebHasClasificadorMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="ClassWebHasClasificadorMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClassWebHasClasificador instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClassWebHasEstiloClase -->
+  <xsd:element name="classWebHasEstiloClase" type="ClassWebHasEstiloClase" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="ClassWebHasEstiloClase">
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Target end EstiloClase -->
+          <xsd:element ref="estiloClase" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>[Target role-player]</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClassWebHasEstiloClase Moniker -->
+  <xsd:element name="classWebHasEstiloClaseMoniker" type="ClassWebHasEstiloClaseMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="ClassWebHasEstiloClaseMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClassWebHasEstiloClase instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseEnriquecidaReferencesEstiloClase -->
+  <xsd:element name="claseEnriquecidaReferencesEstiloClase" type="ClaseEnriquecidaReferencesEstiloClase" substitutionGroup="core:modelElement" />
+  <xsd:complexType name="ClaseEnriquecidaReferencesEstiloClase">
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElement">
+        <xsd:sequence minOccurs="0" maxOccurs="1">
+          <!-- Target end EstiloClase -->
+          <xsd:element ref="estiloClaseMoniker" minOccurs="1" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation>[Target role-player]</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+        </xsd:sequence>
+        <!-- Id -->
+        <xsd:attribute name="Id" type="xsd:string">
+          <xsd:annotation>
+            <xsd:documentation>Instance Guid of this element, needed because SerializeId is set to true.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- ClaseEnriquecidaReferencesEstiloClase Moniker -->
+  <xsd:element name="claseEnriquecidaReferencesEstiloClaseMoniker" type="ClaseEnriquecidaReferencesEstiloClaseMoniker" substitutionGroup="core:modelElementMoniker" />
+  <xsd:complexType name="ClaseEnriquecidaReferencesEstiloClaseMoniker">
+    <xsd:annotation>
+      <xsd:documentation>Moniker for ClaseEnriquecidaReferencesEstiloClase instance.</xsd:documentation>
+    </xsd:annotation>
+    <xsd:complexContent>
+      <xsd:extension base="core:ModelElementMoniker">
+        <xsd:attribute name="Id" type="xsd:string" >
+          <xsd:annotation>
+            <xsd:documentation>Attribute to store the moniker string.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+  
+  <!-- Enum TipoAlineacion -->
+  <xsd:simpleType name="TipoAlineacion">
+    <xsd:restriction base="xsd:string">
+      <xsd:enumeration value="Izquierda"/>
+      <xsd:enumeration value="Derecha"/>
+      <xsd:enumeration value="Centrado"/>
+      <xsd:enumeration value="Justificado"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  
+  <!-- Enum TipoCardinalidad -->
+  <xsd:simpleType name="TipoCardinalidad">
+    <xsd:restriction base="xsd:string">
+      <xsd:enumeration value="CeroUno"/>
+      <xsd:enumeration value="CeroMuchos"/>
+      <xsd:enumeration value="UnoUno"/>
+      <xsd:enumeration value="UnoMuchos"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  
+  <!-- Enum TipoCobertura -->
+  <xsd:simpleType name="TipoCobertura">
+    <xsd:restriction base="xsd:string">
+      <xsd:enumeration value="Parcial"/>
+      <xsd:enumeration value="Total"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  
+  <!-- Enum TipoColor -->
+  <xsd:simpleType name="TipoColor">
+    <xsd:restriction base="xsd:string">
+      <xsd:enumeration value="Blanco"/>
+      <xsd:enumeration value="Negro"/>
+      <xsd:enumeration value="Rojo"/>
+      <xsd:enumeration value="Verde"/>
+      <xsd:enumeration value="Azul"/>
+      <xsd:enumeration value="Gris"/>
+      <xsd:enumeration value="Naranja"/>
+      <xsd:enumeration value="Rosa"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  
+  <!-- Enum TipoDireccion -->
+  <xsd:simpleType name="TipoDireccion">
+    <xsd:restriction base="xsd:string">
+      <xsd:enumeration value="Entrada"/>
+      <xsd:enumeration value="Salida"/>
+      <xsd:enumeration value="EntradaSalida"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  
+  <!-- Enum TipoFormatoAtributoBooleano -->
+  <xsd:simpleType name="TipoFormatoAtributoBooleano">
+    <xsd:restriction base="xsd:string">
+      <xsd:enumeration value="TextoNormal"/>
+      <xsd:enumeration value="Checkbox"/>
+      <xsd:enumeration value="RadioButton"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  
+  <!-- Enum TipoFormatoLetra -->
+  <xsd:simpleType name="TipoFormatoLetra">
+    <xsd:restriction base="xsd:string">
+      <xsd:enumeration value="Negrita"/>
+      <xsd:enumeration value="Cursiva"/>
+      <xsd:enumeration value="Subrayada"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  
+  <!-- Enum TipoLetra -->
+  <xsd:simpleType name="TipoLetra">
+    <xsd:restriction base="xsd:string">
+      <xsd:enumeration value="Arial"/>
+      <xsd:enumeration value="TimesNewRoman"/>
+      <xsd:enumeration value="Calibri"/>
+      <xsd:enumeration value="Verdana"/>
+      <xsd:enumeration value="Georgia"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  
+  <!-- Enum TipoSolapamiento -->
+  <xsd:simpleType name="TipoSolapamiento">
+    <xsd:restriction base="xsd:string">
+      <xsd:enumeration value="Disjunta"/>
+      <xsd:enumeration value="Solapada"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  
+  <!-- Enum TipoVisibilidad -->
+  <xsd:simpleType name="TipoVisibilidad">
+    <xsd:restriction base="xsd:string">
+      <xsd:enumeration value="Default"/>
+      <xsd:enumeration value="Public"/>
+      <xsd:enumeration value="Protected"/>
+      <xsd:enumeration value="Private"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  
+</xsd:schema>
+
